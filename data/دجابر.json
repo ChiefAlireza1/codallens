@@ -1,0 +1,537 @@
+{
+  "symbol": "دجابر",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 9,
+  "latest_audited": false,
+  "price": 75700.0,
+  "eps_old": 3483,
+  "eps_new": 5960,
+  "pe_old": 21.7,
+  "pe_new": 12.7,
+  "product_names": [
+    "ویال",
+    "قرص و کپسول",
+    "اسپری",
+    "تولید قراردادی",
+    "پماد"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 9,
+      "audited": false,
+      "tno": 1417199,
+      "pnl": {
+        "revenue": 432.8,
+        "cogs": 0.0,
+        "gross_profit": 142.5,
+        "net_income": 82.8,
+        "sga": 35.0,
+        "overhead": 63.5,
+        "fin_cost": 0.0,
+        "gpm": 32.9,
+        "npm": 19.1,
+        "ovh_sga_pct": 22.8,
+        "net_income_mrial": 827975.0
+      },
+      "bs": {
+        "ca": 2296.9,
+        "cl": 1160.8,
+        "current_ratio": 1.98,
+        "cash": 108.0,
+        "receivables": 1891.9,
+        "inventory": 35.3,
+        "prepayments": 261.7,
+        "payables": 374.0,
+        "loans": 274.7,
+        "retained_earnings": 1040.7,
+        "capital": 226.8,
+        "capital_mrial": 2268000.0,
+        "equity": 1299.5
+      },
+      "cf": {
+        "cfo": 101.3,
+        "cfi": -3.8,
+        "cff": -7.9
+      },
+      "products": {
+        "شربت و قطره": {
+          "sales_bt": 606.2,
+          "cogs_bt": 401.1,
+          "gp_bt": 205.1,
+          "margin": 33.8
+        },
+        "قرص و کپسول": {
+          "sales_bt": 101.5,
+          "cogs_bt": 95.7,
+          "gp_bt": 5.7,
+          "margin": 5.6
+        },
+        "ویال": {
+          "sales_bt": -424.9,
+          "cogs_bt": -304.4,
+          "gp_bt": -120.5,
+          "margin": 0.0
+        },
+        "پماد": {
+          "sales_bt": 38.8,
+          "cogs_bt": 16.9,
+          "gp_bt": 21.9,
+          "margin": 56.5
+        },
+        "اسپری": {
+          "sales_bt": 86.7,
+          "cogs_bt": 60.1,
+          "gp_bt": 26.6,
+          "margin": 30.7
+        },
+        "تولید قراردادی": {
+          "sales_bt": 24.6,
+          "cogs_bt": 20.9,
+          "gp_bt": 3.7,
+          "margin": 15.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 97.7,
+        "dom_use_bt": 109.9,
+        "dom_end_bt": 97.8,
+        "imp_buy_bt": 53.0,
+        "imp_use_bt": 91.7,
+        "imp_end_bt": 34.4,
+        "dom_buy_rate": 5.08,
+        "dom_use_rate": 8.32,
+        "imp_buy_rate": 13.43,
+        "imp_use_rate": 10.48
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 4.25,
+          "rial_bt": 120.1,
+          "rate_kt": 28.3
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 12,
+      "audited": true,
+      "tno": 1499170,
+      "pnl": {
+        "revenue": 490.2,
+        "cogs": 0.0,
+        "gross_profit": 159.0,
+        "net_income": -118.8,
+        "sga": 50.9,
+        "overhead": 113.5,
+        "fin_cost": 0.0,
+        "gpm": 32.4,
+        "npm": -24.2,
+        "ovh_sga_pct": 33.5,
+        "net_income_mrial": -1188239.0
+      },
+      "bs": {
+        "ca": 2380.7,
+        "cl": 1303.0,
+        "current_ratio": 1.83,
+        "cash": 50.6,
+        "receivables": 1889.1,
+        "inventory": 256.2,
+        "prepayments": 184.8,
+        "payables": 568.9,
+        "loans": 248.2,
+        "retained_earnings": 921.8,
+        "capital": 226.8,
+        "capital_mrial": 2268000.0,
+        "equity": 1180.7
+      },
+      "cf": {
+        "cfo": -30.5,
+        "cfi": 16.6,
+        "cff": -47.0
+      },
+      "products": {
+        "پماد": {
+          "sales_bt": 11.1,
+          "cogs_bt": 22.3,
+          "gp_bt": -11.2,
+          "margin": -101.6
+        },
+        "ویال": {
+          "sales_bt": 861.5,
+          "cogs_bt": 529.4,
+          "gp_bt": 332.1,
+          "margin": 38.6
+        },
+        "قرص و کپسول": {
+          "sales_bt": 107.7,
+          "cogs_bt": 84.0,
+          "gp_bt": 23.7,
+          "margin": 22.0
+        },
+        "شربت و قطره": {
+          "sales_bt": -605.7,
+          "cogs_bt": -396.2,
+          "gp_bt": -209.6,
+          "margin": 0.0
+        },
+        "اسپری": {
+          "sales_bt": 67.9,
+          "cogs_bt": 51.2,
+          "gp_bt": 16.7,
+          "margin": 24.6
+        },
+        "تولید قراردادی": {
+          "sales_bt": 47.8,
+          "cogs_bt": 40.5,
+          "gp_bt": 7.3,
+          "margin": 15.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 224.3,
+        "dom_use_bt": 200.4,
+        "dom_end_bt": 121.7,
+        "imp_buy_bt": 54.3,
+        "imp_use_bt": 32.1,
+        "imp_end_bt": 56.6,
+        "dom_buy_rate": 12.21,
+        "dom_use_rate": 5.93,
+        "imp_buy_rate": 32.02,
+        "imp_use_rate": null
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 1.65,
+          "rial_bt": 28.2,
+          "rate_kt": 17.1
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 0.92,
+          "rial_bt": 38.2,
+          "rate_kt": 41.4
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 7.39,
+          "rial_bt": 214.0,
+          "rate_kt": 29.0
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 3,
+      "audited": false,
+      "tno": 1508390,
+      "pnl": {
+        "revenue": 699.9,
+        "cogs": 0.0,
+        "gross_profit": 288.8,
+        "net_income": 338.5,
+        "sga": 45.4,
+        "overhead": 97.6,
+        "fin_cost": 0.0,
+        "gpm": 41.3,
+        "npm": 48.4,
+        "ovh_sga_pct": 20.4,
+        "net_income_mrial": 3385276.0
+      },
+      "bs": {
+        "ca": 3289.1,
+        "cl": 1860.5,
+        "current_ratio": 1.77,
+        "cash": 78.1,
+        "receivables": 2424.4,
+        "inventory": 443.0,
+        "prepayments": 343.7,
+        "payables": 1122.0,
+        "loans": 302.4,
+        "retained_earnings": 1260.4,
+        "capital": 226.8,
+        "capital_mrial": 2268000.0,
+        "equity": 1519.2
+      },
+      "cf": {
+        "cfo": 19.9,
+        "cfi": 13.2,
+        "cff": -5.7
+      },
+      "products": {
+        "پماد": {
+          "sales_bt": 64.4,
+          "cogs_bt": 20.7,
+          "gp_bt": 43.7,
+          "margin": 67.8
+        },
+        "ویال": {
+          "sales_bt": 301.9,
+          "cogs_bt": 154.5,
+          "gp_bt": 147.5,
+          "margin": 48.8
+        },
+        "قرص و کپسول": {
+          "sales_bt": 193.7,
+          "cogs_bt": 128.8,
+          "gp_bt": 65.0,
+          "margin": 33.5
+        },
+        "اسپری": {
+          "sales_bt": 109.5,
+          "cogs_bt": 83.1,
+          "gp_bt": 26.5,
+          "margin": 24.2
+        },
+        "تولید قراردادی": {
+          "sales_bt": 30.3,
+          "cogs_bt": 24.1,
+          "gp_bt": 6.2,
+          "margin": 20.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 156.7,
+        "dom_use_bt": 153.6,
+        "dom_end_bt": 124.7,
+        "imp_buy_bt": 109.7,
+        "imp_use_bt": 80.1,
+        "imp_end_bt": 101.2,
+        "dom_buy_rate": 19.47,
+        "dom_use_rate": 12.28,
+        "imp_buy_rate": 61.31,
+        "imp_use_rate": 53.15
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 2.7,
+          "rial_bt": 103.6,
+          "rate_kt": 38.4
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1592421,
+      "pnl": {
+        "revenue": 1546.2,
+        "cogs": 0.0,
+        "gross_profit": 822.5,
+        "net_income": 487.6,
+        "sga": 87.8,
+        "overhead": 186.9,
+        "fin_cost": 0.0,
+        "gpm": 53.2,
+        "npm": 31.5,
+        "ovh_sga_pct": 17.8,
+        "net_income_mrial": 4875502.0
+      },
+      "bs": {
+        "ca": 4095.6,
+        "cl": 2386.3,
+        "current_ratio": 1.72,
+        "cash": 86.4,
+        "receivables": 3200.3,
+        "inventory": 407.2,
+        "prepayments": 401.7,
+        "payables": 72.4,
+        "loans": 267.9,
+        "retained_earnings": 1475.8,
+        "capital": 226.8,
+        "capital_mrial": 2268000.0,
+        "equity": 1734.6
+      },
+      "cf": {
+        "cfo": 8.7,
+        "cfi": 15.0,
+        "cff": -20.6
+      },
+      "products": {
+        "پماد": {
+          "sales_bt": 80.5,
+          "cogs_bt": 33.4,
+          "gp_bt": 47.2,
+          "margin": 58.6
+        },
+        "ویال": {
+          "sales_bt": 854.0,
+          "cogs_bt": 319.2,
+          "gp_bt": 534.8,
+          "margin": 62.6
+        },
+        "قرص و کپسول": {
+          "sales_bt": 416.6,
+          "cogs_bt": 229.6,
+          "gp_bt": 187.0,
+          "margin": 44.9
+        },
+        "اسپری": {
+          "sales_bt": 58.3,
+          "cogs_bt": 56.1,
+          "gp_bt": 2.2,
+          "margin": 3.8
+        },
+        "تولید قراردادی": {
+          "sales_bt": 136.7,
+          "cogs_bt": 85.3,
+          "gp_bt": 51.4,
+          "margin": 37.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 508.1,
+        "dom_use_bt": 334.1,
+        "dom_end_bt": 298.7,
+        "imp_buy_bt": 109.8,
+        "imp_use_bt": 162.6,
+        "imp_end_bt": 33.3,
+        "dom_buy_rate": 27.3,
+        "dom_use_rate": 17.77,
+        "imp_buy_rate": 277.83,
+        "imp_use_rate": 187.23
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 3.1,
+          "rial_bt": 219.5,
+          "rate_kt": 70.8
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 9,
+      "audited": false,
+      "tno": 1612098,
+      "pnl": {
+        "revenue": 1961.9,
+        "cogs": 0.0,
+        "gross_profit": 768.9,
+        "net_income": 644.6,
+        "sga": 105.1,
+        "overhead": 184.3,
+        "fin_cost": 0.0,
+        "gpm": 39.2,
+        "npm": 32.9,
+        "ovh_sga_pct": 14.8,
+        "net_income_mrial": 6445625.0
+      },
+      "bs": {
+        "ca": 5923.4,
+        "cl": 3636.4,
+        "current_ratio": 1.63,
+        "cash": 28.6,
+        "receivables": 4504.8,
+        "inventory": 586.0,
+        "prepayments": 804.0,
+        "payables": 2076.9,
+        "loans": 497.5,
+        "retained_earnings": 2120.3,
+        "capital": 226.8,
+        "capital_mrial": 2268000.0,
+        "equity": 2379.2
+      },
+      "cf": {
+        "cfo": -237.5,
+        "cfi": 5.3,
+        "cff": 185.0
+      },
+      "products": {
+        "پماد": {
+          "sales_bt": 62.1,
+          "cogs_bt": 28.0,
+          "gp_bt": 34.1,
+          "margin": 54.9
+        },
+        "ویال": {
+          "sales_bt": 1122.3,
+          "cogs_bt": 687.1,
+          "gp_bt": 435.2,
+          "margin": 38.8
+        },
+        "قرص و کپسول": {
+          "sales_bt": 399.8,
+          "cogs_bt": 250.7,
+          "gp_bt": 149.1,
+          "margin": 37.3
+        },
+        "اسپری": {
+          "sales_bt": 222.4,
+          "cogs_bt": 125.5,
+          "gp_bt": 96.9,
+          "margin": 43.6
+        },
+        "تولید قراردادی": {
+          "sales_bt": 155.2,
+          "cogs_bt": 101.7,
+          "gp_bt": 53.5,
+          "margin": 34.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 508.6,
+        "dom_use_bt": 521.5,
+        "dom_end_bt": 285.8,
+        "imp_buy_bt": 582.9,
+        "imp_use_bt": 448.5,
+        "imp_end_bt": 167.7,
+        "dom_buy_rate": 4.27,
+        "dom_use_rate": 11.2,
+        "imp_buy_rate": 215.41,
+        "imp_use_rate": 278.57
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.19,
+          "rial_bt": 242.7,
+          "rate_kt": 203.7
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 3.0,
+      "rial_bt": 600.0,
+      "rate_kt": 200.0
+    }
+  },
+  "subsidiaries": [
+    {
+      "name": "داروسازی دانا",
+      "ownership": 12.0,
+      "income_bt": 168.9
+    },
+    {
+      "name": "داروسازی شهید قاضی",
+      "ownership": 6.0,
+      "income_bt": 66.8
+    },
+    {
+      "name": "پخش رازی",
+      "ownership": 25.0,
+      "income_bt": 35.2
+    }
+  ]
+}
