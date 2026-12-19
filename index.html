@@ -520,8 +520,8 @@
 /* === CODALLENS V7.3 CHART HEIGHT & READABILITY UPGRADE === */
 .chart { height: 445px !important; min-height: 445px !important; }
 .chart.xl { height: 540px !important; min-height: 540px !important; }
-#chMargins { height: 435px !important; min-height: 435px !important; }
-#chSga5, #chFin5, #chTax5 { height: 455px !important; min-height: 455px !important; }
+#chMargins { height: 465px !important; min-height: 465px !important; }
+#chSga5, #chFin5, #chTax5 { height: 485px !important; min-height: 485px !important; }
 #chProdTrend { height: 545px !important; min-height: 545px !important; }
 #chOvh5, #chBs5, #chCfoNi, #chCf3, #chLoan5, #chFx5, #chMatRate, #chMatFlow, #chInv5 {
   height: 445px !important; min-height: 445px !important;
@@ -954,6 +954,7 @@ const tip = {
 
 function makeChart(id, opt) {
   opt = _enhanceChartOpt(id, opt);
+  opt = _enhanceChartOptV76(id, opt);
   const el = document.getElementById(id);
   if (!el) return;
   if (charts[id]) charts[id].dispose();
@@ -1502,7 +1503,7 @@ async function init() {
     const maxPos = Math.max(...effTops);
     const minNeg = Math.min(...gps, ...nps, 0);
 
-    const posPx = isMob ? 300 : 395;
+    const posPx = isMob ? 320 : 440;
     const negPx = minNeg < 0 ? (isMob ? 64 : 78) : 0;
     const posCeil = maxPos * 1.14;
     const negFloor = minNeg < 0 ? Math.abs(minNeg) * 1.38 : 1;
@@ -2223,6 +2224,105 @@ function renderSubsChart(mode, btn) {
       }]
     });
   }
+}
+
+
+
+// === CODALLENS V7.6 REAL CHART READABILITY, WHITE PILLS & ANTI-COLLISION ===
+function _enhanceChartOptV76(cid, opt) {
+  if (!opt || !Array.isArray(opt.series)) return opt;
+  const hasBar = opt.series.some(s => s && s.type === 'bar');
+  const hasLine = opt.series.some(s => s && s.type === 'line');
+
+  // ۱) تفکیک کامل رنگ خط از ستون در نمودار مالیات
+  if (cid === 'chTax5') {
+    opt.series.forEach(s => {
+      if (!s || s.type !== 'line') return;
+      const isEff = String(s.name || '').includes('مؤثر');
+      const col = isEff ? '#D97706' : '#C0395B';
+      s.lineStyle = Object.assign({}, s.lineStyle, { color: col, width: 3 });
+      s.itemStyle = Object.assign({}, s.itemStyle, { color: col, borderColor: '#FFFFFF', borderWidth: 2 });
+      s.label = Object.assign({}, s.label, { color: isEff ? '#9A5100' : col });
+    });
+  }
+
+  // ۲) کپسول سفید خوانا با کادر رنگی پشت تمام اعداد خطوط + ضدبرخورد خودکار روی همه سری‌ها
+  const darkerText = col => {
+    const c = String(col || '').toUpperCase();
+    if (c === '#D99B26' || c === '#EAB34C' || c === '#D97706') return '#8A5200';
+    return col || '#1F1D1B';
+  };
+
+  opt.series.forEach(s => {
+    if (!s) return;
+    if (s.type === 'bar') {
+      s.z = 2;
+      if (s.label && s.label.show !== false) {
+        s.label = Object.assign({}, s.label, {
+          distance: Math.max(Number(s.label.distance) || 0, 6),
+          backgroundColor: hasLine ? 'rgba(255, 253, 249, 0.90)' : s.label.backgroundColor,
+          borderRadius: hasLine ? 4 : s.label.borderRadius,
+          padding: hasLine ? [1, 4] : s.label.padding,
+        });
+        if (hasLine) {
+          s.labelLayout = { moveOverlap: 'shiftY', hideOverlap: false };
+        }
+      }
+    } else if (s.type === 'line') {
+      const col = (s.lineStyle && s.lineStyle.color) || (s.itemStyle && s.itemStyle.color) || '#C0395B';
+      const txtCol = darkerText(col);
+      s.z = 18;
+      s.symbol = 'circle';
+      s.symbolSize = Math.max(Number(s.symbolSize) || 8, 8.5);
+      s.lineStyle = Object.assign({}, s.lineStyle, {
+        width: Math.max(Number(s.lineStyle && s.lineStyle.width) || 2.5, 2.8),
+      });
+      s.itemStyle = Object.assign({}, s.itemStyle, {
+        color: col,
+        borderColor: '#FFFFFF',
+        borderWidth: 2,
+      });
+      s.label = Object.assign({}, s.label, {
+        show: true,
+        color: txtCol,
+        fontWeight: 800,
+        distance: 10,
+        backgroundColor: 'rgba(255, 253, 249, 0.97)',
+        borderColor: col,
+        borderWidth: 1.3,
+        borderRadius: 6,
+        padding: [2, 6],
+        shadowColor: 'rgba(28, 25, 23, 0.14)',
+        shadowBlur: 5,
+        shadowOffsetY: 1,
+      });
+      s.labelLayout = { moveOverlap: 'shiftY', hideOverlap: false };
+    }
+  });
+
+  // ۳) فضای تنفس کافی بالا و پایین + کشیدن بازه محورهای عمودی تا اعداد بالای ستون و خط به سقف نچسبند
+  if (opt.grid && !Array.isArray(opt.grid)) {
+    opt.grid.top = Math.max(Number(opt.grid.top) || 0, hasLine ? 62 : 44);
+    opt.grid.bottom = Math.max(Number(opt.grid.bottom) || 0, 52);
+  }
+
+  const ys = Array.isArray(opt.yAxis) ? opt.yAxis : (opt.yAxis ? [opt.yAxis] : []);
+  ys.forEach((ax, idx) => {
+    if (!ax || ax.type !== 'value') return;
+    let hasNeg = false;
+    opt.series.forEach(s => {
+      if (!s || (s.yAxisIndex || 0) !== idx) return;
+      (s.data || []).forEach(d => {
+        const v = (d && typeof d === 'object') ? d.value : d;
+        if (typeof v === 'number' && v < 0) hasNeg = true;
+      });
+    });
+    if (ax.max === undefined) {
+      ax.boundaryGap = [hasNeg ? '18%' : 0, hasBar && hasLine ? '32%' : '22%'];
+    }
+  });
+
+  return opt;
 }
 
 </script>
