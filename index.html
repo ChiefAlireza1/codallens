@@ -1076,6 +1076,7 @@ function toggleHelp(id, btn) {
   btn.classList.toggle('open', show);
 }
 function openTab(id, btn) {
+  if (id === 'ai' && !AI_DATA && DATA) loadAiReport(DATA.symbol);
   document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('tab-' + id).classList.add('active');
@@ -2002,9 +2003,9 @@ async function init() {
   // Auto summary from real 5Q data
   const prevQ = qs[qs.length - 2];
   const revQoQ = prevQ.pnl.revenue ? Math.round(((last.pnl.revenue - prevQ.pnl.revenue) / prevQ.pnl.revenue) * 100) : 0;
+  loadAiReport(DATA.symbol);
   const _aiOldEl = document.getElementById('aiAutoSummary'); if (_aiOldEl) _aiOldEl.innerHTML = `
-    <div class="ai-sec" style="border-right:4px solid var(--green);
-  loadAiReport(DATA.symbol);background:#F3FAF6;">
+    <div class="ai-sec" style="border-right:4px solid var(--green);background:#F3FAF6;">
       <b>📈 عملکرد فصل اخیر (${last.label}):</b> درآمد عملیاتی به <b>${fa(last.pnl.revenue)} م.ت</b> (${revQoQ>=0?'+':''}${fa(revQoQ)}٪ نسبت به ${prevQ.label}) و سود خالص به <b>${fa(last.pnl.net_income)} م.ت</b> رسید. حاشیه ناخالص از ${fa(prevQ.pnl.gpm)}٪ به <b>${fa(last.pnl.gpm)}٪</b> تغییر کرد.
     </div>
     <div class="ai-sec" style="border-right:4px solid var(--red);background:#FDF2F5;">
