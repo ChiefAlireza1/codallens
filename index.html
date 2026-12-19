@@ -526,8 +526,8 @@
 #chOvh5, #chBs5, #chCfoNi, #chCf3, #chLoan5, #chFx5, #chMatRate, #chMatFlow, #chInv5 {
   height: 445px !important; min-height: 445px !important;
 }
-.tp-pos { height: 340px !important; min-height: 340px !important; }
-.tp-neg { min-height: 98px !important; }
+
+
 .tp-top-lbl { font-size: 11px; }
 @media (max-width: 680px) {
   .chart { height: 365px !important; min-height: 365px !important; }
@@ -538,8 +538,8 @@
   #chOvh5, #chBs5, #chCfoNi, #chCf3, #chLoan5, #chFx5, #chMatRate, #chMatFlow, #chInv5 {
     height: 365px !important; min-height: 365px !important;
   }
-  .tp-pos { height: 270px !important; min-height: 270px !important; }
-  .tp-neg { min-height: 86px !important; }
+  
+  
 }
 
 </style>
@@ -1473,7 +1473,7 @@ async function init() {
     const maxPos = Math.max(...effTops);
     const minNeg = Math.min(...gps, ...nps, 0);
 
-    const posPx = isMob ? 255 : 310;
+    const posPx = isMob ? 300 : 395;
     const negPx = minNeg < 0 ? (isMob ? 64 : 78) : 0;
     const posCeil = maxPos * 1.14;
     const negFloor = minNeg < 0 ? Math.abs(minNeg) * 1.38 : 1;
