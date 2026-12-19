@@ -24,15 +24,27 @@
       "tno": 1417199,
       "pnl": {
         "revenue": 432.8,
-        "cogs": 0.0,
+        "cogs": 290.3,
         "gross_profit": 142.5,
+        "op_profit": 110.2,
         "net_income": 82.8,
         "sga": 35.0,
         "overhead": 63.5,
-        "fin_cost": 0.0,
+        "fin_cost": 7.0,
+        "pbt": 101.5,
+        "tax": 18.7,
+        "other_op": 2.7,
+        "non_op": -1.7,
+        "other_net": 1.1,
         "gpm": 32.9,
         "npm": 19.1,
         "ovh_sga_pct": 22.8,
+        "sga_rev_pct": 8.1,
+        "sga_cogs_pct": 12.1,
+        "fin_rev_pct": 1.6,
+        "fin_op_pct": 6.4,
+        "tax_eff_pct": 18.4,
+        "tax_rev_pct": 4.3,
         "net_income_mrial": 827975.0
       },
       "bs": {
@@ -123,15 +135,27 @@
       "tno": 1499170,
       "pnl": {
         "revenue": 490.2,
-        "cogs": 0.0,
+        "cogs": 331.2,
         "gross_profit": 159.0,
+        "op_profit": -20.6,
         "net_income": -118.8,
         "sga": 50.9,
         "overhead": 113.5,
-        "fin_cost": 0.0,
+        "fin_cost": 17.0,
+        "pbt": -148.0,
+        "tax": -29.2,
+        "other_op": -128.7,
+        "non_op": -110.4,
+        "other_net": -239.1,
         "gpm": 32.4,
         "npm": -24.2,
         "ovh_sga_pct": 33.5,
+        "sga_rev_pct": 10.4,
+        "sga_cogs_pct": 15.4,
+        "fin_rev_pct": 3.5,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 0.0,
+        "tax_rev_pct": -6.0,
         "net_income_mrial": -1188239.0
       },
       "bs": {
@@ -236,15 +260,27 @@
       "tno": 1508390,
       "pnl": {
         "revenue": 699.9,
-        "cogs": 0.0,
+        "cogs": 411.1,
         "gross_profit": 288.8,
+        "op_profit": 248.7,
         "net_income": 338.5,
         "sga": 45.4,
         "overhead": 97.6,
-        "fin_cost": 0.0,
+        "fin_cost": 41.2,
+        "pbt": 375.7,
+        "tax": 37.2,
+        "other_op": 5.3,
+        "non_op": 168.2,
+        "other_net": 173.5,
         "gpm": 41.3,
         "npm": 48.4,
         "ovh_sga_pct": 20.4,
+        "sga_rev_pct": 6.5,
+        "sga_cogs_pct": 11.0,
+        "fin_rev_pct": 5.9,
+        "fin_op_pct": 16.6,
+        "tax_eff_pct": 9.9,
+        "tax_rev_pct": 5.3,
         "net_income_mrial": 3385276.0
       },
       "bs": {
@@ -329,15 +365,27 @@
       "tno": 1592421,
       "pnl": {
         "revenue": 1546.2,
-        "cogs": 0.0,
+        "cogs": 723.6,
         "gross_profit": 822.5,
+        "op_profit": 570.9,
         "net_income": 487.6,
         "sga": 87.8,
         "overhead": 186.9,
-        "fin_cost": 0.0,
+        "fin_cost": -6.9,
+        "pbt": 585.7,
+        "tax": 98.2,
+        "other_op": -163.8,
+        "non_op": 7.8,
+        "other_net": -156.0,
         "gpm": 53.2,
         "npm": 31.5,
         "ovh_sga_pct": 17.8,
+        "sga_rev_pct": 5.7,
+        "sga_cogs_pct": 12.1,
+        "fin_rev_pct": -0.4,
+        "fin_op_pct": -1.2,
+        "tax_eff_pct": 16.8,
+        "tax_rev_pct": 6.4,
         "net_income_mrial": 4875502.0
       },
       "bs": {
@@ -422,15 +470,27 @@
       "tno": 1612098,
       "pnl": {
         "revenue": 1961.9,
-        "cogs": 0.0,
+        "cogs": 1193.0,
         "gross_profit": 768.9,
+        "op_profit": 830.1,
         "net_income": 644.6,
         "sga": 105.1,
         "overhead": 184.3,
-        "fin_cost": 0.0,
+        "fin_cost": 30.6,
+        "pbt": 865.8,
+        "tax": 221.2,
+        "other_op": 166.3,
+        "non_op": 66.3,
+        "other_net": 232.6,
         "gpm": 39.2,
         "npm": 32.9,
         "ovh_sga_pct": 14.8,
+        "sga_rev_pct": 5.4,
+        "sga_cogs_pct": 8.8,
+        "fin_rev_pct": 1.6,
+        "fin_op_pct": 3.7,
+        "tax_eff_pct": 25.5,
+        "tax_rev_pct": 11.3,
         "net_income_mrial": 6445625.0
       },
       "bs": {
@@ -517,6 +577,86 @@
       "rate_kt": 200.0
     }
   },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "پماد": {
+        "sales_bt": 82.8,
+        "cogs_bt": null,
+        "gp_bt": 45.5,
+        "margin": 54.9,
+        "gp_is_projected": true
+      },
+      "ویال": {
+        "sales_bt": 911.3,
+        "cogs_bt": null,
+        "gp_bt": 353.6,
+        "margin": 38.8,
+        "gp_is_projected": true
+      },
+      "قرص و کپسول": {
+        "sales_bt": 404.0,
+        "cogs_bt": null,
+        "gp_bt": 150.7,
+        "margin": 37.3,
+        "gp_is_projected": true
+      },
+      "اسپری": {
+        "sales_bt": 156.1,
+        "cogs_bt": null,
+        "gp_bt": 68.1,
+        "margin": 43.6,
+        "gp_is_projected": true
+      },
+      "تولید قراردادی": {
+        "sales_bt": 100.0,
+        "cogs_bt": null,
+        "gp_bt": 34.5,
+        "margin": 34.5,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 1713.0,
+      "dps": 1200.0,
+      "pct": 70.1,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/09/30",
+      "eps": 713.0,
+      "dps": 500.0,
+      "pct": 70.1,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1403,
+      "fy_end": "1403/09/30",
+      "eps": 3649.0,
+      "dps": 1550.0,
+      "pct": 42.5,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/09/30",
+      "eps": 627.0,
+      "dps": 1200.0,
+      "pct": 191.4,
+      "src": "codal"
+    }
+  ],
   "subsidiaries": [
     {
       "name": "داروسازی دانا",
