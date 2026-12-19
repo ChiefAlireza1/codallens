@@ -4,170 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>CodalLens | داشبورد فصل‌به‌فصل</title>
-<script src="https://telegram.org/js/telegram-web-app.js">
-// === CODALLENS V7 AI REPORT RENDERER & NEON COPY ===
-let AI_DATA = null;
-
-function _escHtml(s) {
-  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-}
-
-function _fmtInline(s) {
-  let out = _escHtml(s);
-  out = out.replace(/`([^`]+)`/g, '<code class="ai-code">$1</code>');
-  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-  out = out.replace(/\*([^*]+)\*/g, '<em>$1</em>');
-  return out;
-}
-
-function renderAiMarkdown(md) {
-  const lines = String(md || '').split(/\r?\n/);
-  const htmlParts = [];
-  const toc = [];
-  let i = 0, secIdx = 0;
-
-  while (i < lines.length) {
-    const line = lines[i];
-    const tr = line.trim();
-    if (!tr) { i++; continue; }
-
-    // Markdown Table
-    if (tr.startsWith('|') && i + 1 < lines.length && lines[i + 1].trim().startsWith('|') && lines[i + 1].includes('---')) {
-      const parseRow = r => r.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
-      const headers = parseRow(tr);
-      i += 2;
-      const rows = [];
-      while (i < lines.length && lines[i].trim().startsWith('|')) {
-        rows.push(parseRow(lines[i]));
-        i++;
-      }
-      htmlParts.push(
-        `<div class="ai-tbl-wrap"><table class="ai-tbl"><thead><tr>${headers.map(h => `<th>${_fmtInline(h)}</th>`).join('')}</tr></thead>` +
-        `<tbody>${rows.map(r => `<tr>${r.map(c => `<td>${_fmtInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
-      );
-      continue;
-    }
-
-    if (/^---+$/.test(tr)) { htmlParts.push('<hr class="ai-hr"/>'); i++; continue; }
-    if (tr.startsWith('## ')) {
-      secIdx++;
-      const ttl = tr.slice(3).trim();
-      const sid = 'ai-sec-' + secIdx;
-      toc.push({ id: sid, title: ttl });
-      htmlParts.push(`<h2 class="ai-h2" id="${sid}">${_fmtInline(ttl)}</h2>`);
-      i++; continue;
-    }
-    if (tr.startsWith('### ')) { htmlParts.push(`<h3 class="ai-h3">${_fmtInline(tr.slice(4).trim())}</h3>`); i++; continue; }
-    if (tr.startsWith('# ')) { htmlParts.push(`<h1 class="ai-h1">${_fmtInline(tr.slice(2).trim())}</h1>`); i++; continue; }
-
-    if (tr.startsWith('>')) {
-      const qLines = [];
-      while (i < lines.length && lines[i].trim().startsWith('>')) {
-        qLines.push(_fmtInline(lines[i].trim().replace(/^>\s?/, '')));
-        i++;
-      }
-      htmlParts.push(`<blockquote class="ai-quote">${qLines.join('<br/>')}</blockquote>`);
-      continue;
-    }
-
-    if (/^[\*\-]\s+/.test(tr)) {
-      const items = [];
-      while (i < lines.length && /^[\*\-]\s+/.test(lines[i].trim())) {
-        items.push(`<li>${_fmtInline(lines[i].trim().replace(/^[\*\-]\s+/, ''))}</li>`);
-        i++;
-      }
-      htmlParts.push(`<ul class="ai-ul">${items.join('')}</ul>`);
-      continue;
-    }
-
-    if (/^\d+\.\s+/.test(tr)) {
-      const items = [];
-      while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
-        items.push(`<li>${_fmtInline(lines[i].trim().replace(/^\d+\.\s+/, ''))}</li>`);
-        i++;
-      }
-      htmlParts.push(`<ol class="ai-ol">${items.join('')}</ol>`);
-      continue;
-    }
-
-    htmlParts.push(`<p class="ai-p">${_fmtInline(tr)}</p>`);
-    i++;
-  }
-  return { html: htmlParts.join('\n'), toc };
-}
-
-async function loadAiReport(sym) {
-  const pillsEl = document.getElementById('aiMetaPills');
-  const bodyEl = document.getElementById('aiReportBody');
-  const tocEl = document.getElementById('aiToc');
-  const rawEl = document.getElementById('aiRawBox');
-  if (!bodyEl) return;
-  try {
-    const resp = await fetch(`data/ai/${encodeURIComponent(sym)}.json?t=${Date.now()}`);
-    if (!resp.ok) throw new Error('HTTP ' + resp.status);
-    AI_DATA = await resp.json();
-    const st = AI_DATA.stats || {};
-    const mdls = AI_DATA.models_used || {};
-    pillsEl.innerHTML = `
-      <span class="ai-pill ok">✅ گزارش کامل آماده است</span>
-      <span class="ai-pill">مدل سرمقاله‌نویس: <b class="num-ltr">${_escHtml(mdls.chief || 'Gemini 4')}</b></span>
-      <span class="ai-pill">تفکر عمیق: <b class="num-ltr">${fa(st.thought_tokens_total || 0)}</b> توکن</span>
-      <span class="ai-pill">طول گزارش: <b class="num-ltr">${fa(st.report_chars || 0)}</b> کاراکتر</span>
-      <span class="ai-pill">بروزرسانی: <span class="num-ltr">${_escHtml(AI_DATA.generated_utc || '')}</span></span>
-    `;
-    if (rawEl) rawEl.textContent = AI_DATA.neon_prompt || '';
-    const parsed = renderAiMarkdown(AI_DATA.report_md || '');
-    if (parsed.toc.length && tocEl) {
-      tocEl.style.display = 'flex';
-      tocEl.innerHTML = parsed.toc.map(it =>
-        `<a class="ai-toc-chip" href="#${it.id}" onclick="event.preventDefault();document.getElementById('${it.id}').scrollIntoView({behavior:'smooth',block:'start'})">${_escHtml(it.title.replace(/^\d+[\.\)]\s*/, ''))}</a>`
-      ).join('');
-    }
-    bodyEl.innerHTML = `<article class="ai-article">${parsed.html}</article>`;
-  } catch (e) {
-    AI_DATA = null;
-    pillsEl.innerHTML = `<span class="ai-pill">هنوز گزارش هوش مصنوعی برای #${_escHtml(sym)} تولید نشده است</span>`;
-    bodyEl.innerHTML = `<div class="ai-empty">🧠 گزارش جامع هوش مصنوعی این نماد در صف تحلیل سرور قرار دارد.<br/>به‌محض تکمیل، هر ۸ بخش تحلیل بنیادی اینجا نمایش داده می‌شود.</div>`;
-  }
-}
-
-function toggleRawPrompt() {
-  const rawEl = document.getElementById('aiRawBox');
-  if (!rawEl) return;
-  if (!AI_DATA || !AI_DATA.neon_prompt) { alert('پرونده خام این نماد هنوز آماده نشده است.'); return; }
-  rawEl.style.display = (rawEl.style.display === 'block') ? 'none' : 'block';
-}
-
-async function copyNeonPrompt() {
-  const btn = document.getElementById('btnCopyNeon');
-  if (!AI_DATA || !AI_DATA.neon_prompt) { alert('پرونده این نماد هنوز آماده نیست.'); return; }
-  const txt = AI_DATA.neon_prompt;
-  let ok = false;
-  try {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      await navigator.clipboard.writeText(txt);
-      ok = true;
-    }
-  } catch (e) {}
-  if (!ok) {
-    const ta = document.createElement('textarea');
-    ta.value = txt;
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.focus(); ta.select();
-    try { ok = document.execCommand('copy'); } catch (e) {}
-    document.body.removeChild(ta);
-  }
-  if (btn) {
-    const old = btn.innerHTML;
-    btn.innerHTML = ok ? '✅ پرونده کامل کپی شد! حالا در Gemini Neon پیست کن' : '⚠️ باز کردن متن برای کپی دستی';
-    if (!ok) toggleRawPrompt();
-    setTimeout(() => { btn.innerHTML = old; }, 3200);
-  }
-}
-
-</script>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -1076,7 +913,7 @@ function toggleHelp(id, btn) {
   btn.classList.toggle('open', show);
 }
 function openTab(id, btn) {
-  if (id === 'ai' && !AI_DATA && DATA) loadAiReport(DATA.symbol);
+  try { if (id === 'ai' && typeof loadAiReport === 'function' && !AI_DATA && DATA) loadAiReport(DATA.symbol); } catch(_e) {}
   document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('tab-' + id).classList.add('active');
@@ -2016,6 +1853,168 @@ async function init() {
 function openExternal(){ try{ if(window.Telegram&&Telegram.WebApp&&Telegram.WebApp.openLink){ Telegram.WebApp.openLink(location.href); return; } }catch(e){} window.open(location.href,'_blank'); }
 function round1(x) { return Math.round((x || 0) * 10) / 10; }
 init();
+
+// === CODALLENS V7 AI REPORT RENDERER & NEON COPY ===
+let AI_DATA = null;
+
+function _escHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function _fmtInline(s) {
+  let out = _escHtml(s);
+  out = out.replace(/`([^`]+)`/g, '<code class="ai-code">$1</code>');
+  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  out = out.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  return out;
+}
+
+function renderAiMarkdown(md) {
+  const lines = String(md || '').split(/\r?\n/);
+  const htmlParts = [];
+  const toc = [];
+  let i = 0, secIdx = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+    const tr = line.trim();
+    if (!tr) { i++; continue; }
+
+    // Markdown Table
+    if (tr.startsWith('|') && i + 1 < lines.length && lines[i + 1].trim().startsWith('|') && lines[i + 1].includes('---')) {
+      const parseRow = r => r.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
+      const headers = parseRow(tr);
+      i += 2;
+      const rows = [];
+      while (i < lines.length && lines[i].trim().startsWith('|')) {
+        rows.push(parseRow(lines[i]));
+        i++;
+      }
+      htmlParts.push(
+        `<div class="ai-tbl-wrap"><table class="ai-tbl"><thead><tr>${headers.map(h => `<th>${_fmtInline(h)}</th>`).join('')}</tr></thead>` +
+        `<tbody>${rows.map(r => `<tr>${r.map(c => `<td>${_fmtInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+      );
+      continue;
+    }
+
+    if (/^---+$/.test(tr)) { htmlParts.push('<hr class="ai-hr"/>'); i++; continue; }
+    if (tr.startsWith('## ')) {
+      secIdx++;
+      const ttl = tr.slice(3).trim();
+      const sid = 'ai-sec-' + secIdx;
+      toc.push({ id: sid, title: ttl });
+      htmlParts.push(`<h2 class="ai-h2" id="${sid}">${_fmtInline(ttl)}</h2>`);
+      i++; continue;
+    }
+    if (tr.startsWith('### ')) { htmlParts.push(`<h3 class="ai-h3">${_fmtInline(tr.slice(4).trim())}</h3>`); i++; continue; }
+    if (tr.startsWith('# ')) { htmlParts.push(`<h1 class="ai-h1">${_fmtInline(tr.slice(2).trim())}</h1>`); i++; continue; }
+
+    if (tr.startsWith('>')) {
+      const qLines = [];
+      while (i < lines.length && lines[i].trim().startsWith('>')) {
+        qLines.push(_fmtInline(lines[i].trim().replace(/^>\s?/, '')));
+        i++;
+      }
+      htmlParts.push(`<blockquote class="ai-quote">${qLines.join('<br/>')}</blockquote>`);
+      continue;
+    }
+
+    if (/^[\*\-]\s+/.test(tr)) {
+      const items = [];
+      while (i < lines.length && /^[\*\-]\s+/.test(lines[i].trim())) {
+        items.push(`<li>${_fmtInline(lines[i].trim().replace(/^[\*\-]\s+/, ''))}</li>`);
+        i++;
+      }
+      htmlParts.push(`<ul class="ai-ul">${items.join('')}</ul>`);
+      continue;
+    }
+
+    if (/^\d+\.\s+/.test(tr)) {
+      const items = [];
+      while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
+        items.push(`<li>${_fmtInline(lines[i].trim().replace(/^\d+\.\s+/, ''))}</li>`);
+        i++;
+      }
+      htmlParts.push(`<ol class="ai-ol">${items.join('')}</ol>`);
+      continue;
+    }
+
+    htmlParts.push(`<p class="ai-p">${_fmtInline(tr)}</p>`);
+    i++;
+  }
+  return { html: htmlParts.join('\n'), toc };
+}
+
+async function loadAiReport(sym) {
+  const pillsEl = document.getElementById('aiMetaPills');
+  const bodyEl = document.getElementById('aiReportBody');
+  const tocEl = document.getElementById('aiToc');
+  const rawEl = document.getElementById('aiRawBox');
+  if (!bodyEl) return;
+  try {
+    const resp = await fetch(`data/ai/${encodeURIComponent(sym)}.json?t=${Date.now()}`);
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    AI_DATA = await resp.json();
+    const st = AI_DATA.stats || {};
+    const mdls = AI_DATA.models_used || {};
+    pillsEl.innerHTML = `
+      <span class="ai-pill ok">✅ گزارش کامل آماده است</span>
+      <span class="ai-pill">مدل سرمقاله‌نویس: <b class="num-ltr">${_escHtml(mdls.chief || 'Gemini 4')}</b></span>
+      <span class="ai-pill">تفکر عمیق: <b class="num-ltr">${fa(st.thought_tokens_total || 0)}</b> توکن</span>
+      <span class="ai-pill">طول گزارش: <b class="num-ltr">${fa(st.report_chars || 0)}</b> کاراکتر</span>
+      <span class="ai-pill">بروزرسانی: <span class="num-ltr">${_escHtml(AI_DATA.generated_utc || '')}</span></span>
+    `;
+    if (rawEl) rawEl.textContent = AI_DATA.neon_prompt || '';
+    const parsed = renderAiMarkdown(AI_DATA.report_md || '');
+    if (parsed.toc.length && tocEl) {
+      tocEl.style.display = 'flex';
+      tocEl.innerHTML = parsed.toc.map(it =>
+        `<a class="ai-toc-chip" href="#${it.id}" onclick="event.preventDefault();document.getElementById('${it.id}').scrollIntoView({behavior:'smooth',block:'start'})">${_escHtml(it.title.replace(/^\d+[\.\)]\s*/, ''))}</a>`
+      ).join('');
+    }
+    bodyEl.innerHTML = `<article class="ai-article">${parsed.html}</article>`;
+  } catch (e) {
+    AI_DATA = null;
+    pillsEl.innerHTML = `<span class="ai-pill">هنوز گزارش هوش مصنوعی برای #${_escHtml(sym)} تولید نشده است</span>`;
+    bodyEl.innerHTML = `<div class="ai-empty">🧠 گزارش جامع هوش مصنوعی این نماد در صف تحلیل سرور قرار دارد.<br/>به‌محض تکمیل، هر ۸ بخش تحلیل بنیادی اینجا نمایش داده می‌شود.</div>`;
+  }
+}
+
+function toggleRawPrompt() {
+  const rawEl = document.getElementById('aiRawBox');
+  if (!rawEl) return;
+  if (!AI_DATA || !AI_DATA.neon_prompt) { alert('پرونده خام این نماد هنوز آماده نشده است.'); return; }
+  rawEl.style.display = (rawEl.style.display === 'block') ? 'none' : 'block';
+}
+
+async function copyNeonPrompt() {
+  const btn = document.getElementById('btnCopyNeon');
+  if (!AI_DATA || !AI_DATA.neon_prompt) { alert('پرونده این نماد هنوز آماده نیست.'); return; }
+  const txt = AI_DATA.neon_prompt;
+  let ok = false;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(txt);
+      ok = true;
+    }
+  } catch (e) {}
+  if (!ok) {
+    const ta = document.createElement('textarea');
+    ta.value = txt;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus(); ta.select();
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  if (btn) {
+    const old = btn.innerHTML;
+    btn.innerHTML = ok ? '✅ پرونده کامل کپی شد! حالا در Gemini Neon پیست کن' : '⚠️ باز کردن متن برای کپی دستی';
+    if (!ok) toggleRawPrompt();
+    setTimeout(() => { btn.innerHTML = old; }, 3200);
+  }
+}
 </script>
 </body>
 </html>
