@@ -145,6 +145,35 @@
   .dps5-pill { min-width: 72px; padding: 5px 8px; }
 }
 
+
+/* === CODALLENS V5 POLISH === */
+.kpi-math-row {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  direction: ltr; unicode-bidi: isolate; justify-content: flex-end;
+  margin-top: 2px;
+}
+.kpi-old { font-size: 15px; font-weight: 700; color: #78716C; }
+.kpi-arr { font-size: 14px; font-weight: 900; color: #C65D3E; font-family: Arial, sans-serif; }
+.kpi-new { font-size: 21px; font-weight: 900; color: #1C1917; letter-spacing: -0.3px; }
+.pnl-legend {
+  display: flex; align-items: center; justify-content: center;
+  gap: 14px; flex-wrap: wrap; margin-top: 8px; padding-top: 8px;
+  border-top: 1px solid #EFE8DC; font-size: 11.5px; font-weight: 700; color: #574E46;
+}
+.pnl-leg-item { display: inline-flex; align-items: center; gap: 5px; }
+.pnl-dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+.pnl-dot.rev  { background: linear-gradient(180deg, #E28568, #C65D3E); }
+.pnl-dot.gp   { background: linear-gradient(180deg, #EAB34C, #CF8A1E); }
+.pnl-dot.np   { background: linear-gradient(180deg, #439B71, #246847); }
+.pnl-dot.non  { background: rgba(67,155,113,0.45); border: 1px dashed #246847; }
+.pnl-dot.drag { background: rgba(157,23,77,0.12); border: 1.5px dashed #9D174D; }
+.pnl-dot.loss { background: linear-gradient(180deg, #9D174D, #6B0F35); }
+@media (max-width: 680px) {
+  .kpi-old { font-size: 13.5px; }
+  .kpi-new { font-size: 18.5px; }
+  .pnl-legend { gap: 9px; font-size: 10.5px; }
+}
+
 </style>
 <style>
 /* __CODALLENS_MOB_CSS__ */
@@ -185,13 +214,21 @@
       <div class="card span-2">
         <div class="card-head">
           <div>
-            <h2 class="card-title">روند ۵ فصل مجزا: سود خالص با تفکیک غیرعملیاتی (چپ) · سود ناخالص (وسط) · فروش (راست)</h2>
-            <div class="card-sub">ستون سبز پررنگ = سود عملیاتی · سبز کم‌رنگ = سایر درآمد غیرعملیاتی (+) · کادر خط‌چین قرمز = سایر هزینه غیرعملیاتی (−)</div>
+            <h2 class="card-title">عملکرد ۵ فصل اخیر (درآمد، سود ناخالص و سود خالص)</h2>
+            <div class="card-sub">همراه با درصد حاشیه سود روی ستون‌ها و تفکیک اثر اقلام غیرعملیاتی</div>
           </div>
           <button class="q-btn" onclick="toggleHelp('h1', this)">راهنما؟</button>
         </div>
         <div id="h1" class="help-box">در هر فصل از چپ به راست: ستون اول <b>سود/زیان خالص</b> (با تفکیک اثر درآمدها و هزینه‌های غیرعملیاتی دقیقاً مطابق نمودار تلگرامی)، ستون وسط <b>سود ناخالص</b> و ستون راست <b>درآمد عملیاتی (فروش)</b> است.</div>
         <div id="chPnl" class="chart xl"></div>
+        <div class="pnl-legend">
+          <span class="pnl-leg-item"><i class="pnl-dot rev"></i>درآمد عملیاتی</span>
+          <span class="pnl-leg-item"><i class="pnl-dot gp"></i>سود ناخالص</span>
+          <span class="pnl-leg-item"><i class="pnl-dot np"></i>سود خالص</span>
+          <span class="pnl-leg-item"><i class="pnl-dot non"></i>سایر درآمد (+)</span>
+          <span class="pnl-leg-item"><i class="pnl-dot drag"></i>سایر هزینه (−)</span>
+          <span class="pnl-leg-item"><i class="pnl-dot loss"></i>زیان</span>
+        </div>
       </div>
 
       <div class="card span-2">
@@ -915,27 +952,30 @@ async function init() {
   ab.textContent = DATA.latest_audited ? 'حسابرسی شده' : 'حسابرسی نشده';
   ab.className = 'pill ' + (DATA.latest_audited ? 'good' : 'warn');
 
-  // KPI cards — Clean RTL-safe two-line layout (no RTL/LTR reversals or clutter)
+  // KPI cards — Clean RTL-safe two-line layout (V5 minimal & professional)
   const epsPct = (DATA.eps_old && DATA.eps_new) ? Math.round(((DATA.eps_new - DATA.eps_old) / Math.abs(DATA.eps_old)) * 100) : null;
+  const pePct  = (DATA.pe_old && DATA.pe_new && DATA.pe_old > 0) ? Math.round(((DATA.pe_new - DATA.pe_old) / DATA.pe_old) * 100) : null;
   const peBetter = (DATA.pe_old && DATA.pe_new && DATA.pe_new < DATA.pe_old);
   const peWorse  = (DATA.pe_old && DATA.pe_new && DATA.pe_new > DATA.pe_old);
   document.getElementById('kpiRow').innerHTML = `
     <div class="kpi">
-      <div class="kpi-l"><span>سود هر سهم (EPS) چهارفصل</span></div>
-      <div class="kpi-main">
-        <span class="kpi-big num-ltr">${DATA.eps_new != null ? fa(DATA.eps_new) : '—'}</span>
+      <div class="kpi-l"><span class="num-ltr" style="font-size:13px;font-weight:800;color:#3F3731">EPS</span><span style="font-size:11px">ریال</span></div>
+      <div class="kpi-math-row">
+        <span class="kpi-old">${DATA.eps_old != null ? fa(DATA.eps_old) : '—'}</span>
+        <span class="kpi-arr">➜</span>
+        <span class="kpi-new">${DATA.eps_new != null ? fa(DATA.eps_new) : '—'}</span>
         ${epsPct !== null ? `<span class="kpi-badge ${epsPct>=0?'pos':'neg'}">${faSigned(epsPct, 0)}٪</span>` : ''}
       </div>
-      <div class="kpi-s"><span>قبلی:</span><b class="num-ltr">${DATA.eps_old != null ? fa(DATA.eps_old) : '—'}</b><span>ریال (TTM)</span></div>
     </div>
 
     <div class="kpi">
-      <div class="kpi-l"><span>نسبت قیمت به سود (P/E)</span></div>
-      <div class="kpi-main">
-        <span class="kpi-big num-ltr ${peBetter?'c-green':(peWorse?'c-red':'')}">${DATA.pe_new != null ? fa(DATA.pe_new) : '—'}</span>
-        ${DATA.pe_old != null ? `<span class="kpi-badge neu">قبلی: ${fa(DATA.pe_old)}</span>` : ''}
+      <div class="kpi-l"><span class="num-ltr" style="font-size:13px;font-weight:800;color:#3F3731">P/E</span>${DATA.price ? `<span style="font-size:11px">قیمت: <b class="num-ltr">${fa(DATA.price)}</b></span>` : ''}</div>
+      <div class="kpi-math-row">
+        <span class="kpi-old">${DATA.pe_old != null ? fa(DATA.pe_old) : '—'}</span>
+        <span class="kpi-arr">➜</span>
+        <span class="kpi-new ${peBetter?'c-green':(peWorse?'c-red':'')}">${DATA.pe_new != null ? fa(DATA.pe_new) : '—'}</span>
+        ${pePct !== null ? `<span class="kpi-badge ${peBetter?'pos':(peWorse?'neg':'neu')}">${faSigned(pePct, 0)}٪</span>` : ''}
       </div>
-      <div class="kpi-s">${DATA.price ? `قیمت مبنا: <b class="num-ltr">${fa(DATA.price)}</b> ریال` : 'قیمت آنلاین در دسترس نیست'}</div>
     </div>
 
     <div class="kpi">
@@ -944,20 +984,20 @@ async function init() {
         <span class="kpi-big c-orange num-ltr">${fa(last.pnl.revenue)}</span>
         <span style="font-size:12px;color:var(--muted);font-weight:700">م.ت</span>
       </div>
-      <div class="kpi-s">سود خالص فصل: <b class="num-ltr ${last.pnl.net_income>=0?'c-green':'c-red'}">${fa(last.pnl.net_income)}</b> م.ت</div>
+      <div class="kpi-s">سود خالص: <b class="num-ltr ${last.pnl.net_income>=0?'c-green':'c-red'}">${fa(last.pnl.net_income)}</b> م.ت</div>
     </div>
 
     <div class="kpi">
-      <div class="kpi-l"><span>حاشیه‌های سود (${last.label})</span></div>
+      <div class="kpi-l"><span>حاشیه سود (${last.label})</span></div>
       <div class="kpi-margins">
-        <div class="kpi-m-item"><span class="kpi-m-lbl">ناخالص:</span><span class="kpi-m-val c-gold num-ltr">${fa(last.pnl.gpm)}٪</span></div>
-        <div class="kpi-m-item"><span class="kpi-m-lbl">خالص:</span><span class="kpi-m-val ${last.pnl.npm>=0?'c-green':'c-red'} num-ltr">${fa(last.pnl.npm)}٪</span></div>
+        <div class="kpi-m-item"><span class="kpi-m-lbl">ناخالص</span><span class="kpi-m-val c-gold num-ltr">${fa(last.pnl.gpm)}٪</span></div>
+        <div class="kpi-m-item"><span class="kpi-m-lbl">خالص</span><span class="kpi-m-val ${last.pnl.npm>=0?'c-green':'c-red'} num-ltr">${fa(last.pnl.npm)}٪</span></div>
       </div>
-      <div class="kpi-s">نسبت جاری (دارایی÷بدهی جاری): <b class="num-ltr">${fa(last.bs.current_ratio)}</b></div>
+      <div class="kpi-s">نسبت جاری: <b class="num-ltr">${fa(last.bs.current_ratio)}</b></div>
     </div>
   `;
 
-  // 5-Year Dividend Payout Strip (ن-۵۱ / ن-۵۲)
+  // 5-Year Dividend Payout Strip
   const dpsList = (DATA.dps_5y || []).slice(-5);
   const dpsWrap = document.getElementById('dps5Wrap');
   if (dpsWrap && dpsList.length) {
@@ -965,7 +1005,7 @@ async function init() {
     dpsWrap.innerHTML = `
       <div class="dps5-card">
         <div class="dps5-head">
-          <span class="dps5-title">💰 سابقه درصد تقسیم سود مجامع (${fa(dpsList.length)} ساله)</span>
+          <span class="dps5-title">💰 درصد تقسیم سود مجامع (${fa(dpsList.length)} ساله)</span>
           <span class="dps5-avg">میانگین: <span class="num-ltr">${fa(avgPct)}٪</span></span>
         </div>
         <div class="dps5-list">
@@ -985,62 +1025,123 @@ async function init() {
     dpsWrap.innerHTML = '';
   }
 
-  // 1-A) Tall P&L 5Q Chart with Non-Operational Breakdown (matches Telegram quarterly chart)
+  // 1-A) Telegram-grade P&L 5Q Chart: clean gradients, margins on bars, crisp non-op breakdown, zero legend collision
   makeChart('chPnl', (function() {
     const isMob = window.innerWidth < 560;
-    const bw = isMob ? 20 : 38;
-    const opPart = [], nonOpPos = [], nonOpNeg = [], lossPart = [], topCap = [];
+    const bw = isMob ? 22 : 40;
+    const maxVal = Math.max(...qs.map(q => Math.max(q.pnl.revenue || 0, q.pnl.gross_profit || 0, q.pnl.net_income || 0)), 1);
+
+    const gradRev  = new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#E28568' }, { offset: 1, color: '#C65D3E' }]);
+    const gradGp   = new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#EAB34C' }, { offset: 1, color: '#CF8A1E' }]);
+    const gradNp   = new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#439B71' }, { offset: 1, color: '#246847' }]);
+    const gradLoss = new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#9D174D' }, { offset: 1, color: '#6B0F35' }]);
+
+    const opPart = [], nonOpPos = [], nonOpNeg = [], lossPart = [], topCap = [], gpData = [];
 
     qs.forEach(q => {
       const ni = q.pnl.net_income || 0;
+      const gp = q.pnl.gross_profit || 0;
       const oth = q.pnl.other_net || 0;
+      const gpmR = Math.round(q.pnl.gpm || 0);
+      const npmR = Math.round(q.pnl.npm || 0);
+
+      // ستون سود ناخالص: اگر ارتفاع کافی است درصد داخل ستون، وگرنه کنار عدد بالا
+      const gpTall = gp >= maxVal * 0.14;
+      gpData.push({
+        value: gp,
+        itemStyle: { color: gradGp, borderRadius: [7,7,0,0] },
+        label: gpTall ? {
+          show: true, position: 'inside', color: '#FFFFFF', fontFamily: font,
+          fontSize: isMob ? 9.5 : 11, fontWeight: 800, formatter: () => fa(gpmR) + '٪'
+        } : { show: false }
+      });
+
       if (ni < 0) {
-        opPart.push(0);
-        nonOpPos.push(0);
-        nonOpNeg.push(0);
+        opPart.push(0); nonOpPos.push(0); nonOpNeg.push(0);
         lossPart.push({
           value: ni,
-          itemStyle: { color: '#C0395B', borderRadius: [0,0,6,6] },
-          label: { show: true, position: 'bottom', color: '#9D174D', fontWeight: 800, formatter: () => faInt(ni) }
+          itemStyle: { color: gradLoss, borderRadius: [0,0,7,7] },
+          label: {
+            show: true, position: 'bottom', distance: 5, color: '#831843', fontFamily: font,
+            fontSize: isMob ? 9.5 : 11, fontWeight: 800,
+            formatter: () => `${faInt(ni)} (${fa(npmR)}٪)`
+          }
         });
         topCap.push(null);
       } else {
         lossPart.push(0);
+        let core = ni, extra = 0, drag = 0;
         if (oth > 0.5) {
-          const core = Math.max(0, round1(ni - oth));
-          const extra = round1(Math.min(ni, oth));
-          opPart.push({ value: core, itemStyle: { color: '#2D6A4F', borderRadius: extra > 0 ? [0,0,0,0] : [6,6,0,0] } });
-          nonOpPos.push({
-            value: extra,
-            itemStyle: { color: 'rgba(67,155,113,0.42)', borderColor: '#246847', borderWidth: 1.5, borderType: 'dashed', borderRadius: [6,6,0,0] },
-            label: { show: extra >= Math.max(15, ni * 0.16), position: 'inside', color: '#14492F', fontSize: isMob ? 8.5 : 10, fontWeight: 800, formatter: () => '+' + faInt(extra) }
-          });
-          nonOpNeg.push(0);
+          core = Math.max(0, round1(ni - oth));
+          extra = round1(Math.min(ni, oth));
         } else if (oth < -0.5) {
-          const drag = round1(Math.abs(oth));
-          opPart.push({ value: ni, itemStyle: { color: '#2D6A4F', borderRadius: [0,0,0,0] } });
-          nonOpPos.push(0);
-          nonOpNeg.push({
-            value: drag,
-            itemStyle: { color: 'rgba(157,23,77,0.12)', borderColor: '#9D174D', borderWidth: 1.6, borderType: 'dashed', borderRadius: [6,6,0,0] },
-            label: { show: drag >= Math.max(15, ni * 0.14), position: 'inside', color: '#831843', fontSize: isMob ? 8.5 : 10, fontWeight: 800, formatter: () => '−' + faInt(drag) }
-          });
-        } else {
-          opPart.push({ value: ni, itemStyle: { color: '#2D6A4F', borderRadius: [6,6,0,0] } });
-          nonOpPos.push(0);
-          nonOpNeg.push(0);
+          core = ni;
+          drag = round1(Math.abs(oth));
         }
+
+        const coreTall = core >= maxVal * 0.11;
+        opPart.push({
+          value: core,
+          itemStyle: { color: gradNp, borderRadius: (extra > 0 || drag > 0) ? [0,0,0,0] : [7,7,0,0] },
+          label: coreTall ? {
+            show: true, position: 'inside', color: '#FFFFFF', fontFamily: font,
+            fontSize: isMob ? 9.5 : 11, fontWeight: 800, formatter: () => fa(npmR) + '٪'
+          } : { show: false }
+        });
+
+        nonOpPos.push(extra > 0 ? {
+          value: extra,
+          itemStyle: {
+            color: 'rgba(67,155,113,0.42)', borderColor: '#FFFFFF', borderWidth: 1.5,
+            borderType: 'dashed', borderRadius: [7,7,0,0]
+          },
+          label: { show: false }
+        } : 0);
+
+        const dragTall = drag >= maxVal * 0.075;
+        nonOpNeg.push(drag > 0 ? {
+          value: drag,
+          itemStyle: {
+            color: 'rgba(157,23,77,0.08)', borderColor: '#9D174D', borderWidth: 1.5,
+            borderType: 'dashed', borderRadius: [7,7,0,0]
+          },
+          label: dragTall ? {
+            show: true, position: 'inside', color: '#831843', fontFamily: font,
+            fontSize: isMob ? 8.5 : 10, fontWeight: 800, formatter: () => '−' + faInt(drag)
+          } : { show: false }
+        } : 0);
+
         topCap.push({
           value: 0,
-          label: { show: true, position: 'top', distance: 5, color: '#1F5C41', fontFamily: font, fontSize: isMob ? 10 : 11.5, fontWeight: 800, formatter: () => faInt(ni) }
+          label: {
+            show: true, position: 'top', distance: 5, color: '#1F5C41', fontFamily: font,
+            fontSize: isMob ? 9.5 : 11, fontWeight: 800,
+            formatter: () => coreTall ? faInt(ni) : `${faInt(ni)} (${fa(npmR)}٪)`
+          }
         });
       }
     });
 
+    // برچسب بالای ستون سود ناخالص (برای ستون‌های بلند فقط عدد، برای کوتاه‌ها عدد + درصد)
+    const gpTopCap = qs.map(q => {
+      const gp = q.pnl.gross_profit || 0;
+      const gpTall = gp >= maxVal * 0.14;
+      const gpmR = Math.round(q.pnl.gpm || 0);
+      return {
+        value: 0,
+        label: {
+          show: true, position: 'top', distance: 5, color: '#9C6A08', fontFamily: font,
+          fontSize: isMob ? 9.5 : 11, fontWeight: 800,
+          formatter: () => gpTall ? faInt(gp) : `${faInt(gp)} (${fa(gpmR)}٪)`
+        }
+      };
+    });
+
     return {
       __codallens_enhanced: true,
+      legend: { show: false },
       tooltip: {
-        trigger: 'axis', axisPointer: { type: 'shadow' },
+        trigger: 'axis', axisPointer: { type: 'shadow', shadowStyle: { color: 'rgba(198,93,62,0.06)' } },
         backgroundColor: '#1F1D1B', borderColor: '#3A342F', textStyle: { fontFamily: font, color: '#FAF8F5', fontSize: 12 },
         formatter: params => {
           const i = params[0].dataIndex;
@@ -1050,7 +1151,7 @@ async function init() {
           const othClr = oth > 0 ? '#7FD1AE' : (oth < 0 ? '#F6A5B8' : '#CBD5E1');
           return `<div style="direction:rtl;text-align:right;line-height:1.75">
             <b>${q.label}</b><br/>
-            درآمد عملیاتی (فروش): <b dir="ltr" style="color:#F4A282">${fa(p.revenue)}</b> م.ت<br/>
+            درآمد عملیاتی: <b dir="ltr" style="color:#F4A282">${fa(p.revenue)}</b> م.ت<br/>
             سود ناخالص: <b dir="ltr" style="color:#F5CB76">${fa(p.gross_profit)}</b> م.ت (<span dir="ltr">${fa(p.gpm)}٪</span>)<br/>
             ${p.op_profit !== undefined ? `سود عملیاتی: <b dir="ltr">${fa(p.op_profit)}</b> م.ت<br/>` : ''}
             سایر درآمد/هزینه غیرعملیاتی: <b dir="ltr" style="color:${othClr}">${faSigned(oth, 1)}</b> م.ت<br/>
@@ -1058,51 +1159,68 @@ async function init() {
           </div>`;
         }
       },
-      legend: {
-        top: 0, left: 'center',
-        data: ['سود عملیاتی (خالص)', 'سایر درآمد (+)', 'سایر هزینه (−)', 'زیان', 'سود ناخالص', 'درآمد عملیاتی (فروش)'],
-        itemWidth: isMob ? 10 : 13, itemHeight: 8, itemGap: isMob ? 7 : 13,
-        textStyle: { fontFamily: font, fontSize: isMob ? 10 : 11.5 }
+      grid: { left: isMob ? 44 : 58, right: isMob ? 10 : 18, top: 38, bottom: 44 },
+      xAxis: {
+        type: 'category', data: labels,
+        splitArea: { show: true, areaStyle: { color: ['rgba(255,255,255,0)', 'rgba(246,240,231,0.55)'] } },
+        axisLine: { lineStyle: { color: '#D6CEC2' } },
+        axisTick: { show: false },
+        axisLabel: { fontFamily: font, fontWeight: 800, fontSize: isMob ? 10.5 : 12.5, interval: 0, lineHeight: 15, margin: 12, color: '#2D2926', formatter: splitLbl }
       },
-      grid: { left: isMob ? 44 : 58, right: isMob ? 12 : 22, top: isMob ? 64 : 52, bottom: isMob ? 48 : 44 },
-      xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 800, fontSize: isMob ? 10.5 : 12.5, interval: 0, lineHeight: 15, formatter: splitLbl } },
       yAxis: {
-        type: 'value', splitNumber: 5,
-        max: v => (v.max > 0 ? Math.ceil((v.max * 1.16) / 100) * 100 : undefined),
-        name: 'میلیارد تومان', nameGap: 10,
-        nameTextStyle: { fontFamily: font, fontSize: isMob ? 10 : 11.5 },
-        axisLabel: { fontFamily: font, fontSize: isMob ? 10 : 11.5, formatter: faInt },
+        type: 'value', splitNumber: 4,
+        max: v => (v.max > 0 ? Math.ceil((v.max * 1.15) / 100) * 100 : undefined),
+        name: 'میلیارد تومان', nameGap: 14,
+        nameTextStyle: { fontFamily: font, fontSize: isMob ? 10 : 11.5, color: '#78716C', align: 'left' },
+        axisLabel: { fontFamily: font, fontSize: isMob ? 10 : 11.5, color: '#78716C', formatter: faInt },
         splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } }
       },
       series: [
-        { name: 'سود عملیاتی (خالص)', type: 'bar', stack: 'ni', barMaxWidth: bw, barGap: '15%', itemStyle: { color: '#2D6A4F' }, data: opPart },
-        { name: 'سایر درآمد (+)', type: 'bar', stack: 'ni', barMaxWidth: bw, itemStyle: { color: 'rgba(67,155,113,0.42)', borderColor: '#246847', borderWidth: 1.5, borderType: 'dashed' }, data: nonOpPos },
-        { name: 'سایر هزینه (−)', type: 'bar', stack: 'ni', barMaxWidth: bw, itemStyle: { color: 'rgba(157,23,77,0.12)', borderColor: '#9D174D', borderWidth: 1.6, borderType: 'dashed' }, data: nonOpNeg },
-        { name: 'زیان', type: 'bar', stack: 'ni', barMaxWidth: bw, itemStyle: { color: '#C0395B' }, data: lossPart },
+        { name: 'سود عملیاتی', type: 'bar', stack: 'ni', barMaxWidth: bw, barGap: '14%', data: opPart },
+        { name: 'سایر درآمد (+)', type: 'bar', stack: 'ni', barMaxWidth: bw, data: nonOpPos },
+        { name: 'سایر هزینه (−)', type: 'bar', stack: 'ni', barMaxWidth: bw, data: nonOpNeg },
+        { name: 'زیان', type: 'bar', stack: 'ni', barMaxWidth: bw, data: lossPart },
         { name: '__ni_top', type: 'bar', stack: 'ni', barMaxWidth: bw, silent: true, tooltip: { show: false }, itemStyle: { color: 'transparent' }, data: topCap },
+        { name: 'سود ناخالص', type: 'bar', stack: 'gp', barMaxWidth: bw, data: gpData },
+        { name: '__gp_top', type: 'bar', stack: 'gp', barMaxWidth: bw, silent: true, tooltip: { show: false }, itemStyle: { color: 'transparent' }, data: gpTopCap },
         {
-          name: 'سود ناخالص', type: 'bar', barMaxWidth: bw,
-          itemStyle: { color: '#D99B26', borderRadius: [6,6,0,0] },
-          label: { show: true, position: 'top', fontFamily: font, fontSize: isMob ? 9.5 : 11, fontWeight: 700, color: '#9C6A08', formatter: p => faInt(p.value) },
-          labelLayout: { moveOverlap: 'shiftY' },
-          data: qs.map(q => q.pnl.gross_profit)
-        },
-        {
-          name: 'درآمد عملیاتی (فروش)', type: 'bar', barMaxWidth: bw,
-          itemStyle: { color: '#D96B43', borderRadius: [6,6,0,0] },
-          label: { show: true, position: 'top', fontFamily: font, fontSize: isMob ? 10 : 11.5, fontWeight: 800, color: '#9E3E1E', formatter: p => faInt(p.value) },
-          labelLayout: { moveOverlap: 'shiftY' },
+          name: 'درآمد عملیاتی', type: 'bar', barMaxWidth: bw,
+          itemStyle: { color: gradRev, borderRadius: [7,7,0,0] },
+          label: { show: true, position: 'top', distance: 5, fontFamily: font, fontSize: isMob ? 10 : 11.5, fontWeight: 800, color: '#9E3E1E', formatter: p => faInt(p.value) },
           data: qs.map(q => q.pnl.revenue)
         }
       ]
     };
   })());
 
-  // 1-B) Dedicated Dual-Line Margins Chart: Gross Margin + Net Margin (5Q)
+  // 1-B) Dedicated Dual-Line Margins Chart: Smart per-point anti-overlap labels
   makeChart('chMargins', (function() {
     const isMob = window.innerWidth < 560;
     const gpms = qs.map(q => q.pnl.gpm);
     const npms = qs.map(q => q.pnl.npm);
+    const gpmPts = gpms.map((v, i) => ({
+      value: v,
+      label: {
+        show: true,
+        position: v >= npms[i] ? 'top' : 'bottom',
+        distance: 8,
+        fontFamily: font, fontSize: isMob ? 10.5 : 11.5, fontWeight: 800, color: '#9C6A08',
+        backgroundColor: 'rgba(255,253,248,0.88)', padding: [2, 5], borderRadius: 4,
+        formatter: () => fa(v) + '٪'
+      }
+    }));
+    const npmPts = npms.map((v, i) => ({
+      value: v,
+      label: {
+        show: true,
+        position: v > gpms[i] ? 'top' : 'bottom',
+        distance: 8,
+        fontFamily: font, fontSize: isMob ? 10.5 : 11.5, fontWeight: 800,
+        color: v >= 0 ? '#1F5C41' : '#9D174D',
+        backgroundColor: 'rgba(255,253,248,0.88)', padding: [2, 5], borderRadius: 4,
+        formatter: () => fa(v) + '٪'
+      }
+    }));
     return {
       __codallens_enhanced: true,
       tooltip: {
@@ -1119,33 +1237,35 @@ async function init() {
           </div>`;
         }
       },
-      legend: { top: 0, left: 'center', textStyle: { fontFamily: font, fontSize: isMob ? 11 : 12.5 } },
-      grid: { left: isMob ? 42 : 56, right: isMob ? 14 : 24, top: isMob ? 46 : 42, bottom: 44 },
-      xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: isMob ? 10.5 : 12, interval: 0, formatter: splitLbl } },
+      legend: { top: 0, left: 'center', itemGap: 18, textStyle: { fontFamily: font, fontSize: isMob ? 11 : 12.5, fontWeight: 700 } },
+      grid: { left: isMob ? 48 : 60, right: isMob ? 24 : 32, top: 44, bottom: 44 },
+      xAxis: {
+        type: 'category', boundaryGap: true, data: labels,
+        axisLine: { lineStyle: { color: '#D6CEC2' } }, axisTick: { show: false },
+        axisLabel: { fontFamily: font, fontWeight: 700, fontSize: isMob ? 10.5 : 12, interval: 0, color: '#2D2926', formatter: splitLbl }
+      },
       yAxis: {
-        type: 'value', name: 'حاشیه ٪',
-        min: v => Math.floor((Math.min(v.min, 0) - 8) / 5) * 5,
-        max: v => Math.ceil((v.max + 12) / 5) * 5,
-        axisLabel: { fontFamily: font, fontSize: 11, formatter: v => faInt(v) + '٪' },
+        type: 'value', name: 'حاشیه ٪', nameGap: 10,
+        min: v => Math.floor((Math.min(v.min, 0) - 14) / 10) * 10,
+        max: v => Math.ceil((v.max + 16) / 10) * 10,
+        axisLabel: { fontFamily: font, fontSize: 11, color: '#78716C', formatter: v => faInt(v) + '٪' },
         splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } }
       },
       series: [
         {
-          name: 'حاشیه سود ناخالص ٪', type: 'line', smooth: true, symbol: 'circle', symbolSize: 9,
+          name: 'حاشیه ناخالص ٪', type: 'line', smooth: 0.35, symbol: 'circle', symbolSize: 9,
           lineStyle: { width: 3, color: '#D99B26' },
           itemStyle: { color: '#D99B26', borderColor: '#fff', borderWidth: 2 },
-          areaStyle: { color: 'rgba(217,155,38,0.10)' },
-          label: { show: true, position: 'top', distance: 6, fontFamily: font, fontSize: isMob ? 10.5 : 11.5, fontWeight: 800, color: '#9C6A08', formatter: p => fa(p.value) + '٪' },
-          data: gpms
+          areaStyle: { color: 'rgba(217,155,38,0.08)' },
+          data: gpmPts
         },
         {
-          name: 'حاشیه سود خالص ٪', type: 'line', smooth: true, symbol: 'circle', symbolSize: 9,
+          name: 'حاشیه خالص ٪', type: 'line', smooth: 0.35, symbol: 'circle', symbolSize: 9,
           lineStyle: { width: 3, color: '#2D6A4F' },
           itemStyle: { color: '#2D6A4F', borderColor: '#fff', borderWidth: 2 },
-          areaStyle: { color: 'rgba(45,106,79,0.10)' },
-          label: { show: true, position: 'bottom', distance: 6, fontFamily: font, fontSize: isMob ? 10.5 : 11.5, fontWeight: 800, color: '#1F5C41', formatter: p => fa(p.value) + '٪' },
-          markLine: { silent: true, symbol: 'none', lineStyle: { color: '#CBD5E1', type: 'solid', width: 1 }, data: [{ yAxis: 0 }] },
-          data: npms
+          areaStyle: { color: 'rgba(45,106,79,0.08)' },
+          markLine: { silent: true, symbol: 'none', lineStyle: { color: '#CBD5E1', type: 'solid', width: 1.2 }, label: { show: false }, data: [{ yAxis: 0 }] },
+          data: npmPts
         }
       ]
     };
