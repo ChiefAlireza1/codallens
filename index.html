@@ -3,8 +3,171 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CodalLens v3 | داشبورد فصل‌به‌فصل</title>
-<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<title>CodalLens | داشبورد فصل‌به‌فصل</title>
+<script src="https://telegram.org/js/telegram-web-app.js">
+// === CODALLENS V7 AI REPORT RENDERER & NEON COPY ===
+let AI_DATA = null;
+
+function _escHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function _fmtInline(s) {
+  let out = _escHtml(s);
+  out = out.replace(/`([^`]+)`/g, '<code class="ai-code">$1</code>');
+  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  out = out.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  return out;
+}
+
+function renderAiMarkdown(md) {
+  const lines = String(md || '').split(/\r?\n/);
+  const htmlParts = [];
+  const toc = [];
+  let i = 0, secIdx = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+    const tr = line.trim();
+    if (!tr) { i++; continue; }
+
+    // Markdown Table
+    if (tr.startsWith('|') && i + 1 < lines.length && lines[i + 1].trim().startsWith('|') && lines[i + 1].includes('---')) {
+      const parseRow = r => r.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
+      const headers = parseRow(tr);
+      i += 2;
+      const rows = [];
+      while (i < lines.length && lines[i].trim().startsWith('|')) {
+        rows.push(parseRow(lines[i]));
+        i++;
+      }
+      htmlParts.push(
+        `<div class="ai-tbl-wrap"><table class="ai-tbl"><thead><tr>${headers.map(h => `<th>${_fmtInline(h)}</th>`).join('')}</tr></thead>` +
+        `<tbody>${rows.map(r => `<tr>${r.map(c => `<td>${_fmtInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+      );
+      continue;
+    }
+
+    if (/^---+$/.test(tr)) { htmlParts.push('<hr class="ai-hr"/>'); i++; continue; }
+    if (tr.startsWith('## ')) {
+      secIdx++;
+      const ttl = tr.slice(3).trim();
+      const sid = 'ai-sec-' + secIdx;
+      toc.push({ id: sid, title: ttl });
+      htmlParts.push(`<h2 class="ai-h2" id="${sid}">${_fmtInline(ttl)}</h2>`);
+      i++; continue;
+    }
+    if (tr.startsWith('### ')) { htmlParts.push(`<h3 class="ai-h3">${_fmtInline(tr.slice(4).trim())}</h3>`); i++; continue; }
+    if (tr.startsWith('# ')) { htmlParts.push(`<h1 class="ai-h1">${_fmtInline(tr.slice(2).trim())}</h1>`); i++; continue; }
+
+    if (tr.startsWith('>')) {
+      const qLines = [];
+      while (i < lines.length && lines[i].trim().startsWith('>')) {
+        qLines.push(_fmtInline(lines[i].trim().replace(/^>\s?/, '')));
+        i++;
+      }
+      htmlParts.push(`<blockquote class="ai-quote">${qLines.join('<br/>')}</blockquote>`);
+      continue;
+    }
+
+    if (/^[\*\-]\s+/.test(tr)) {
+      const items = [];
+      while (i < lines.length && /^[\*\-]\s+/.test(lines[i].trim())) {
+        items.push(`<li>${_fmtInline(lines[i].trim().replace(/^[\*\-]\s+/, ''))}</li>`);
+        i++;
+      }
+      htmlParts.push(`<ul class="ai-ul">${items.join('')}</ul>`);
+      continue;
+    }
+
+    if (/^\d+\.\s+/.test(tr)) {
+      const items = [];
+      while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
+        items.push(`<li>${_fmtInline(lines[i].trim().replace(/^\d+\.\s+/, ''))}</li>`);
+        i++;
+      }
+      htmlParts.push(`<ol class="ai-ol">${items.join('')}</ol>`);
+      continue;
+    }
+
+    htmlParts.push(`<p class="ai-p">${_fmtInline(tr)}</p>`);
+    i++;
+  }
+  return { html: htmlParts.join('\n'), toc };
+}
+
+async function loadAiReport(sym) {
+  const pillsEl = document.getElementById('aiMetaPills');
+  const bodyEl = document.getElementById('aiReportBody');
+  const tocEl = document.getElementById('aiToc');
+  const rawEl = document.getElementById('aiRawBox');
+  if (!bodyEl) return;
+  try {
+    const resp = await fetch(`data/ai/${encodeURIComponent(sym)}.json?t=${Date.now()}`);
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    AI_DATA = await resp.json();
+    const st = AI_DATA.stats || {};
+    const mdls = AI_DATA.models_used || {};
+    pillsEl.innerHTML = `
+      <span class="ai-pill ok">✅ گزارش کامل آماده است</span>
+      <span class="ai-pill">مدل سرمقاله‌نویس: <b class="num-ltr">${_escHtml(mdls.chief || 'Gemini 4')}</b></span>
+      <span class="ai-pill">تفکر عمیق: <b class="num-ltr">${fa(st.thought_tokens_total || 0)}</b> توکن</span>
+      <span class="ai-pill">طول گزارش: <b class="num-ltr">${fa(st.report_chars || 0)}</b> کاراکتر</span>
+      <span class="ai-pill">بروزرسانی: <span class="num-ltr">${_escHtml(AI_DATA.generated_utc || '')}</span></span>
+    `;
+    if (rawEl) rawEl.textContent = AI_DATA.neon_prompt || '';
+    const parsed = renderAiMarkdown(AI_DATA.report_md || '');
+    if (parsed.toc.length && tocEl) {
+      tocEl.style.display = 'flex';
+      tocEl.innerHTML = parsed.toc.map(it =>
+        `<a class="ai-toc-chip" href="#${it.id}" onclick="event.preventDefault();document.getElementById('${it.id}').scrollIntoView({behavior:'smooth',block:'start'})">${_escHtml(it.title.replace(/^\d+[\.\)]\s*/, ''))}</a>`
+      ).join('');
+    }
+    bodyEl.innerHTML = `<article class="ai-article">${parsed.html}</article>`;
+  } catch (e) {
+    AI_DATA = null;
+    pillsEl.innerHTML = `<span class="ai-pill">هنوز گزارش هوش مصنوعی برای #${_escHtml(sym)} تولید نشده است</span>`;
+    bodyEl.innerHTML = `<div class="ai-empty">🧠 گزارش جامع هوش مصنوعی این نماد در صف تحلیل سرور قرار دارد.<br/>به‌محض تکمیل، هر ۸ بخش تحلیل بنیادی اینجا نمایش داده می‌شود.</div>`;
+  }
+}
+
+function toggleRawPrompt() {
+  const rawEl = document.getElementById('aiRawBox');
+  if (!rawEl) return;
+  if (!AI_DATA || !AI_DATA.neon_prompt) { alert('پرونده خام این نماد هنوز آماده نشده است.'); return; }
+  rawEl.style.display = (rawEl.style.display === 'block') ? 'none' : 'block';
+}
+
+async function copyNeonPrompt() {
+  const btn = document.getElementById('btnCopyNeon');
+  if (!AI_DATA || !AI_DATA.neon_prompt) { alert('پرونده این نماد هنوز آماده نیست.'); return; }
+  const txt = AI_DATA.neon_prompt;
+  let ok = false;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(txt);
+      ok = true;
+    }
+  } catch (e) {}
+  if (!ok) {
+    const ta = document.createElement('textarea');
+    ta.value = txt;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus(); ta.select();
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  if (btn) {
+    const old = btn.innerHTML;
+    btn.innerHTML = ok ? '✅ پرونده کامل کپی شد! حالا در Gemini Neon پیست کن' : '⚠️ باز کردن متن برای کپی دستی';
+    if (!ok) toggleRawPrompt();
+    setTimeout(() => { btn.innerHTML = old; }, 3200);
+  }
+}
+
+</script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -417,6 +580,105 @@
 .tp-neg { min-height: 82px; }
 .pnl-legend { position: relative; z-index: 3; margin-top: 14px !important; }
 
+
+/* === CODALLENS V7 DEDICATED AI TAB === */
+.ai-hero {
+  background: linear-gradient(135deg, #FFFDF9 0%, #F7EFE2 100%);
+  border: 1px solid #E6D9C5;
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ai-hero-title { font-size: 16.5px; font-weight: 900; color: #1C1917; margin: 0 0 4px 0; }
+.ai-hero-sub { font-size: 12px; color: #6B6158; margin: 0; line-height: 1.6; }
+.ai-meta-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.ai-pill {
+  font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+  background: #FFFFFF; border: 1px solid #E3D8C8; color: #4A423B;
+}
+.ai-pill.ok { background: #ECF7F0; border-color: #B7DEC5; color: #1B5E3C; }
+.ai-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ai-btn-neon {
+  background: linear-gradient(135deg, #1E1B18, #3D332B);
+  color: #FFFDF9; border: none; border-radius: 11px;
+  padding: 9px 14px; font-family: inherit; font-size: 12px; font-weight: 800;
+  cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  box-shadow: 0 3px 10px rgba(28,25,23,0.16); transition: transform .15s ease, opacity .15s ease;
+}
+.ai-btn-neon:active { transform: scale(0.97); }
+.ai-btn-sec {
+  background: #FFFDF9; color: #3F3731; border: 1px solid #D9CBB8; border-radius: 11px;
+  padding: 8px 12px; font-family: inherit; font-size: 11.5px; font-weight: 700; cursor: pointer;
+}
+.ai-toc {
+  display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px;
+  padding: 10px 12px; background: #FAF6F0; border: 1px solid #ECE2D4; border-radius: 13px;
+}
+.ai-toc-chip {
+  font-size: 11px; font-weight: 700; color: #4A423B; background: #FFFFFF;
+  border: 1px solid #E5D9C8; border-radius: 999px; padding: 4px 10px;
+  cursor: pointer; text-decoration: none; transition: all .15s;
+}
+.ai-toc-chip:hover { background: #1F1D1B; color: #fff; border-color: #1F1D1B; }
+.ai-article {
+  background: #FFFFFF; border: 1px solid #EBE2D5; border-radius: 16px;
+  padding: 20px 22px; line-height: 1.95; font-size: 13.5px; color: #26221F;
+}
+.ai-h1 { font-size: 18px; font-weight: 900; color: #1C1917; margin: 0 0 12px 0; line-height: 1.5; }
+.ai-h2 {
+  font-size: 15.5px; font-weight: 900; color: #1C1917;
+  margin: 24px 0 10px 0; padding: 8px 12px;
+  background: #FAF5EC; border-right: 4px solid #C65D3E; border-radius: 8px;
+}
+.ai-h3 { font-size: 14px; font-weight: 800; color: #246847; margin: 16px 0 8px 0; }
+.ai-p { margin: 0 0 11px 0; text-align: justify; }
+.ai-quote {
+  margin: 12px 0; padding: 10px 14px; background: #FBF7F0;
+  border-right: 3.5px solid #D99B26; border-radius: 8px;
+  font-size: 12.5px; color: #4A4036; line-height: 1.8;
+}
+.ai-ul, .ai-ol { margin: 6px 0 14px 0; padding-right: 20px; }
+.ai-ul li, .ai-ol li { margin-bottom: 7px; }
+.ai-hr { border: none; border-top: 1px dashed #E2D7C7; margin: 18px 0; }
+.ai-code {
+  font-family: ui-monospace, monospace; font-size: 12px;
+  background: #F4EEE5; color: #8A3A1E; padding: 1px 6px; border-radius: 5px;
+  direction: ltr; unicode-bidi: isolate; display: inline-block;
+}
+.ai-tbl-wrap {
+  width: 100%; overflow-x: auto; margin: 12px 0 16px 0;
+  border: 1px solid #E6DCCE; border-radius: 11px;
+}
+.ai-tbl { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 520px; }
+.ai-tbl th {
+  background: #F6EFE4; color: #2D2723; font-weight: 800;
+  padding: 8px 10px; border-bottom: 1.5px solid #DFD3C1; text-align: right; white-space: nowrap;
+}
+.ai-tbl td {
+  padding: 7px 10px; border-bottom: 1px solid #F0E8DC; color: #302B27; vertical-align: top;
+}
+.ai-tbl tr:nth-child(even) td { background: #FCF9F4; }
+.ai-raw-box {
+  display: none; margin-bottom: 14px; background: #1E1C1A; color: #F2ECE3;
+  border-radius: 12px; padding: 12px; font-family: ui-monospace, monospace;
+  font-size: 11.5px; line-height: 1.6; max-height: 300px; overflow: auto;
+  white-space: pre-wrap; direction: rtl;
+}
+.ai-empty {
+  text-align: center; padding: 34px 18px; color: #6B6158;
+  background: #FFFDF9; border: 1px dashed #D8CBB8; border-radius: 15px;
+}
+@media (max-width: 600px) {
+  .ai-article { padding: 14px 13px; font-size: 13px; }
+  .ai-h2 { font-size: 14.5px; }
+  .ai-tbl { font-size: 11px; }
+}
+
 </style>
 <style>
 /* __CODALLENS_MOB_CSS__ */
@@ -430,7 +692,7 @@
 <div class="wrap">
   <div class="top-bar">
     <div>
-      <div class="brand">@CodalLens v3 · دیتای واقعی فصل‌به‌فصل استخراج‌شده از کدال</div>
+      <div class="brand">@CodalLens · دیتای واقعی فصل‌به‌فصل استخراج‌شده از کدال</div>
       <div class="sym-row">
         <h1 class="sym-title" id="symTitle">#دجابر</h1>
         <span class="pill" id="periodBadge">در حال بارگذاری...</span>
@@ -445,7 +707,8 @@
     <button class="tab-btn" onclick="openTab('prod', this)">📦 محصولات (۵ فصل)</button>
     <button class="tab-btn" onclick="openTab('mat', this)">🧱 مواد، انبار و سربار</button>
     <button class="tab-btn" onclick="openTab('bs', this)">🏦 ترازنامه، وام و نقد</button>
-    <button class="tab-btn" onclick="openTab('fx', this)">💱 ارز و تحلیل AI</button>
+    <button class="tab-btn" onclick="openTab('fx', this)">💱 ارز و زیرمجموعه</button>
+    <button class="tab-btn" onclick="openTab('ai', this)">🧠 تحلیل جامع AI</button>
   </div>
 
   <!-- TAB 1: P&L -->
@@ -689,20 +952,33 @@
         </div>
         <div id="chSub5" class="chart"></div>
       </div>
-
-      <div class="card span-2 ai-card">
-        <div class="card-head">
-          <div>
-            <h2 class="card-title">🧠 تحلیل خودکار هوش مصنوعی (آماده اتصال به Gemini API)</h2>
-            <div class="card-sub">خلاصه خودکار ساخته‌شده از همین دیتای ۵ فصل — در فاز بعدی متن کامل مقایسه‌ای Gemini اینجا می‌نشیند</div>
-          </div>
-        </div>
-        <div id="aiAutoSummary"></div>
-      </div>
     </div>
   </section>
 
-  <div class="foot">CodalLens v3 · تمام ارقام به صورت خودکار از فایل‌های اکسل کدال استخراج و فصل‌به‌فصل شده‌اند</div>
+  
+  <!-- TAB 6: DEDICATED COMPREHENSIVE AI ANALYSIS -->
+  <section id="tab-ai" class="panel">
+    <div class="ai-hero">
+      <div>
+        <h2 class="ai-hero-title">🧠 گزارش پژوهشی جامع هوش مصنوعی (شورای ۳ مرحله‌ای)</h2>
+        <p class="ai-hero-sub">تلفیق ۵ فصل صورت مالی، محصولات و برآوردها، فروش ماهانه جدید، ترازنامه، وام‌ها و گزارش تفسیری مدیریت</p>
+        <div class="ai-meta-pills" id="aiMetaPills">
+          <span class="ai-pill">در حال بارگذاری گزارش...</span>
+        </div>
+      </div>
+      <div class="ai-actions">
+        <button class="ai-btn-neon" id="btnCopyNeon" onclick="copyNeonPrompt()">📋 کپی پرونده جامع برای Gemini Neon</button>
+        <button class="ai-btn-sec" onclick="toggleRawPrompt()">👁️ مشاهده پرونده خام</button>
+      </div>
+    </div>
+    <pre class="ai-raw-box" id="aiRawBox"></pre>
+    <div class="ai-toc" id="aiToc" style="display:none"></div>
+    <div id="aiReportBody">
+      <div class="ai-empty">⏳ در حال دریافت گزارش تحلیلی...</div>
+    </div>
+  </section>
+
+  <div class="foot">CodalLens · تمام ارقام به صورت خودکار از فایل‌های اکسل کدال استخراج و فصل‌به‌فصل شده‌اند</div>
 </div>
 
 <script>
@@ -1726,8 +2002,9 @@ async function init() {
   // Auto summary from real 5Q data
   const prevQ = qs[qs.length - 2];
   const revQoQ = prevQ.pnl.revenue ? Math.round(((last.pnl.revenue - prevQ.pnl.revenue) / prevQ.pnl.revenue) * 100) : 0;
-  document.getElementById('aiAutoSummary').innerHTML = `
-    <div class="ai-sec" style="border-right:4px solid var(--green);background:#F3FAF6;">
+  const _aiOldEl = document.getElementById('aiAutoSummary'); if (_aiOldEl) _aiOldEl.innerHTML = `
+    <div class="ai-sec" style="border-right:4px solid var(--green);
+  loadAiReport(DATA.symbol);background:#F3FAF6;">
       <b>📈 عملکرد فصل اخیر (${last.label}):</b> درآمد عملیاتی به <b>${fa(last.pnl.revenue)} م.ت</b> (${revQoQ>=0?'+':''}${fa(revQoQ)}٪ نسبت به ${prevQ.label}) و سود خالص به <b>${fa(last.pnl.net_income)} م.ت</b> رسید. حاشیه ناخالص از ${fa(prevQ.pnl.gpm)}٪ به <b>${fa(last.pnl.gpm)}٪</b> تغییر کرد.
     </div>
     <div class="ai-sec" style="border-right:4px solid var(--red);background:#FDF2F5;">
