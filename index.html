@@ -542,6 +542,29 @@
   
 }
 
+
+/* === CODALLENS V7.5 LIVE SUBSIDIARY VALUATION === */
+.sub-live-strip {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  margin: 0 0 12px 0; padding: 10px 12px;
+  background: linear-gradient(135deg, #F4FAF6 0%, #FAF6EE 100%);
+  border: 1px solid #D5E8DC; border-radius: 12px; font-size: 12px; color: #2D2723;
+}
+.sub-stat {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: #FFFFFF; border: 1px solid #E2D9CB; border-radius: 9px;
+  padding: 4px 10px; font-weight: 700;
+}
+.sub-stat.hi {
+  background: #1F5E3F; color: #FFFFFF; border-color: #1F5E3F;
+}
+.sub-unlisted {
+  margin-top: 8px; padding: 8px 11px; border-radius: 10px;
+  background: #FAF7F2; border: 1px dashed #DFD4C4;
+  font-size: 11.5px; color: #5E554D; line-height: 1.7;
+}
+.sub-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+
 </style>
 <style>
 /* __CODALLENS_MOB_CSS__ */
@@ -807,13 +830,19 @@
       </div>
 
       <div class="card">
-        <div class="card-head">
+        <div class="card-head" style="flex-wrap:wrap;gap:8px">
           <div>
-            <h2 class="card-title">درآمد سود سهام زیرمجموعه‌ها (آخرین گزارش)</h2>
-            <div class="card-sub">شرکت‌های سرمایه‌پذیر اصلی و درصد مالکیت</div>
+            <h2 class="card-title" id="subCardTitle">ارزش روز زیرمجموعه‌ها و سهم از کل شرکت</h2>
+            <div class="card-sub" id="subCardSub">ارزش لحظه‌ای سهام زیرمجموعه‌های بورسی نسبت به ارزش بازار کل شرکت</div>
+          </div>
+          <div class="sub-chips" id="subModeChips">
+            <button class="chip active" onclick="renderSubsChart('val', this)">💎 ارزش روز (٪ از شرکت)</button>
+            <button class="chip" onclick="renderSubsChart('div', this)">💰 سود سهام پارسال</button>
           </div>
         </div>
+        <div id="subLiveStrip"></div>
         <div id="chSub5" class="chart"></div>
+        <div id="subUnlistedNote"></div>
       </div>
     </div>
   </section>
@@ -1853,15 +1882,8 @@ async function init() {
     });
   }
 
-  // Subsidiaries
-  const subs = DATA.subsidiaries || [];
-  makeChart('chSub5', {
-    tooltip: tip,
-    grid: { left: 105, right: 48, top: 20, bottom: 32 },
-    xAxis: { type: 'value', name: 'م.ت', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
-    yAxis: { type: 'category', data: subs.map(s => `${s.name} (${fa(s.ownership)}٪)`).reverse(), axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 12 } },
-    series: [{ name: 'درآمد سرمایه‌گذاری', type: 'bar', barMaxWidth: 26, itemStyle: { color: '#2D6A4F', borderRadius: [0,6,6,0] }, label: { show: true, position: 'right', fontFamily: font, fontWeight: 800, formatter: p => fa(p.value) + ' م.ت' }, data: subs.map(s => s.income_bt).reverse() }]
-  });
+  // Subsidiaries (Live Valuation + Dividend toggle)
+  renderSubsChart('val');
 
   // Auto summary from real 5Q data
   const prevQ = qs[qs.length - 2];
@@ -2051,6 +2073,158 @@ async function copyNeonPrompt() {
     setTimeout(() => { btn.innerHTML = old; }, 3200);
   }
 }
+
+
+// === CODALLENS V7.5 LIVE SUBSIDIARY VALUATION ENGINE ===
+function _decodeLiveParam() {
+  try {
+    const sp = new URLSearchParams(location.search);
+    const lv = sp.get('lv');
+    if (!lv) return null;
+    let b64 = lv.replace(/-/g, '+').replace(/_/g, '/');
+    while (b64.length % 4) b64 += '=';
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    const txt = new TextDecoder('utf-8').decode(bytes);
+    const c = JSON.parse(txt);
+    return {
+      live: true,
+      ts: c.t,
+      p_last: c.p,
+      mcap_bt: c.m,
+      listed_total_bt: c.tb,
+      listed_total_pct: c.tp,
+      subs: (c.s || []).map(a => ({
+        name: a[0], ownership: a[1], income_bt: a[2],
+        listed: !!a[3], ticker: a[4] || '',
+        sub_mcap_bt: a[5], stake_bt: a[6], pct_parent: a[7]
+      }))
+    };
+  } catch (e) {
+    return null;
+  }
+}
+
+function renderSubsChart(mode, btn) {
+  const chipsWrap = document.getElementById('subModeChips');
+  if (btn && chipsWrap) {
+    chipsWrap.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+  const livePack = _decodeLiveParam() || (DATA && DATA.live_valuation ? Object.assign({ live: false }, DATA.live_valuation) : null);
+  const stripEl = document.getElementById('subLiveStrip');
+  const noteEl = document.getElementById('subUnlistedNote');
+  const titleEl = document.getElementById('subCardTitle');
+  const subEl = document.getElementById('subCardSub');
+
+  const allSubs = (livePack && Array.isArray(livePack.subs) && livePack.subs.length)
+    ? livePack.subs
+    : (DATA.subsidiaries || []).map(s => ({
+        name: s.name, ownership: s.ownership, income_bt: s.income_bt,
+        listed: false, ticker: '', sub_mcap_bt: null, stake_bt: null, pct_parent: null
+      }));
+
+  const listedSubs = allSubs.filter(s => s.listed && s.stake_bt > 0);
+  const unlistedSubs = allSubs.filter(s => !s.listed);
+  const useVal = (mode !== 'div') && listedSubs.length > 0 && livePack && livePack.mcap_bt > 0;
+
+  if (stripEl) {
+    if (livePack && livePack.mcap_bt > 0) {
+      const mcapHemat = (livePack.mcap_bt / 1000).toFixed(2);
+      const badgeTxt = livePack.live ? '🟢 قیمت لحظه‌ای بازار' : '⚪ آخرین بروزرسانی بازار';
+      stripEl.innerHTML = `
+        <div class="sub-live-strip">
+          <span class="sub-stat">${badgeTxt}</span>
+          <span class="sub-stat">ارزش بازار #${_escHtml(DATA.symbol)}: <b dir="ltr">${fa(livePack.mcap_bt)} م.ت</b> (${fa(mcapHemat)} همت)</span>
+          <span class="sub-stat hi">جمع زیرمجموعه‌های بورسی: <b dir="ltr">${fa(livePack.listed_total_bt)} م.ت</b> · <b dir="ltr">${fa(livePack.listed_total_pct)}٪</b> از کل شرکت</span>
+        </div>`;
+    } else {
+      stripEl.innerHTML = '';
+    }
+  }
+
+  if (noteEl) {
+    if (useVal && unlistedSubs.length) {
+      const uTxt = unlistedSubs.map(u => `<b>${_escHtml(u.name)}</b> (${fa(u.ownership)}٪ — سود سال قبل ${fa(u.income_bt)} م.ت)`).join(' · ');
+      noteEl.innerHTML = `<div class="sub-unlisted">🏢 <b>زیرمجموعه‌های غیربورسی</b> (به دلیل نبود تابلوی معاملاتی در درصد بالا لحاظ نشده‌اند): ${uTxt}</div>`;
+    } else {
+      noteEl.innerHTML = '';
+    }
+  }
+
+  const isMob = window.innerWidth <= 680;
+  if (useVal) {
+    if (titleEl) titleEl.textContent = 'ارزش روز زیرمجموعه‌های بورسی و سهم از کل شرکت';
+    if (subEl) subEl.textContent = 'مبلغ سهم شرکت در هر زیرمجموعه (میلیارد تومان) و درصد پوشش از ارزش بازار کل شرکت';
+    const sorted = [...listedSubs].sort((a, b) => (a.stake_bt || 0) - (b.stake_bt || 0));
+    makeChart('chSub5', {
+      tooltip: {
+        trigger: 'axis', axisPointer: { type: 'shadow' },
+        backgroundColor: '#1F1D1B', borderColor: '#3A342F',
+        textStyle: { fontFamily: font, color: '#FAF8F5', fontSize: 12 },
+        formatter: params => {
+          const idx = params[0].dataIndex;
+          const r = sorted[idx];
+          return `<b>${_escHtml(r.name)} [${_escHtml(r.ticker)}]</b><br/>` +
+            `درصد مالکیت: <b dir="ltr">${fa(r.ownership)}٪</b><br/>` +
+            `ارزش بازار کل زیرمجموعه: <b dir="ltr">${fa(r.sub_mcap_bt)} م.ت</b><br/>` +
+            `ارزش سهم #${_escHtml(DATA.symbol)}: <b dir="ltr" style="color:#86EFAC">${fa(r.stake_bt)} م.ت</b><br/>` +
+            `سهم از کل ارزش بازار #${_escHtml(DATA.symbol)}: <b dir="ltr" style="color:#FDE047">${fa(r.pct_parent)}٪</b><br/>` +
+            `سود تقسیمی سال قبل: <b dir="ltr">${fa(r.income_bt)} م.ت</b>`;
+        }
+      },
+      grid: { left: isMob ? 115 : 155, right: isMob ? 115 : 145, top: 24, bottom: 36 },
+      xAxis: {
+        type: 'value', name: 'م.ت',
+        axisLabel: { fontFamily: font, fontSize: 10.5, formatter: fa },
+        splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } }
+      },
+      yAxis: {
+        type: 'category',
+        data: sorted.map(r => `${r.name} [${r.ticker}] (${fa(r.ownership)}٪)`),
+        axisLabel: { fontFamily: font, fontWeight: 800, fontSize: isMob ? 10.5 : 12, color: '#26221F' }
+      },
+      series: [{
+        name: 'ارزش روز سهم شرکت',
+        type: 'bar',
+        barMaxWidth: 32,
+        itemStyle: { color: '#246847', borderRadius: [0, 8, 8, 0] },
+        label: {
+          show: true, position: 'right', distance: 8,
+          fontFamily: font, fontWeight: 800, fontSize: isMob ? 10.5 : 12, color: '#1B4D35',
+          formatter: p => {
+            const r = sorted[p.dataIndex];
+            return `${fa(r.stake_bt)} م.ت (${fa(r.pct_parent)}٪ کل شرکت)`;
+          }
+        },
+        data: sorted.map(r => r.stake_bt)
+      }]
+    });
+  } else {
+    if (titleEl) titleEl.textContent = 'درآمد سود سهام زیرمجموعه‌ها (آخرین گزارش)';
+    if (subEl) subEl.textContent = 'مبلغ سود تقسیمی شناسایی‌شده از شرکت‌های سرمایه‌پذیر';
+    const revSubs = [...allSubs].reverse();
+    makeChart('chSub5', {
+      tooltip: {
+        trigger: 'axis', axisPointer: { type: 'shadow' },
+        backgroundColor: '#1F1D1B', borderColor: '#3A342F',
+        textStyle: { fontFamily: font, color: '#FAF8F5', fontSize: 12 }
+      },
+      grid: { left: isMob ? 105 : 135, right: 75, top: 24, bottom: 36 },
+      xAxis: { type: 'value', name: 'م.ت', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
+      yAxis: { type: 'category', data: revSubs.map(s => `${s.name} (${fa(s.ownership)}٪)`), axisLabel: { fontFamily: font, fontWeight: 700, fontSize: isMob ? 10.5 : 12 } },
+      series: [{
+        name: 'درآمد سرمایه‌گذاری',
+        type: 'bar', barMaxWidth: 28,
+        itemStyle: { color: '#366899', borderRadius: [0, 7, 7, 0] },
+        label: { show: true, position: 'right', distance: 7, fontFamily: font, fontWeight: 800, color: '#244A70', formatter: p => fa(p.value) + ' م.ت' },
+        data: revSubs.map(s => s.income_bt)
+      }]
+    });
+  }
+}
+
 </script>
 </body>
 </html>
