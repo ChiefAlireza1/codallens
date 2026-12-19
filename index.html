@@ -516,6 +516,32 @@
   .ai-tbl { font-size: 11px; }
 }
 
+
+/* === CODALLENS V7.3 CHART HEIGHT & READABILITY UPGRADE === */
+.chart { height: 445px !important; min-height: 445px !important; }
+.chart.xl { height: 540px !important; min-height: 540px !important; }
+#chMargins { height: 435px !important; min-height: 435px !important; }
+#chSga5, #chFin5, #chTax5 { height: 455px !important; min-height: 455px !important; }
+#chProdTrend { height: 545px !important; min-height: 545px !important; }
+#chOvh5, #chBs5, #chCfoNi, #chCf3, #chLoan5, #chFx5, #chMatRate, #chMatFlow, #chInv5 {
+  height: 445px !important; min-height: 445px !important;
+}
+.tp-pos { height: 340px !important; min-height: 340px !important; }
+.tp-neg { min-height: 98px !important; }
+.tp-top-lbl { font-size: 11px; }
+@media (max-width: 680px) {
+  .chart { height: 365px !important; min-height: 365px !important; }
+  .chart.xl { height: 440px !important; min-height: 440px !important; }
+  #chMargins { height: 365px !important; min-height: 365px !important; }
+  #chSga5, #chFin5, #chTax5 { height: 385px !important; min-height: 385px !important; }
+  #chProdTrend { height: 475px !important; min-height: 475px !important; }
+  #chOvh5, #chBs5, #chCfoNi, #chCf3, #chLoan5, #chFx5, #chMatRate, #chMatFlow, #chInv5 {
+    height: 365px !important; min-height: 365px !important;
+  }
+  .tp-pos { height: 270px !important; min-height: 270px !important; }
+  .tp-neg { min-height: 86px !important; }
+}
+
 </style>
 <style>
 /* __CODALLENS_MOB_CSS__ */
@@ -1861,12 +1887,22 @@ function _escHtml(s) {
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
 
+function _toFaDigitsSafe(htmlStr) {
+  const map = {'0':'۰','1':'۱','2':'۲','3':'۳','4':'۴','5':'۵','6':'۶','7':'۷','8':'۸','9':'۹'};
+  return htmlStr.split(/(<code[^>]*>.*?<\/code>|<[^>]+>)/g).map(part => {
+    if (!part || part.startsWith('<')) return part;
+    let t = part.replace(/[0-9]/g, d => map[d]);
+    t = t.replace(/([+\-−]?[۰-۹][۰-۹,./٫٬]*[%٪]?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1</span>');
+    return t;
+  }).join('');
+}
+
 function _fmtInline(s) {
   let out = _escHtml(s);
   out = out.replace(/`([^`]+)`/g, '<code class="ai-code">$1</code>');
   out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   out = out.replace(/\*([^*]+)\*/g, '<em>$1</em>');
-  return out;
+  return _toFaDigitsSafe(out);
 }
 
 function renderAiMarkdown(md) {
