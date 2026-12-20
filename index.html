@@ -2016,11 +2016,15 @@ async function loadAiReport(sym) {
     AI_DATA = await resp.json();
     const st = AI_DATA.stats || {};
     const mdls = AI_DATA.models_used || {};
+    const uniqCount = (mdls.unique_models && mdls.unique_models.length) || st.unique_models_count || 0;
+    const councilBadge = uniqCount > 1
+      ? `<span class="ai-pill ok">🧠 شورای ${fa(st.agents_count || 6)}مغزه (${fa(uniqCount)} مدل مستقل + مناظره)</span>`
+      : `<span class="ai-pill ok">✅ گزارش کامل آماده است</span>`;
     pillsEl.innerHTML = `
-      <span class="ai-pill ok">✅ گزارش کامل آماده است</span>
-      <span class="ai-pill">مدل سرمقاله‌نویس: <b class="num-ltr">${_escHtml(mdls.chief || 'Gemini 4')}</b></span>
-      <span class="ai-pill">تفکر عمیق: <b class="num-ltr">${fa(st.thought_tokens_total || 0)}</b> توکن</span>
+      ${councilBadge}
+      <span class="ai-pill">داور نهایی: <b class="num-ltr">${_escHtml(mdls.chief || 'Gemini 3 Flash')}</b></span>
       <span class="ai-pill">طول گزارش: <b class="num-ltr">${fa(st.report_chars || 0)}</b> کاراکتر</span>
+      <span class="ai-pill">زمان تحلیل: <b class="num-ltr">${fa(st.total_sec || 0)}</b> ثانیه</span>
       <span class="ai-pill">بروزرسانی: <span class="num-ltr">${_escHtml(AI_DATA.generated_utc || '')}</span></span>
     `;
     if (rawEl) rawEl.textContent = AI_DATA.neon_prompt || '';
