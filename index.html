@@ -570,10 +570,13 @@
 .pnl-legend { position: relative; z-index: 5; margin-top: 16px !important; clear: both; }
 
 #chBs5 { height: 475px !important; min-height: 475px !important; }
-.monthly-grid { display:grid; grid-template-columns: 1.4fr 1fr; gap:18px; align-items:start; }
-.monthly-img-wrap { background:#fff; border:1px solid #EAE4DC; border-radius:14px; padding:10px; text-align:center; }
-.monthly-img-wrap img { width:100%; height:auto; border-radius:10px; display:block; cursor:zoom-in; }
-.monthly-cap { background:#FAF7F2; border:1px solid #EAE4DC; border-radius:14px; padding:16px 18px; line-height:1.95; font-size:14px; white-space:pre-line; }
+#tab-monthly .card { padding: 10px; }
+.monthly-full-wrap { width:100%; background:#fff; border-radius:12px; overflow:hidden; text-align:center; }
+.monthly-full-wrap img { width:100%; height:auto; display:block; cursor:zoom-in; }
+.monthly-fs-modal { display:none; position:fixed; inset:0; z-index:99999; background:rgba(15,15,15,.96); align-items:center; justify-content:center; padding:12px; }
+.monthly-fs-modal.open { display:flex; }
+.monthly-fs-modal img { max-width:100vw; max-height:100vh; width:auto; height:auto; object-fit:contain; border-radius:6px; cursor:zoom-out; }
+.monthly-fs-close { position:fixed; top:14px; left:14px; z-index:100000; background:rgba(255,255,255,.16); color:#fff; border:1px solid rgba(255,255,255,.35); border-radius:999px; padding:8px 16px; font-family:inherit; font-size:13px; font-weight:700; cursor:pointer; backdrop-filter:blur(6px); }
 .inv-strip { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 10px; }
 .inv-pill { background:#FAF7F2; border:1px solid #E6DFD5; border-radius:999px; padding:5px 12px; font-size:12px; font-weight:700; color:#3A342F; }
 .mat-note { font-size:12px; color:#7A6F64; background:#FAF7F2; border-right:3px solid #D99B26; padding:6px 10px; border-radius:8px; margin:0 0 8px; }
@@ -878,14 +881,15 @@
   <!-- TAB MONTHLY: LATEST CHANNEL MONTHLY REPORT -->
   <section id="tab-monthly" class="panel">
     <div class="card">
-      <div class="card-head" style="flex-wrap:wrap;gap:10px">
-        <div>
-          <h2 class="card-title" id="monthlyTitle">گزارش عملکرد ماهانه (آخرین پست کانال)</h2>
-          <div class="card-sub" id="monthlySub">همان نمودار و متن دقیق منتشرشده در کانال تلگرام</div>
-        </div>
-        <a id="monthlyFullLink" href="#" target="_blank" class="chip" style="text-decoration:none;display:none">🔍 باز کردن تصویر با کیفیت اصلی</a>
+      <div class="card-head" style="padding:4px 6px 8px;margin:0;flex-wrap:wrap;gap:8px">
+        <h2 class="card-title" id="monthlyTitle" style="margin:0">گزارش عملکرد ماهانه</h2>
+        <button id="monthlyFsBtn" type="button" class="chip active" style="display:none" onclick="openMonthlyFs()">⛶ نمایش تمام‌صفحه</button>
       </div>
-      <div id="monthlyBody" style="padding:18px;text-align:center;color:#7A6F64">در حال بارگذاری گزارش ماهانه...</div>
+      <div id="monthlyBody" style="padding:0;text-align:center;color:#7A6F64">در حال بارگذاری گزارش ماهانه...</div>
+    </div>
+    <div id="monthlyFsModal" class="monthly-fs-modal" onclick="if(event.target===this) closeMonthlyFs()">
+      <button type="button" class="monthly-fs-close" onclick="closeMonthlyFs()">✕ بستن تمام‌صفحه</button>
+      <img id="monthlyFsImg" src="" alt="گزارش ماهانه تمام‌صفحه" onclick="closeMonthlyFs()"/>
     </div>
   </section>
 
@@ -1423,11 +1427,32 @@ function renderProductTrend(pname, chipBtn) {
 }
 
 let MONTHLY_CACHE = {};
+let MONTHLY_IMG_URL = '';
+function openMonthlyFs() {
+  const modal = document.getElementById('monthlyFsModal');
+  const img = document.getElementById('monthlyFsImg');
+  if (!modal || !img || !MONTHLY_IMG_URL) return;
+  img.src = MONTHLY_IMG_URL;
+  modal.classList.add('open');
+  try { if (modal.requestFullscreen) modal.requestFullscreen(); } catch(e) {}
+}
+function closeMonthlyFs() {
+  const modal = document.getElementById('monthlyFsModal');
+  if (modal) modal.classList.remove('open');
+  try { if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen(); } catch(e) {}
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMonthlyFs(); });
+document.addEventListener('fullscreenchange', () => {
+  if (!document.fullscreenElement) {
+    const modal = document.getElementById('monthlyFsModal');
+    if (modal) modal.classList.remove('open');
+  }
+});
+
 async function loadMonthlyReport(sym) {
   const body = document.getElementById('monthlyBody');
   const titleEl = document.getElementById('monthlyTitle');
-  const subEl = document.getElementById('monthlySub');
-  const fullLink = document.getElementById('monthlyFullLink');
+  const fsBtn = document.getElementById('monthlyFsBtn');
   if (!body || !sym) return;
   if (MONTHLY_CACHE[sym]) return;
   body.innerHTML = '<div style="padding:24px;color:#7A6F64">⏳ در حال بارگذاری آخرین گزارش ماهانه...</div>';
@@ -1437,18 +1462,11 @@ async function loadMonthlyReport(sym) {
     const m = await r.json();
     MONTHLY_CACHE[sym] = m;
     if (titleEl) titleEl.textContent = `گزارش عملکرد ماهانه #${sym}` + (m.month ? ` (${m.month})` : '');
-    if (subEl) subEl.textContent = 'دقیقاً همان نمودار و متن منتشرشده در کانال تلگرام';
-    const imgUrl = (m.img || `data/monthly/${encodeURIComponent(sym)}.png`) + `?v=${m.ts || Date.now()}`;
-    if (fullLink) { fullLink.href = imgUrl; fullLink.style.display = 'inline-flex'; }
-    body.style.textAlign = 'right';
-    body.innerHTML = `
-      <div class="monthly-grid">
-        <div class="monthly-img-wrap">
-          <a href="${imgUrl}" target="_blank"><img src="${imgUrl}" alt="گزارش ماهانه ${sym}" loading="lazy"/></a>
-        </div>
-        <div class="monthly-cap">${m.caption_html || 'متن گزارش ماهانه در دسترس نیست.'}</div>
-      </div>`;
+    MONTHLY_IMG_URL = (m.img || `data/monthly/${encodeURIComponent(sym)}.png`) + `?v=${m.ts || Date.now()}`;
+    if (fsBtn) fsBtn.style.display = 'inline-flex';
+    body.innerHTML = `<div class="monthly-full-wrap"><img src="${MONTHLY_IMG_URL}" alt="گزارش ماهانه ${sym}" onclick="openMonthlyFs()" title="برای تمام‌صفحه کلیک کنید"/></div>`;
   } catch (e) {
+    if (fsBtn) fsBtn.style.display = 'none';
     body.innerHTML = `<div style="padding:24px;color:#7A6F64">هنوز فایل گزارش ماهانه برای نماد <b>#${_escHtml(sym)}</b> منتشر نشده است.</div>`;
   }
 }
