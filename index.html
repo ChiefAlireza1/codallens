@@ -453,12 +453,16 @@
   padding: 8px 12px; font-family: inherit; font-size: 11.5px; font-weight: 700; cursor: pointer;
 }
 .ai-toc {
-  display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px;
-  padding: 10px 12px; background: #FAF6F0; border: 1px solid #ECE2D4; border-radius: 13px;
+  display: flex; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  gap: 6px; margin-bottom: 12px; padding: 7px 10px;
+  background: #FAF6F0; border: 1px solid #ECE2D4; border-radius: 12px;
+  scrollbar-width: none;
 }
+.ai-toc::-webkit-scrollbar { display: none; }
 .ai-toc-chip {
+  flex: 0 0 auto; white-space: nowrap;
   font-size: 11px; font-weight: 700; color: #4A423B; background: #FFFFFF;
-  border: 1px solid #E5D9C8; border-radius: 999px; padding: 4px 10px;
+  border: 1px solid #E5D9C8; border-radius: 999px; padding: 3px 10px;
   cursor: pointer; text-decoration: none; transition: all .15s;
 }
 .ai-toc-chip:hover { background: #1F1D1B; color: #fff; border-color: #1F1D1B; }
@@ -778,8 +782,8 @@
         <div id="h3" class="help-box">در صنایعی که مواد اولیه همگن و کیلوگرمی دارند، نرخ خرید در برابر مصرف هشدار تورم هزینه است؛ اما در شرکت‌های دارویی با واحدهای ترکیبی (گرم، کیلو، بسته‌بندی)، ترکیب خرید داخلی/وارداتی معیار دقیق‌تری است.</div>
         <div class="chips" id="matRateChips">
           <button class="chip" data-mode="mix" onclick="renderMatRates('mix', this)">ترکیب داخلی / وارداتی</button>
-          <button class="chip" data-mode="dom" onclick="renderMatRates('dom', this)">نرخ داخلی (کیلو)</button>
-          <button class="chip" data-mode="imp" onclick="renderMatRates('imp', this)">نرخ وارداتی (کیلو)</button>
+          <button class="chip" data-mode="dom" onclick="renderMatRates('dom', this)">شاخص نرخ داخلی (پایه ۱۰۰)</button>
+          <button class="chip" data-mode="imp" onclick="renderMatRates('imp', this)">شاخص نرخ وارداتی (پایه ۱۰۰)</button>
         </div>
         <div id="matRateNote" class="mat-note" style="display:none"></div>
         <div id="chMatRate" class="chart"></div>
@@ -837,9 +841,14 @@
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">مانده وام بانکی و هزینه مالی فصلی (۵ فصل)</h2>
-            <div class="card-sub">ستون: مانده تسهیلات پایان فصل · خط: سود وام پرداختی همان فصل</div>
+            <h2 class="card-title" id="loanCardTitle">گردش وام بانکی (دریافت در برابر تسویه) و سود وام</h2>
+            <div class="card-sub" id="loanCardSub">وام جدید (+) و تسویه اصل (−) کاملاً جدا از سود سهام · خط: سود نقدی وام پرداختی فصل</div>
           </div>
+          <span id="loanEffBadge" class="pill warn" style="display:none;white-space:nowrap"></span>
+        </div>
+        <div class="chips" id="loanChips" style="margin-bottom:8px">
+          <button class="chip active" onclick="renderLoansChart('flow', this)">🔄 دریافت / تسویه و بهره</button>
+          <button class="chip" onclick="renderLoansChart('bal', this)">🏦 مانده کل وام و هزینه مالی</button>
         </div>
         <div id="chLoan5" class="chart"></div>
       </div>
@@ -977,6 +986,7 @@ function _enhanceChartOpt(id, opt) {
       s.label.fontSize = isMob ? 9.5 : Math.min(s.label.fontSize || 11, 11.5);
       s.labelLayout = Object.assign({ moveOverlap: 'shiftY' }, s.labelLayout || {});
       const origFmt = s.label.formatter;
+      if (s.label.keepFmt && origFmt) return;
       s.label.formatter = p => {
         const val = (p && typeof p.value === 'object' && p.value !== null) ? p.value.value : p.value;
         if (typeof val === 'number' && !isNaN(val)) {
@@ -1548,31 +1558,74 @@ function renderMatRates(mode, chipBtn) {
       ],
       series: [
         { name: 'خرید داخلی', type: 'bar', stack: 'mb', barMaxWidth: 34, itemStyle: { color: '#366899' }, data: domB },
-        { name: 'خرید وارداتی', type: 'bar', stack: 'mb', barMaxWidth: 34, itemStyle: { color: '#D96B43', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => fa(Math.round(domB[p.dataIndex] + impB[p.dataIndex])) }, data: impB },
+        { name: 'خرید وارداتی', type: 'bar', stack: 'mb', barMaxWidth: 34, itemStyle: { color: '#D96B43', borderRadius: [6,6,0,0] }, label: { show: true, keepFmt: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => fa(Math.round(domB[p.dataIndex] + impB[p.dataIndex])) }, data: impB },
         { name: 'سهم وارداتی ٪', type: 'line', yAxisIndex: 1, smooth: 0.25, symbolSize: 8, lineStyle: { width: 3, color: '#C0395B' }, itemStyle: { color: '#C0395B' }, label: { show: true, position: 'top', distance: 6, fontFamily: font, fontWeight: 700, fontSize: 10.5, backgroundColor: '#FFFDF8', borderColor: '#C0395B', borderWidth: 1, borderRadius: 10, padding: [2, 6], formatter: p => fa(p.value) + '٪' }, data: impPct }
       ]
     });
     return;
   }
-  if (titleEl) titleEl.textContent = 'نرخ خرید جدید در برابر نرخ مصرف مواد (۵ فصل)';
-  if (subEl) subEl.textContent = 'وقتی نرخ خرید بالای نرخ مصرف می‌رود، تورم هزینه در راه است (م.ریال/کیلو)';
-  if (noteEl) {
-    noteEl.style.display = isMixed ? 'block' : 'none';
-    noteEl.textContent = '⚠️ هشدار: در این شرکت بخش مهمی از مواد با واحد «گرم» یا «عدد» ثبت شده و نرخ کیلوگرمی فقط بخشی از سبد مواد است.';
+  const hasIdx = qs.some(q => (effMode === 'dom' ? q.materials?.dom_buy_idx : q.materials?.imp_buy_idx) != null);
+  const pfx = effMode === 'dom' ? 'dom' : 'imp';
+  const secLbl = effMode === 'dom' ? 'مواد اولیه داخلی' : 'مواد اولیه وارداتی';
+  if (hasIdx) {
+    const buyIdx = qs.map(q => q.materials?.[`${pfx}_buy_idx`] ?? null);
+    const useIdx = qs.map(q => q.materials?.[`${pfx}_use_idx`] ?? null);
+    const lastCov = qs[qs.length - 1]?.materials?.[`${pfx}_buy_cov`] || 0;
+    const lastCnt = qs[qs.length - 1]?.materials?.[`${pfx}_buy_n`] || 0;
+    if (titleEl) titleEl.textContent = `شاخص نرخ خرید در برابر مصرف ${secLbl} (پایه ۱۰۰)`;
+    if (subEl) subEl.textContent = 'فرمول هم‌وزن ردیف‌به‌ردیف (شامل کیلو، گرم و عدد — بدون خطای تغییر ترکیب خرید)';
+    if (noteEl) {
+      noteEl.style.display = 'block';
+      noteEl.style.background = '#F4F8F6';
+      noteEl.style.borderColor = '#C7DFD3';
+      noteEl.style.color = '#1F4D3A';
+      noteEl.textContent = `✅ پوشش شاخص فصل آخر: ${fa(lastCov)}٪ از مبلغ خرید ${secLbl} (${fa(lastCnt)} قلم همسان‌سازی‌شده با پایه ۱۰۰ فصل اول). بالاتر بودن «خرید» از «مصرف» نشانه تورم هزینه در فصل آینده است.`;
+    }
+    makeChart('chMatRate', {
+      tooltip: {
+        ...tip, confine: true,
+        formatter: params => {
+          const i = params[0].dataIndex;
+          const b = buyIdx[i], u = useIdx[i];
+          const bCov = qs[i].materials?.[`${pfx}_buy_cov`] || 0;
+          const uCov = qs[i].materials?.[`${pfx}_use_cov`] || 0;
+          const diff = (b != null && u != null && u > 0) ? Math.round(((b - u) / u) * 1000) / 10 : null;
+          return `<b>${labels[i]} — ${secLbl}</b><br/>` +
+            `<span style="color:#93C5FD">● شاخص نرخ مصرف: <b>${u != null ? fa(u) : '—'}</b> (پوشش ${fa(uCov)}٪)</span><br/>` +
+            `<span style="color:#FDA4AF">● شاخص نرخ خرید جدید: <b>${b != null ? fa(b) : '—'}</b> (پوشش ${fa(bCov)}٪)</span>` +
+            (diff !== null ? `<br/><span>فاصله خرید نسبت به مصرف: <b dir="ltr" style="color:${diff>0?'#FCA5A5':'#6EE7B7'}">${faSigned(diff, 1)}٪</b></span>` : '');
+        }
+      },
+      legend: { top: 2, textStyle: { fontFamily: font, fontSize: 12 } },
+      grid: { left: 48, right: 24, top: 44, bottom: 38 },
+      xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
+      yAxis: { type: 'value', name: 'شاخص (پایه ۱۰۰)', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE7DF' } } },
+      series: [
+        { name: 'شاخص نرخ مصرف', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#366899', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => p.value ? fa(p.value) : '' }, data: useIdx },
+        { name: 'شاخص نرخ خرید جدید', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#C0395B', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => p.value ? fa(p.value) : '' }, data: buyIdx }
+      ]
+    });
+  } else {
+    if (titleEl) titleEl.textContent = 'نرخ خرید جدید در برابر نرخ مصرف مواد (۵ فصل)';
+    if (subEl) subEl.textContent = 'وقتی نرخ خرید بالای نرخ مصرف می‌رود، تورم هزینه در راه است (م.ریال/کیلو)';
+    if (noteEl) {
+      noteEl.style.display = isMixed ? 'block' : 'none';
+      noteEl.textContent = '⚠️ هشدار: در این شرکت بخش مهمی از مواد با واحد «گرم» یا «عدد» ثبت شده و نرخ کیلوگرمی فقط بخشی از سبد مواد است.';
+    }
+    const buyR = qs.map(q => effMode === 'dom' ? q.materials.dom_buy_rate : q.materials.imp_buy_rate);
+    const useR = qs.map(q => effMode === 'dom' ? q.materials.dom_use_rate : q.materials.imp_use_rate);
+    makeChart('chMatRate', {
+      tooltip: { ...tip, confine: true },
+      legend: { top: 2, textStyle: { fontFamily: font, fontSize: 12 } },
+      grid: { left: 54, right: 24, top: 42, bottom: 38 },
+      xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
+      yAxis: { type: 'value', name: 'م.ریال/کیلو', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE7DF' } } },
+      series: [
+        { name: 'نرخ مصرف‌شده فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#366899', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => p.value ? fa(p.value) : '' }, data: useR },
+        { name: 'نرخ خرید جدید فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#C0395B', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => p.value ? fa(p.value) : '' }, data: buyR }
+      ]
+    });
   }
-  const buyR = qs.map(q => effMode === 'dom' ? q.materials.dom_buy_rate : q.materials.imp_buy_rate);
-  const useR = qs.map(q => effMode === 'dom' ? q.materials.dom_use_rate : q.materials.imp_use_rate);
-  makeChart('chMatRate', {
-    tooltip: { ...tip, confine: true },
-    legend: { top: 2, textStyle: { fontFamily: font, fontSize: 12 } },
-    grid: { left: 54, right: 24, top: 42, bottom: 38 },
-    xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
-    yAxis: { type: 'value', name: 'م.ریال/کیلو', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE7DF' } } },
-    series: [
-      { name: 'نرخ مصرف‌شده فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#366899', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => p.value ? fa(p.value) : '' }, data: useR },
-      { name: 'نرخ خرید جدید فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#C0395B', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => p.value ? fa(p.value) : '' }, data: buyR }
-    ]
-  });
 }
 
 async function init() {
@@ -2035,21 +2088,21 @@ async function init() {
       }
     },
     legend: { top: 2, itemGap: 12, textStyle: { fontFamily: font, fontSize: 11.5 } },
-    grid: { left: 56, right: 48, top: 68, bottom: 38 },
+    grid: { left: 46, right: 58, top: 68, bottom: 38 },
     xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 12 } },
     yAxis: [
-      { type: 'value', name: 'م.ت', max: Math.ceil((maxBar * 1.18) / 500) * 500, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE7DF' } } },
-      { type: 'value', name: 'نسبت جاری', min: 0, max: v => Math.ceil((Math.max(2.5, v.max * 1.25)) * 2) / 2, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { show: false } }
+      { type: 'value', position: 'right', name: 'م.ت', max: Math.ceil((maxBar * 1.18) / 500) * 500, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE7DF' } } },
+      { type: 'value', position: 'left', name: 'نسبت جاری', min: 0, max: v => Math.ceil((Math.max(2.5, v.max * 1.25)) * 2) / 2, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { show: false } }
     ],
     series: [
       { name: 'طلب نسیه', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#366899' }, data: rec },
       { name: 'موجودی انبار', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#D99B26' }, data: inv },
       { name: 'پیش‌پرداخت', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#E67E22' }, data: prep },
-      { name: 'پول نقد', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#2D6A4F', borderRadius: [5,5,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 800, fontSize: 11, color: '#1F3A56', formatter: p => fa(Math.round(caTot[p.dataIndex])) }, data: cash },
+      { name: 'پول نقد', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#2D6A4F', borderRadius: [5,5,0,0] }, label: { show: true, keepFmt: true, position: 'top', fontFamily: font, fontWeight: 800, fontSize: 11, color: '#1F3A56', formatter: p => fa(Math.round(caTot[p.dataIndex])) }, data: cash },
       { name: 'پرداختنی تجاری', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#C0395B' }, data: pay },
       { name: 'وام کوتاه‌مدت', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#7B1E3C' }, data: stl },
       { name: 'سود سهام پرداختنی', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#D96B43' }, data: divp },
-      { name: 'مالیات و سایر بدهی', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#7F8C8D', borderRadius: [5,5,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 800, fontSize: 11, color: '#8E1D3B', formatter: p => fa(Math.round(clTot[p.dataIndex])) }, data: othCl },
+      { name: 'مالیات و سایر بدهی', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#7F8C8D', borderRadius: [5,5,0,0] }, label: { show: true, keepFmt: true, position: 'top', fontFamily: font, fontWeight: 800, fontSize: 11, color: '#8E1D3B', formatter: p => fa(Math.round(clTot[p.dataIndex])) }, data: othCl },
       { name: 'نسبت جاری', type: 'line', yAxisIndex: 1, smooth: 0.25, symbolSize: 8, lineStyle: { width: 2.5, type: 'dashed', color: '#1F1D1B' }, itemStyle: { color: '#1F1D1B' }, label: { show: true, position: 'top', distance: 8, fontFamily: font, fontWeight: 800, fontSize: 11, backgroundColor: '#FFFDF8', borderColor: '#1F1D1B', borderWidth: 1, borderRadius: 10, padding: [2, 6], formatter: p => fa(p.value) }, data: cr }
     ]
   });
@@ -2078,24 +2131,104 @@ async function init() {
     series: [
       { name: 'نقد عملیاتی (CFO)', type: 'bar', barMaxWidth: 22, itemStyle: { color: '#C0395B', borderRadius: 4 }, data: qs.map(q => q.cf.cfo) },
       { name: 'سرمایه‌گذاری (CFI)', type: 'bar', barMaxWidth: 22, itemStyle: { color: '#2D6A4F', borderRadius: 4 }, data: qs.map(q => q.cf.cfi) },
-      { name: 'تأمین مالی/وام (CFF)', type: 'bar', barMaxWidth: 22, itemStyle: { color: '#D99B26', borderRadius: 4 }, data: qs.map(q => q.cf.cff) }
+      { name: 'تأمین مالی کل (CFF)', type: 'bar', barMaxWidth: 22, itemStyle: { color: '#D99B26', borderRadius: 4 }, data: qs.map(q => q.cf.cff) }
     ]
   });
 
-  makeChart('chLoan5', {
-    tooltip: tip,
-    legend: { bottom: 0, textStyle: { fontFamily: font, fontSize: 12 } },
-    grid: { left: 50, right: 50, top: 28, bottom: 52 },
-    xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
-    yAxis: [
-      { type: 'value', name: 'مانده وام', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
-      { type: 'value', name: 'هزینه مالی فصل', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { show: false } }
-    ],
-    series: [
-      { name: 'مانده تسهیلات بانکی', type: 'bar', barMaxWidth: 32, itemStyle: { color: '#C0395B', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontSize: 11, formatter: p => fa(p.value) }, data: qs.map(q => q.bs.loans) },
-      { name: 'هزینه مالی فصل', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 9, lineStyle: { width: 3, color: '#D99B26' }, itemStyle: { color: '#D99B26' }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 800, color: '#9C6A08', formatter: p => fa(p.value) }, data: qs.map(q => q.pnl.fin_cost) }
-    ]
-  });
+  window.renderLoansChart = function(mode, btn) {
+    if (btn) {
+      document.querySelectorAll('#loanChips .chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+    }
+    const tEl = document.getElementById('loanCardTitle');
+    const sEl = document.getElementById('loanCardSub');
+    const bEl = document.getElementById('loanEffBadge');
+    const hasFlow = qs.some(q => (q.cf?.loan_in || 0) > 0 || (q.cf?.loan_out || 0) > 0);
+    // Compute TTM effective annual interest rate (4 latest quarters cash interest / avg loan balance)
+    const last4 = qs.slice(-4);
+    const ttmInt = last4.reduce((a, q) => a + (q.cf?.loan_int || 0), 0);
+    let avgBalSum = 0, avgBalCnt = 0;
+    const startIdx = Math.max(0, qs.length - 4);
+    for (let i = startIdx; i < qs.length; i++) {
+      const curB = qs[i].bs?.loans || 0;
+      const prvB = i > 0 ? (qs[i - 1].bs?.loans || curB) : curB;
+      avgBalSum += (curB + prvB) / 2;
+      avgBalCnt++;
+    }
+    const avgBal = avgBalCnt > 0 ? (avgBalSum / avgBalCnt) : 0;
+    const effRate = (avgBal > 0 && ttmInt > 0) ? Math.round((ttmInt / avgBal) * 1000) / 10 : null;
+    if (bEl) {
+      if (effRate !== null) {
+        bEl.style.display = 'inline-flex';
+        bEl.textContent = `نرخ بهره مؤثر سالانه (۴فصل): ${fa(effRate)}٪`;
+      } else {
+        bEl.style.display = 'none';
+      }
+    }
+    if (mode === 'flow' && hasFlow) {
+      if (tEl) tEl.textContent = 'گردش وام بانکی (دریافت در برابر تسویه) و سود وام';
+      if (sEl) sEl.textContent = 'وام جدید (+) و تسویه اصل (−) کاملاً جدا از سود سهام · خط: سود نقدی وام پرداختی همان فصل';
+      const lIn = qs.map(q => round1(q.cf?.loan_in || 0));
+      const lOutNeg = qs.map(q => -round1(q.cf?.loan_out || 0));
+      const lInt = qs.map(q => round1(q.cf?.loan_int || 0));
+      makeChart('chLoan5', {
+        tooltip: {
+          trigger: 'axis', confine: true, axisPointer: { type: 'shadow' },
+          backgroundColor: '#1F1D1B', borderColor: '#3A342F',
+          textStyle: { fontFamily: font, color: '#FAF8F5', fontSize: 12 },
+          formatter: params => {
+            const i = params[0].dataIndex;
+            const q = qs[i];
+            const lin = q.cf?.loan_in || 0;
+            const lout = q.cf?.loan_out || 0;
+            const lnet = round1(lin - lout);
+            const lint = q.cf?.loan_int || 0;
+            const bal = q.bs?.loans || 0;
+            const pbal = i > 0 ? (qs[i - 1].bs?.loans || bal) : bal;
+            const mid = (bal + pbal) / 2;
+            const qRate = (mid > 0 && lint > 0) ? Math.round((lint * 4 / mid) * 1000) / 10 : null;
+            return `<b>${labels[i]}</b><br/>` +
+              `<span style="color:#6EE7B7">▲ وام جدید دریافتی: <b dir="ltr">+${fa(lin)} م.ت</b></span><br/>` +
+              `<span style="color:#FDA4AF">▼ تسویه اصل وام: <b dir="ltr">−${fa(lout)} م.ت</b></span><br/>` +
+              `<span>● خالص تغییر وام (بدون سود سهام): <b dir="ltr">${faSigned(lnet, 1)} م.ت</b></span><br/>` +
+              `<span style="color:#FCD34D">● سود نقدی وام پرداختی: <b dir="ltr">${fa(lint)} م.ت</b></span><br/>` +
+              `<span>● مانده کل وام پایان فصل: <b dir="ltr">${fa(bal)} م.ت</b></span>` +
+              (qRate !== null ? `<br/><span style="color:#CBD5E1;font-size:11px">نرخ تقریبی فصل (بر میانگین اول/آخر): ${fa(qRate)}٪</span>` : '');
+          }
+        },
+        legend: { top: 2, textStyle: { fontFamily: font, fontSize: 11.5 } },
+        grid: { left: 48, right: 54, top: 44, bottom: 40 },
+        xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
+        yAxis: [
+          { type: 'value', position: 'right', name: 'م.ت (وام)', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
+          { type: 'value', position: 'left', name: 'بهره نقدی', min: 0, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { show: false } }
+        ],
+        series: [
+          { name: 'وام جدید (+)', type: 'bar', stack: 'lf', barMaxWidth: 30, itemStyle: { color: '#2D6A4F', borderRadius: [5,5,0,0] }, label: { show: true, keepFmt: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, color: '#1E5631', formatter: p => p.value > 0 ? ('+' + fa(Math.round(p.value))) : '' }, data: lIn },
+          { name: 'تسویه اصل (−)', type: 'bar', stack: 'lf', barMaxWidth: 30, itemStyle: { color: '#C0395B', borderRadius: [0,0,5,5] }, label: { show: true, keepFmt: true, position: 'bottom', fontFamily: font, fontWeight: 700, fontSize: 10.5, color: '#9E1B3B', formatter: p => p.value < 0 ? ('−' + fa(Math.round(Math.abs(p.value)))) : '' }, data: lOutNeg },
+          { name: 'سود نقدی وام', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 8.5, lineStyle: { width: 3, color: '#D99B26' }, itemStyle: { color: '#D99B26' }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 800, color: '#9C6A08', formatter: p => fa(p.value) }, data: lInt }
+        ]
+      });
+    } else {
+      if (tEl) tEl.textContent = 'مانده وام بانکی و هزینه مالی فصلی (۵ فصل)';
+      if (sEl) sEl.textContent = 'ستون: مانده تسهیلات پایان فصل (م.ت) · خط: هزینه مالی سود و زیان همان فصل';
+      makeChart('chLoan5', {
+        tooltip: tip,
+        legend: { top: 2, textStyle: { fontFamily: font, fontSize: 12 } },
+        grid: { left: 50, right: 54, top: 44, bottom: 40 },
+        xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
+        yAxis: [
+          { type: 'value', position: 'right', name: 'مانده وام', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
+          { type: 'value', position: 'left', name: 'هزینه مالی فصل', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { show: false } }
+        ],
+        series: [
+          { name: 'مانده تسهیلات بانکی', type: 'bar', barMaxWidth: 32, itemStyle: { color: '#C0395B', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontSize: 11, formatter: p => fa(p.value) }, data: qs.map(q => q.bs.loans) },
+          { name: 'هزینه مالی فصل', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 9, lineStyle: { width: 3, color: '#D99B26' }, itemStyle: { color: '#D99B26' }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 800, color: '#9C6A08', formatter: p => fa(p.value) }, data: qs.map(q => q.pnl.fin_cost) }
+        ]
+      });
+    }
+  };
+  renderLoansChart('flow');
 
   // 5) FX 5Q + Next Q Estimate
   const allTags = new Set();
@@ -2293,9 +2426,21 @@ async function loadAiReport(sym) {
     if (rawEl) rawEl.textContent = AI_DATA.neon_prompt || '';
     const parsed = renderAiMarkdown(AI_DATA.report_md || '');
     if (parsed.toc.length && tocEl) {
+      const _shortToc = t => {
+        const s = String(t || '').replace(/^[\d۰-۹]+[\.\)]\s*/, '').trim();
+        if (s.includes('جمع‌بندی') || s.includes('سی‌ثانیه')) return 'جمع‌بندی';
+        if (s.includes('سودآوری') || s.includes('ترکیب محصولات')) return 'سودآوری';
+        if (s.includes('ماهانه') || s.includes('سناریوسازی')) return 'ماهانه و EPS';
+        if (s.includes('مواد اولیه') || s.includes('انبار')) return 'مواد و ارز';
+        if (s.includes('مجامع') || s.includes('ویس')) return 'مجامع';
+        if (s.includes('دروغ‌سنج') || s.includes('نقدینگی') || s.includes('وام')) return 'نقد و وام';
+        if (s.includes('کفه ترازو') || s.includes('ریسک')) return 'ریسک‌ها';
+        if (s.includes('مناظره') || s.includes('پشت‌پرده')) return 'مناظره';
+        return s.split(/[:(،–-]/)[0].trim().slice(0, 18);
+      };
       tocEl.style.display = 'flex';
-      tocEl.innerHTML = parsed.toc.map(it =>
-        `<a class="ai-toc-chip" href="#${it.id}" onclick="event.preventDefault();document.getElementById('${it.id}').scrollIntoView({behavior:'smooth',block:'start'})">${_escHtml(it.title.replace(/^\d+[\.\)]\s*/, ''))}</a>`
+      tocEl.innerHTML = parsed.toc.map((it, idx) =>
+        `<a class="ai-toc-chip" href="#${it.id}" title="${_escHtml(it.title)}" onclick="event.preventDefault();document.getElementById('${it.id}').scrollIntoView({behavior:'smooth',block:'start'})">${fa(idx + 1)}. ${_escHtml(_shortToc(it.title))}</a>`
       ).join('');
     }
     bodyEl.innerHTML = `<article class="ai-article">${parsed.html}</article>`;

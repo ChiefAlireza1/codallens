@@ -3,11 +3,11 @@
   "latest_end_date": "1405/06/31",
   "latest_months": 9,
   "latest_audited": false,
-  "price": 73130.0,
+  "price": null,
   "eps_old": 3483,
   "eps_new": 5960,
-  "pe_old": 21.0,
-  "pe_new": 12.3,
+  "pe_old": null,
+  "pe_new": null,
   "product_names": [
     "ویال",
     "قرص و کپسول",
@@ -75,7 +75,12 @@
       "cf": {
         "cfo": 101.3,
         "cfi": -3.8,
-        "cff": -7.9
+        "cff": -7.9,
+        "loan_in": 99.1,
+        "loan_out": 0.0,
+        "loan_net": 99.1,
+        "loan_int": 0.0,
+        "div_paid": 107.0
       },
       "products": {
         "شربت و قطره": {
@@ -127,7 +132,19 @@
         "imp_buy_rate": 13.43,
         "imp_use_rate": 10.48,
         "dom_kg_share": 26.0,
-        "imp_kg_share": 77.2
+        "imp_kg_share": 77.2,
+        "dom_buy_idx": 111.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 2,
+        "imp_buy_idx": 56.9,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 3,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 3
       },
       "fx": {
         "out_دلار": {
@@ -198,7 +215,12 @@
       "cf": {
         "cfo": -30.5,
         "cfi": 16.6,
-        "cff": -47.0
+        "cff": -47.0,
+        "loan_in": 79.0,
+        "loan_out": 91.8,
+        "loan_net": -12.8,
+        "loan_int": 13.9,
+        "div_paid": 20.3
       },
       "products": {
         "پماد": {
@@ -250,7 +272,19 @@
         "imp_buy_rate": 32.02,
         "imp_use_rate": null,
         "dom_kg_share": 48.3,
-        "imp_kg_share": 97.3
+        "imp_kg_share": 97.3,
+        "dom_buy_idx": 168.6,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 132.2,
+        "dom_use_cov": 95.0,
+        "dom_use_n": 2,
+        "imp_buy_idx": 89.0,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
       },
       "fx": {
         "out_درهم": {
@@ -335,7 +369,12 @@
       "cf": {
         "cfo": 19.9,
         "cfi": 13.2,
-        "cff": -5.7
+        "cff": -5.7,
+        "loan_in": 45.6,
+        "loan_out": 27.0,
+        "loan_net": 18.7,
+        "loan_int": 2.4,
+        "div_paid": 21.9
       },
       "products": {
         "پماد": {
@@ -381,7 +420,19 @@
         "imp_buy_rate": 61.31,
         "imp_use_rate": 53.15,
         "dom_kg_share": 52.8,
-        "imp_kg_share": 36.2
+        "imp_kg_share": 36.2,
+        "dom_buy_idx": 196.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 142.4,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": 15.6,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 3,
+        "imp_use_idx": 43.6,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 2
       },
       "fx": {
         "out_دلار": {
@@ -452,7 +503,12 @@
       "cf": {
         "cfo": 8.7,
         "cfi": 15.0,
-        "cff": -20.6
+        "cff": -20.6,
+        "loan_in": 138.6,
+        "loan_out": 149.8,
+        "loan_net": -11.2,
+        "loan_int": 19.6,
+        "div_paid": 10.1
       },
       "products": {
         "پماد": {
@@ -498,7 +554,19 @@
         "imp_buy_rate": 277.83,
         "imp_use_rate": 187.23,
         "dom_kg_share": 85.7,
-        "imp_kg_share": 106.4
+        "imp_kg_share": 106.4,
+        "dom_buy_idx": 319.3,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 203.3,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": 584.5,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 2,
+        "imp_use_idx": 67.8,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 3
       },
       "fx": {
         "out_یورو": {
@@ -569,7 +637,12 @@
       "cf": {
         "cfo": -237.5,
         "cfi": 5.3,
-        "cff": 185.0
+        "cff": 185.0,
+        "loan_in": 406.6,
+        "loan_out": 166.9,
+        "loan_net": 239.7,
+        "loan_int": 32.1,
+        "div_paid": 22.6
       },
       "products": {
         "پماد": {
@@ -615,7 +688,19 @@
         "imp_buy_rate": 215.41,
         "imp_use_rate": 278.57,
         "dom_kg_share": 4.1,
-        "imp_kg_share": 75.2
+        "imp_kg_share": 75.2,
+        "dom_buy_idx": 551.2,
+        "dom_buy_cov": 93.7,
+        "dom_buy_n": 2,
+        "dom_use_idx": 134.7,
+        "dom_use_cov": 28.7,
+        "dom_use_n": 1,
+        "imp_buy_idx": 23.9,
+        "imp_buy_cov": 24.9,
+        "imp_buy_n": 2,
+        "imp_use_idx": 22.1,
+        "imp_use_cov": 15.3,
+        "imp_use_n": 2
       },
       "fx": {
         "out_یورو": {
