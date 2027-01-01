@@ -1,0 +1,971 @@
+{
+  "symbol": "ارفع",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 19760.0,
+  "eps_old": 2528,
+  "eps_new": 2775,
+  "pe_old": 7.8,
+  "pe_new": 7.1,
+  "product_names": [
+    "شمش فولادی"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1445520,
+      "pnl": {
+        "revenue": 7725.4,
+        "cogs": 6606.4,
+        "gross_profit": 1119.0,
+        "op_profit": 937.0,
+        "net_income": 951.9,
+        "sga": 159.6,
+        "overhead": 2620.2,
+        "fin_cost": -42.6,
+        "pbt": 982.0,
+        "tax": 30.1,
+        "other_op": -22.5,
+        "non_op": 2.4,
+        "other_net": -20.0,
+        "gpm": 14.5,
+        "npm": 12.3,
+        "ovh_sga_pct": 36.0,
+        "sga_rev_pct": 2.1,
+        "sga_cogs_pct": 2.4,
+        "fin_rev_pct": -0.6,
+        "fin_op_pct": -4.5,
+        "tax_eff_pct": 3.1,
+        "tax_op_pct": 3.1,
+        "other_op_in": 13.9,
+        "other_op_ex": -36.3,
+        "inv_in": 0.0,
+        "other_non": 2.4,
+        "tax_rev_pct": 0.4,
+        "net_income_mrial": 9519462.0
+      },
+      "bs": {
+        "ca": 14187.2,
+        "cl": 15853.7,
+        "current_ratio": 0.89,
+        "cash": 600.3,
+        "receivables": 7024.9,
+        "inventory": 5781.5,
+        "prepayments": 760.5,
+        "payables": 8296.9,
+        "loans": 1736.2,
+        "st_loans": 1736.2,
+        "lt_loans": 0.0,
+        "div_payable": 3507.5,
+        "tax_payable": 439.1,
+        "short_inv": 20.0,
+        "retained_earnings": 3708.8,
+        "capital": 1200.0,
+        "capital_mrial": 12000000.0,
+        "equity": 4988.8
+      },
+      "cf": {
+        "cfo": 3019.2,
+        "cfi": -715.8,
+        "cff": -2109.8,
+        "loan_in": 131.8,
+        "loan_out": 868.5,
+        "loan_net": -736.7,
+        "loan_int": 210.0,
+        "div_paid": 1153.1
+      },
+      "products": {
+        "شمش فولادی": {
+          "sales_bt": 7725.4,
+          "cogs_bt": 6606.4,
+          "gp_bt": 1119.0,
+          "margin": 14.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 3316.0,
+        "dom_use_bt": 3532.8,
+        "dom_end_bt": 1262.2,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.2,
+        "dom_buy_cov": 88.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 96.4,
+        "dom_use_n": 6,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.23,
+          "rial_bt": 22.6,
+          "rate_kt": 96.7
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 16.21,
+          "rial_bt": 315.9,
+          "rate_kt": 19.5
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 12.8
+        },
+        "out_ریال عمان": {
+          "curr": "ریال عمان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1476221,
+      "pnl": {
+        "revenue": 8398.3,
+        "cogs": 6852.2,
+        "gross_profit": 1546.0,
+        "op_profit": 1618.7,
+        "net_income": 1508.8,
+        "sga": 137.0,
+        "overhead": 1908.8,
+        "fin_cost": 84.2,
+        "pbt": 1543.7,
+        "tax": 35.0,
+        "other_op": 209.7,
+        "non_op": 9.2,
+        "other_net": 218.9,
+        "gpm": 18.4,
+        "npm": 18.0,
+        "ovh_sga_pct": 24.4,
+        "sga_rev_pct": 1.6,
+        "sga_cogs_pct": 2.0,
+        "fin_rev_pct": 1.0,
+        "fin_op_pct": 5.2,
+        "tax_eff_pct": 2.3,
+        "tax_op_pct": 2.3,
+        "other_op_in": 163.8,
+        "other_op_ex": 45.8,
+        "inv_in": 0.0,
+        "other_non": 9.2,
+        "tax_rev_pct": 0.4,
+        "net_income_mrial": 15087665.0
+      },
+      "bs": {
+        "ca": 14933.0,
+        "cl": 15644.8,
+        "current_ratio": 0.95,
+        "cash": 1032.7,
+        "receivables": 5436.2,
+        "inventory": 5706.5,
+        "prepayments": 2737.7,
+        "payables": 9834.5,
+        "loans": 1330.9,
+        "st_loans": 1330.9,
+        "lt_loans": 0.0,
+        "div_payable": 2361.9,
+        "tax_payable": 274.9,
+        "short_inv": 20.0,
+        "retained_earnings": 5218.7,
+        "capital": 1200.0,
+        "capital_mrial": 12000000.0,
+        "equity": 6498.7
+      },
+      "cf": {
+        "cfo": 2687.7,
+        "cfi": -508.9,
+        "cff": -1745.0,
+        "loan_in": 250.0,
+        "loan_out": 712.0,
+        "loan_net": -462.0,
+        "loan_int": 137.4,
+        "div_paid": 1145.5
+      },
+      "products": {
+        "شمش فولادی": {
+          "sales_bt": 8398.3,
+          "cogs_bt": 6852.2,
+          "gp_bt": 1546.0,
+          "margin": 18.4
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 4094.4,
+        "dom_use_bt": 4394.7,
+        "dom_end_bt": 961.9,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 124.5,
+        "dom_buy_cov": 96.5,
+        "dom_buy_n": 5,
+        "dom_use_idx": 123.4,
+        "dom_use_cov": 89.2,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.07,
+          "rial_bt": 113.7,
+          "rate_kt": 106.5
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": -0.07,
+          "rial_bt": 93.9,
+          "rate_kt": null
+        },
+        "out_روبل": {
+          "curr": "روبل",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 0.05,
+          "rial_bt": 0.0,
+          "rate_kt": 0.1
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1532357,
+      "pnl": {
+        "revenue": 8063.7,
+        "cogs": 7182.9,
+        "gross_profit": 880.8,
+        "op_profit": 1591.1,
+        "net_income": 1739.1,
+        "sga": 341.8,
+        "overhead": 2770.4,
+        "fin_cost": -6.6,
+        "pbt": 1704.2,
+        "tax": -35.0,
+        "other_op": 1052.1,
+        "non_op": 106.5,
+        "other_net": 1158.7,
+        "gpm": 10.9,
+        "npm": 21.6,
+        "ovh_sga_pct": 38.6,
+        "sga_rev_pct": 4.2,
+        "sga_cogs_pct": 4.8,
+        "fin_rev_pct": -0.1,
+        "fin_op_pct": -0.4,
+        "tax_eff_pct": -2.1,
+        "tax_op_pct": -2.2,
+        "other_op_in": 1623.4,
+        "other_op_ex": -571.2,
+        "inv_in": 0.0,
+        "other_non": 106.5,
+        "tax_rev_pct": -0.4,
+        "net_income_mrial": 17391418.0
+      },
+      "bs": {
+        "ca": 14655.4,
+        "cl": 15100.1,
+        "current_ratio": 0.97,
+        "cash": 906.0,
+        "receivables": 5600.9,
+        "inventory": 6385.6,
+        "prepayments": 1743.0,
+        "payables": 9420.0,
+        "loans": 1890.5,
+        "st_loans": 1890.5,
+        "lt_loans": 0.0,
+        "div_payable": 1738.0,
+        "tax_payable": 0.0,
+        "short_inv": 20.0,
+        "retained_earnings": 4956.7,
+        "capital": 3200.0,
+        "capital_mrial": 32000000.0,
+        "equity": 8236.7
+      },
+      "cf": {
+        "cfo": 1379.0,
+        "cfi": -1474.4,
+        "cff": -131.5,
+        "loan_in": 1535.7,
+        "loan_out": 938.5,
+        "loan_net": 597.2,
+        "loan_int": 104.8,
+        "div_paid": 623.9
+      },
+      "products": {
+        "شمش فولادی": {
+          "sales_bt": 8063.7,
+          "cogs_bt": 7182.9,
+          "gp_bt": 880.8,
+          "margin": 10.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 5349.5,
+        "dom_use_bt": 4685.2,
+        "dom_end_bt": 1626.2,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 165.3,
+        "dom_buy_cov": 94.2,
+        "dom_buy_n": 5,
+        "dom_use_idx": 171.3,
+        "dom_use_cov": 91.3,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.35,
+          "rial_bt": 76.7,
+          "rate_kt": 56.7
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 0.01,
+          "rial_bt": 0.2,
+          "rate_kt": 19.8
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_روبل": {
+          "curr": "روبل",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_ریال عمان": {
+          "curr": "ریال عمان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1570475,
+      "pnl": {
+        "revenue": 14054.8,
+        "cogs": 9987.1,
+        "gross_profit": 4067.7,
+        "op_profit": 3926.1,
+        "net_income": 3890.0,
+        "sga": 267.6,
+        "overhead": 3592.4,
+        "fin_cost": 89.0,
+        "pbt": 3890.0,
+        "tax": -0.0,
+        "other_op": 126.0,
+        "non_op": 52.9,
+        "other_net": 178.9,
+        "gpm": 28.9,
+        "npm": 27.7,
+        "ovh_sga_pct": 27.5,
+        "sga_rev_pct": 1.9,
+        "sga_cogs_pct": 2.7,
+        "fin_rev_pct": 0.6,
+        "fin_op_pct": 2.3,
+        "tax_eff_pct": -0.0,
+        "tax_op_pct": -0.0,
+        "other_op_in": 145.8,
+        "other_op_ex": -19.7,
+        "inv_in": 0.0,
+        "other_non": 52.9,
+        "tax_rev_pct": -0.0,
+        "net_income_mrial": 38899526.0
+      },
+      "bs": {
+        "ca": 19551.9,
+        "cl": 20531.5,
+        "current_ratio": 0.95,
+        "cash": 1376.8,
+        "receivables": 8707.1,
+        "inventory": 7129.6,
+        "prepayments": 2318.4,
+        "payables": 11738.5,
+        "loans": 1372.7,
+        "st_loans": 1372.7,
+        "lt_loans": 0.0,
+        "div_payable": 4268.8,
+        "tax_payable": 0.0,
+        "short_inv": 20.0,
+        "retained_earnings": 4518.7,
+        "capital": 3200.0,
+        "capital_mrial": 32000000.0,
+        "equity": 7998.7
+      },
+      "cf": {
+        "cfo": 2929.2,
+        "cfi": -395.0,
+        "cff": -2075.6,
+        "loan_in": 1340.5,
+        "loan_out": 1696.6,
+        "loan_net": -356.1,
+        "loan_int": 122.3,
+        "div_paid": 1597.2
+      },
+      "products": {
+        "شمش فولادی": {
+          "sales_bt": 14054.8,
+          "cogs_bt": 9987.1,
+          "gp_bt": 4067.7,
+          "margin": 28.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 6382.5,
+        "dom_use_bt": 6811.3,
+        "dom_end_bt": 1197.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 178.8,
+        "dom_buy_cov": 98.0,
+        "dom_buy_n": 6,
+        "dom_use_idx": 155.8,
+        "dom_use_cov": 98.1,
+        "dom_use_n": 7,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 15.44,
+          "rial_bt": 607.5,
+          "rate_kt": 39.3
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 2.51,
+          "rial_bt": 416.5,
+          "rate_kt": 165.7
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 12.17,
+          "rial_bt": 1758.8,
+          "rate_kt": 144.5
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 0.01,
+          "rial_bt": 0.2,
+          "rate_kt": 21.3
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 3.1
+        },
+        "out_روبل": {
+          "curr": "روبل",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 2.0
+        },
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 0.05,
+          "rial_bt": 0.0,
+          "rate_kt": 0.1
+        },
+        "out_ریال عمان": {
+          "curr": "ریال عمان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 450.0
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1634905,
+      "pnl": {
+        "revenue": 14189.3,
+        "cogs": 12516.9,
+        "gross_profit": 1672.4,
+        "op_profit": 1767.5,
+        "net_income": 1741.8,
+        "sga": 379.5,
+        "overhead": 6106.3,
+        "fin_cost": 107.6,
+        "pbt": 1741.8,
+        "tax": 0.0,
+        "other_op": 474.6,
+        "non_op": 82.0,
+        "other_net": 556.5,
+        "gpm": 11.8,
+        "npm": 12.3,
+        "ovh_sga_pct": 45.7,
+        "sga_rev_pct": 2.7,
+        "sga_cogs_pct": 3.0,
+        "fin_rev_pct": 0.8,
+        "fin_op_pct": 6.1,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 454.8,
+        "other_op_ex": 19.7,
+        "inv_in": 0.0,
+        "other_non": 82.0,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": 17418242.0
+      },
+      "bs": {
+        "ca": 30085.4,
+        "cl": 29940.2,
+        "current_ratio": 1.0,
+        "cash": 2401.1,
+        "receivables": 14108.9,
+        "inventory": 11087.9,
+        "prepayments": 2467.5,
+        "payables": 14923.1,
+        "loans": 5798.0,
+        "st_loans": 5798.0,
+        "lt_loans": 0.0,
+        "div_payable": 3988.8,
+        "tax_payable": 0.0,
+        "short_inv": 20.0,
+        "retained_earnings": 6260.5,
+        "capital": 3200.0,
+        "capital_mrial": 32000000.0,
+        "equity": 9740.5
+      },
+      "cf": {
+        "cfo": -2251.5,
+        "cfi": -600.6,
+        "cff": 3845.4,
+        "loan_in": 3681.3,
+        "loan_out": 602.7,
+        "loan_net": 3078.7,
+        "loan_int": 158.6,
+        "div_paid": 280.0
+      },
+      "products": {
+        "شمش فولادی": {
+          "sales_bt": 14189.3,
+          "cogs_bt": 12516.9,
+          "gp_bt": 1672.4,
+          "margin": 11.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 9774.0,
+        "dom_use_bt": 9012.1,
+        "dom_end_bt": 1959.4,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 207.1,
+        "dom_buy_cov": 97.5,
+        "dom_buy_n": 7,
+        "dom_use_idx": 205.2,
+        "dom_use_cov": 98.2,
+        "dom_use_n": 7,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 45.39,
+          "rial_bt": 2156.3,
+          "rate_kt": 47.5
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.73,
+          "rial_bt": 394.6,
+          "rate_kt": 228.6
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.01,
+          "rial_bt": 0.0,
+          "rate_kt": 3.5
+        },
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_ریال عمان": {
+          "curr": "ریال عمان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 49.18,
+      "rial_bt": 8205.4,
+      "rate_kt": 166.9
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "شمش فولادی": {
+        "sales_bt": 18640.0,
+        "cogs_bt": null,
+        "gp_bt": 2199.5,
+        "margin": 11.8,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1400,
+      "pub_y": 1401,
+      "fy_end": "1400/12/29",
+      "eps": 1679.0,
+      "dps": 1200.0,
+      "pct": 71.5,
+      "src": "codal"
+    },
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 3117.0,
+      "dps": 2640.0,
+      "pct": 84.7,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 4608.0,
+      "dps": 3920.0,
+      "pct": 85.1,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 2611.0,
+      "dps": 2200.0,
+      "pct": 84.3,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 1519.0,
+      "dps": 1290.0,
+      "pct": 84.9,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "لجستیک فولاد ارفع",
+      "ownership": 75.0,
+      "cost_bt": 61.2,
+      "income_bt": 24.6,
+      "curr_income_bt": 24.6,
+      "prev_income_bt": 0.2,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "کاوشگران صنایع معدنی راشا(خارج از بورس)",
+      "ownership": 13.0,
+      "cost_bt": 33.8,
+      "income_bt": 1.7,
+      "curr_income_bt": 1.7,
+      "prev_income_bt": 2.6,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "صنایع فولاد رهام پارس",
+      "ownership": 51.0,
+      "cost_bt": 612.4,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "صنایع معدنی عصر نوین بهاباد(خارج از بورس)",
+      "ownership": 2.0,
+      "cost_bt": 58.2,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "توسعه معادن و فلزات ارفع",
+      "ownership": 100.0,
+      "cost_bt": 17.5,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "فولاد ماهان طوبی(خارج از بورس)",
+      "ownership": 17.0,
+      "cost_bt": 14.3,
+      "income_bt": 1.2,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "توسعه معادن و اکتشافات فلز یابان کویر(خارج از بورس)",
+      "ownership": 1.0,
+      "cost_bt": 8.8,
+      "income_bt": 0.1,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798846220,
+    "sym": "ارفع",
+    "p_last": 19060,
+    "p_close": 19760,
+    "mcap_bt": 80052.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "لجستیک فولاد ارفع",
+        "ownership": 75.0,
+        "income_bt": 24.6,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "کاوشگران صنایع معدنی راشا(خارج از بورس)",
+        "ownership": 13.0,
+        "income_bt": 1.7,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "صنایع فولاد رهام پارس",
+        "ownership": 51.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "صنایع معدنی عصر نوین بهاباد(خارج از بورس)",
+        "ownership": 2.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "توسعه معادن و فلزات ارفع",
+        "ownership": 100.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "فولاد ماهان طوبی(خارج از بورس)",
+        "ownership": 17.0,
+        "income_bt": 1.2,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "توسعه معادن و اکتشافات فلز یابان کویر(خارج از بورس)",
+        "ownership": 1.0,
+        "income_bt": 0.1,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
