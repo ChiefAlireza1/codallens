@@ -1,0 +1,1310 @@
+{
+  "symbol": "شاراک",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 66270.0,
+  "eps_old": 3871,
+  "eps_new": 6009,
+  "pe_old": 17.1,
+  "pe_new": 11.0,
+  "product_names": [
+    "هیدروکربورهای هیدروژینه شده",
+    "پلی پروپیلن",
+    "پلی اتیلن سنگین",
+    "دو اتیل هگزانول",
+    "پلی اتیلن سبک خطی",
+    "اتیلن گلایکول",
+    "هیدروکربور A92",
+    "متفرقه",
+    "وینیل استات",
+    "پلی بوتاداین",
+    "ترکیبات آلی نیتروژن دار",
+    "اتیلن اکساید",
+    "رافینت BBR",
+    "سی . اف . او",
+    "اتواکسیلاتها",
+    "پروپیلن",
+    "هیدروژن"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1445909,
+      "pnl": {
+        "revenue": 8830.3,
+        "cogs": 8062.6,
+        "gross_profit": 767.7,
+        "op_profit": 1212.9,
+        "net_income": 1103.1,
+        "sga": 466.4,
+        "overhead": 2228.7,
+        "fin_cost": 118.1,
+        "pbt": 1246.1,
+        "tax": 143.0,
+        "other_op": 911.7,
+        "non_op": 151.4,
+        "other_net": 1063.0,
+        "gpm": 8.7,
+        "npm": 12.5,
+        "ovh_sga_pct": 30.5,
+        "sga_rev_pct": 5.3,
+        "sga_cogs_pct": 5.8,
+        "fin_rev_pct": 1.3,
+        "fin_op_pct": 9.7,
+        "tax_eff_pct": 11.5,
+        "tax_op_pct": 13.1,
+        "other_op_in": 914.3,
+        "other_op_ex": -2.6,
+        "inv_in": 0.0,
+        "other_non": 151.4,
+        "tax_rev_pct": 1.6,
+        "net_income_mrial": 11031130.0
+      },
+      "bs": {
+        "ca": 15195.1,
+        "cl": 15176.3,
+        "current_ratio": 1.0,
+        "cash": 970.3,
+        "receivables": 3529.5,
+        "inventory": 8355.1,
+        "prepayments": 1767.3,
+        "payables": 10769.2,
+        "loans": 1119.7,
+        "st_loans": 1119.7,
+        "lt_loans": 0.0,
+        "div_payable": 1498.3,
+        "tax_payable": 437.1,
+        "short_inv": 573.0,
+        "retained_earnings": 1918.5,
+        "capital": 1700.0,
+        "capital_mrial": 17000000.0,
+        "equity": 3616.5
+      },
+      "cf": {
+        "cfo": 1382.0,
+        "cfi": -1676.7,
+        "cff": -162.8,
+        "loan_in": 200.0,
+        "loan_out": 231.1,
+        "loan_net": -31.1,
+        "loan_int": 53.5,
+        "div_paid": 78.2
+      },
+      "products": {
+        "متفرقه": {
+          "sales_bt": 2.5,
+          "cogs_bt": -28.4,
+          "gp_bt": 30.9,
+          "margin": 1233.2
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 1940.1,
+          "cogs_bt": 1604.4,
+          "gp_bt": 335.7,
+          "margin": 17.3
+        },
+        "اتیلن": {
+          "sales_bt": 0.0,
+          "cogs_bt": 2.0,
+          "gp_bt": -2.0,
+          "margin": 0.0
+        },
+        "هیدروکربورهای هیدروژینه شده": {
+          "sales_bt": 911.5,
+          "cogs_bt": 1152.3,
+          "gp_bt": -240.8,
+          "margin": -26.4
+        },
+        "ترکیبات آلی نیتروژن دار": {
+          "sales_bt": 340.1,
+          "cogs_bt": 154.2,
+          "gp_bt": 186.0,
+          "margin": 54.7
+        },
+        "سی . اف . او": {
+          "sales_bt": 176.4,
+          "cogs_bt": 178.0,
+          "gp_bt": -1.6,
+          "margin": -0.9
+        },
+        "پلی بوتاداین": {
+          "sales_bt": 592.9,
+          "cogs_bt": 492.5,
+          "gp_bt": 100.4,
+          "margin": 16.9
+        },
+        "دو اتیل هگزانول": {
+          "sales_bt": 986.6,
+          "cogs_bt": 1037.7,
+          "gp_bt": -51.1,
+          "margin": -5.2
+        },
+        "اتیلن گلایکول": {
+          "sales_bt": 667.8,
+          "cogs_bt": 681.4,
+          "gp_bt": -13.6,
+          "margin": -2.0
+        },
+        "وینیل استات": {
+          "sales_bt": 340.2,
+          "cogs_bt": 242.0,
+          "gp_bt": 98.2,
+          "margin": 28.9
+        },
+        "اتواکسیلاتها": {
+          "sales_bt": 451.6,
+          "cogs_bt": 183.6,
+          "gp_bt": 268.0,
+          "margin": 59.3
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 1348.0,
+          "cogs_bt": 783.7,
+          "gp_bt": 564.3,
+          "margin": 41.9
+        },
+        "پلی اتیلن سبک خطی": {
+          "sales_bt": 826.6,
+          "cogs_bt": 718.7,
+          "gp_bt": 107.9,
+          "margin": 13.1
+        },
+        "هیدروژن": {
+          "sales_bt": 0.0,
+          "cogs_bt": 15.6,
+          "gp_bt": -15.6,
+          "margin": -624976.0
+        },
+        "پروپیلن": {
+          "sales_bt": 0.0,
+          "cogs_bt": 7.1,
+          "gp_bt": -7.1,
+          "margin": 0.0
+        },
+        "اتیلن اکساید": {
+          "sales_bt": 104.4,
+          "cogs_bt": 36.9,
+          "gp_bt": 67.5,
+          "margin": 64.7
+        },
+        "هیدروکربور 4 کربنه": {
+          "sales_bt": 0.0,
+          "cogs_bt": 7.4,
+          "gp_bt": -7.4,
+          "margin": 0.0
+        },
+        "رافینت BBR": {
+          "sales_bt": 181.5,
+          "cogs_bt": 183.5,
+          "gp_bt": -2.0,
+          "margin": -1.1
+        },
+        "هیدروکربور A80": {
+          "sales_bt": -39.8,
+          "cogs_bt": 610.0,
+          "gp_bt": -649.8,
+          "margin": 0.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 6139.1,
+        "dom_use_bt": 6263.9,
+        "dom_end_bt": 1043.9,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.1,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 27.77,
+          "rial_bt": 1939.3,
+          "rate_kt": 69.8
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 17.74,
+          "rial_bt": 1231.3,
+          "rate_kt": 69.4
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1473087,
+      "pnl": {
+        "revenue": 13969.9,
+        "cogs": 11978.2,
+        "gross_profit": 1991.6,
+        "op_profit": 1635.1,
+        "net_income": 1099.2,
+        "sga": 458.7,
+        "overhead": 3182.2,
+        "fin_cost": 34.0,
+        "pbt": 1521.1,
+        "tax": 421.9,
+        "other_op": 102.2,
+        "non_op": -80.0,
+        "other_net": 22.2,
+        "gpm": 14.3,
+        "npm": 7.9,
+        "ovh_sga_pct": 26.1,
+        "sga_rev_pct": 3.3,
+        "sga_cogs_pct": 3.8,
+        "fin_rev_pct": 0.2,
+        "fin_op_pct": 2.1,
+        "tax_eff_pct": 27.7,
+        "tax_op_pct": 26.4,
+        "other_op_in": 225.7,
+        "other_op_ex": -123.6,
+        "inv_in": 0.0,
+        "other_non": -80.0,
+        "tax_rev_pct": 3.0,
+        "net_income_mrial": 10991557.0
+      },
+      "bs": {
+        "ca": 15763.6,
+        "cl": 14234.2,
+        "current_ratio": 1.11,
+        "cash": 860.3,
+        "receivables": 3371.0,
+        "inventory": 8673.8,
+        "prepayments": 2245.5,
+        "payables": 10131.7,
+        "loans": 115.4,
+        "st_loans": 115.4,
+        "lt_loans": 0.0,
+        "div_payable": 1198.2,
+        "tax_payable": 751.5,
+        "short_inv": 613.0,
+        "retained_earnings": 3017.7,
+        "capital": 1700.0,
+        "capital_mrial": 17000000.0,
+        "equity": 4715.6
+      },
+      "cf": {
+        "cfo": 1241.8,
+        "cfi": -30.1,
+        "cff": -1338.5,
+        "loan_in": 0.0,
+        "loan_out": 942.7,
+        "loan_net": -942.7,
+        "loan_int": 95.7,
+        "div_paid": 300.1
+      },
+      "products": {
+        "متفرقه": {
+          "sales_bt": 2.1,
+          "cogs_bt": 0.2,
+          "gp_bt": 1.9,
+          "margin": 92.2
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 1942.3,
+          "cogs_bt": 1614.7,
+          "gp_bt": 327.6,
+          "margin": 16.9
+        },
+        "اتیلن": {
+          "sales_bt": 1.2,
+          "cogs_bt": 1.7,
+          "gp_bt": -0.5,
+          "margin": -43.6
+        },
+        "هیدروکربورهای هیدروژینه شده": {
+          "sales_bt": 1381.7,
+          "cogs_bt": 1944.8,
+          "gp_bt": -563.1,
+          "margin": -40.8
+        },
+        "ترکیبات آلی نیتروژن دار": {
+          "sales_bt": 635.7,
+          "cogs_bt": 336.5,
+          "gp_bt": 299.2,
+          "margin": 47.1
+        },
+        "سی . اف . او": {
+          "sales_bt": 210.4,
+          "cogs_bt": 251.0,
+          "gp_bt": -40.6,
+          "margin": -19.3
+        },
+        "پلی بوتاداین": {
+          "sales_bt": 508.6,
+          "cogs_bt": 497.0,
+          "gp_bt": 11.6,
+          "margin": 2.3
+        },
+        "دو اتیل هگزانول": {
+          "sales_bt": 1573.3,
+          "cogs_bt": 2070.3,
+          "gp_bt": -497.0,
+          "margin": -31.6
+        },
+        "اتیلن گلایکول": {
+          "sales_bt": 733.5,
+          "cogs_bt": 841.3,
+          "gp_bt": -107.9,
+          "margin": -14.7
+        },
+        "وینیل استات": {
+          "sales_bt": 603.3,
+          "cogs_bt": 512.7,
+          "gp_bt": 90.7,
+          "margin": 15.0
+        },
+        "اتواکسیلاتها": {
+          "sales_bt": 561.4,
+          "cogs_bt": 298.4,
+          "gp_bt": 263.0,
+          "margin": 46.8
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 2820.2,
+          "cogs_bt": 1592.8,
+          "gp_bt": 1227.4,
+          "margin": 43.5
+        },
+        "پلی اتیلن سبک خطی": {
+          "sales_bt": 1752.6,
+          "cogs_bt": 1404.9,
+          "gp_bt": 347.7,
+          "margin": 19.8
+        },
+        "هیدروژن": {
+          "sales_bt": 3.6,
+          "cogs_bt": 12.7,
+          "gp_bt": -9.1,
+          "margin": -254.4
+        },
+        "پروپیلن": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.5,
+          "gp_bt": -0.5,
+          "margin": -7588.3
+        },
+        "اتیلن اکساید": {
+          "sales_bt": 191.3,
+          "cogs_bt": 74.9,
+          "gp_bt": 116.4,
+          "margin": 60.8
+        },
+        "هیدروکربور 4 کربنه": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.4,
+          "gp_bt": -0.4,
+          "margin": 0.0
+        },
+        "رافینت BBR": {
+          "sales_bt": 210.0,
+          "cogs_bt": 260.0,
+          "gp_bt": -49.9,
+          "margin": -23.8
+        },
+        "هیدروکربور A80": {
+          "sales_bt": -1.1,
+          "cogs_bt": -542.4,
+          "gp_bt": 541.3,
+          "margin": 0.0
+        },
+        "هیدروکربور A92": {
+          "sales_bt": 839.7,
+          "cogs_bt": 805.9,
+          "gp_bt": 33.9,
+          "margin": 4.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 8569.1,
+        "dom_use_bt": 8422.6,
+        "dom_end_bt": 1190.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 112.6,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 111.9,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 28.05,
+          "rial_bt": 1988.8,
+          "rate_kt": 70.9
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 8.85,
+          "rial_bt": 628.1,
+          "rate_kt": 70.9
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1560007,
+      "pnl": {
+        "revenue": 16085.0,
+        "cogs": 16104.0,
+        "gross_profit": -19.0,
+        "op_profit": -71.2,
+        "net_income": 822.5,
+        "sga": 707.9,
+        "overhead": 3798.5,
+        "fin_cost": 3.5,
+        "pbt": 515.7,
+        "tax": -306.8,
+        "other_op": 655.6,
+        "non_op": 590.5,
+        "other_net": 1246.1,
+        "gpm": -0.1,
+        "npm": 5.1,
+        "ovh_sga_pct": 28.0,
+        "sga_rev_pct": 4.4,
+        "sga_cogs_pct": 4.4,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": -59.5,
+        "tax_op_pct": 0.0,
+        "other_op_in": 1296.1,
+        "other_op_ex": -640.4,
+        "inv_in": 0.0,
+        "other_non": 590.5,
+        "tax_rev_pct": -1.9,
+        "net_income_mrial": 8224932.0
+      },
+      "bs": {
+        "ca": 20404.4,
+        "cl": 18376.6,
+        "current_ratio": 1.11,
+        "cash": 1697.9,
+        "receivables": 5462.0,
+        "inventory": 11028.8,
+        "prepayments": 1573.5,
+        "payables": 14825.0,
+        "loans": 319.4,
+        "st_loans": 319.4,
+        "lt_loans": 0.0,
+        "div_payable": 776.7,
+        "tax_payable": 292.7,
+        "short_inv": 642.2,
+        "retained_earnings": 3346.7,
+        "capital": 1700.0,
+        "capital_mrial": 17000000.0,
+        "equity": 5164.0
+      },
+      "cf": {
+        "cfo": 1044.3,
+        "cfi": -143.8,
+        "cff": -191.0,
+        "loan_in": 300.0,
+        "loan_out": 95.4,
+        "loan_net": 204.6,
+        "loan_int": 4.1,
+        "div_paid": 421.5
+      },
+      "products": {
+        "متفرقه": {
+          "sales_bt": 9.2,
+          "cogs_bt": 1.8,
+          "gp_bt": 7.4,
+          "margin": 80.0
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 1858.7,
+          "cogs_bt": 1939.4,
+          "gp_bt": -80.7,
+          "margin": -4.3
+        },
+        "اتیلن": {
+          "sales_bt": 2.2,
+          "cogs_bt": 2.9,
+          "gp_bt": -0.7,
+          "margin": -33.1
+        },
+        "هیدروکربورهای هیدروژینه شده": {
+          "sales_bt": 1291.3,
+          "cogs_bt": 1300.1,
+          "gp_bt": -8.8,
+          "margin": -0.7
+        },
+        "ترکیبات آلی نیتروژن دار": {
+          "sales_bt": 595.5,
+          "cogs_bt": 437.5,
+          "gp_bt": 158.0,
+          "margin": 26.5
+        },
+        "سی . اف . او": {
+          "sales_bt": 195.0,
+          "cogs_bt": 370.1,
+          "gp_bt": -175.0,
+          "margin": -89.8
+        },
+        "پلی بوتاداین": {
+          "sales_bt": 768.9,
+          "cogs_bt": 749.3,
+          "gp_bt": 19.6,
+          "margin": 2.5
+        },
+        "دو اتیل هگزانول": {
+          "sales_bt": 1986.0,
+          "cogs_bt": 2577.4,
+          "gp_bt": -591.5,
+          "margin": -29.8
+        },
+        "اتیلن گلایکول": {
+          "sales_bt": 951.1,
+          "cogs_bt": 1277.9,
+          "gp_bt": -326.7,
+          "margin": -34.4
+        },
+        "وینیل استات": {
+          "sales_bt": 603.8,
+          "cogs_bt": 586.2,
+          "gp_bt": 17.5,
+          "margin": 2.9
+        },
+        "اتواکسیلاتها": {
+          "sales_bt": 716.5,
+          "cogs_bt": 459.8,
+          "gp_bt": 256.7,
+          "margin": 35.8
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 2836.7,
+          "cogs_bt": 2246.8,
+          "gp_bt": 589.9,
+          "margin": 20.8
+        },
+        "پلی اتیلن سبک خطی": {
+          "sales_bt": 1716.6,
+          "cogs_bt": 1807.3,
+          "gp_bt": -90.7,
+          "margin": -5.3
+        },
+        "هیدروژن": {
+          "sales_bt": 7.5,
+          "cogs_bt": 12.4,
+          "gp_bt": -4.8,
+          "margin": -63.8
+        },
+        "پروپیلن": {
+          "sales_bt": 0.0,
+          "cogs_bt": 1.9,
+          "gp_bt": -1.9,
+          "margin": 0.0
+        },
+        "اتیلن اکساید": {
+          "sales_bt": 253.1,
+          "cogs_bt": 111.5,
+          "gp_bt": 141.6,
+          "margin": 56.0
+        },
+        "هیدروکربور 4 کربنه": {
+          "sales_bt": 0.0,
+          "cogs_bt": 2.0,
+          "gp_bt": -2.0,
+          "margin": 0.0
+        },
+        "رافینت BBR": {
+          "sales_bt": 315.8,
+          "cogs_bt": 459.1,
+          "gp_bt": -143.3,
+          "margin": -45.4
+        },
+        "هیدروکربور A80": {
+          "sales_bt": 0.0,
+          "cogs_bt": 196.8,
+          "gp_bt": -196.8,
+          "margin": 0.0
+        },
+        "هیدروکربور A92": {
+          "sales_bt": 1977.2,
+          "cogs_bt": 1563.8,
+          "gp_bt": 413.3,
+          "margin": 20.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 13653.5,
+        "dom_use_bt": 13783.1,
+        "dom_end_bt": 1060.9,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 183.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 176.6,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 24.8,
+          "rial_bt": 2850.2,
+          "rate_kt": 114.9
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 52.9,
+          "rial_bt": 4674.5,
+          "rate_kt": 88.4
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1571869,
+      "pnl": {
+        "revenue": 22785.9,
+        "cogs": 16878.3,
+        "gross_profit": 5907.6,
+        "op_profit": 4972.7,
+        "net_income": 3556.5,
+        "sga": 669.0,
+        "overhead": 4624.0,
+        "fin_cost": 18.1,
+        "pbt": 4439.4,
+        "tax": 882.8,
+        "other_op": -265.9,
+        "non_op": -515.2,
+        "other_net": -781.1,
+        "gpm": 25.9,
+        "npm": 15.6,
+        "ovh_sga_pct": 23.2,
+        "sga_rev_pct": 2.9,
+        "sga_cogs_pct": 4.0,
+        "fin_rev_pct": 0.1,
+        "fin_op_pct": 0.4,
+        "tax_eff_pct": 19.9,
+        "tax_op_pct": 17.8,
+        "other_op_in": 205.6,
+        "other_op_ex": -471.5,
+        "inv_in": 0.0,
+        "other_non": -515.2,
+        "tax_rev_pct": 3.9,
+        "net_income_mrial": 35565476.0
+      },
+      "bs": {
+        "ca": 30781.9,
+        "cl": 23472.8,
+        "current_ratio": 1.31,
+        "cash": 3967.5,
+        "receivables": 5435.4,
+        "inventory": 17967.0,
+        "prepayments": 2618.9,
+        "payables": 18815.3,
+        "loans": 151.6,
+        "st_loans": 151.6,
+        "lt_loans": 0.0,
+        "div_payable": 43.9,
+        "tax_payable": 1125.5,
+        "short_inv": 793.1,
+        "retained_earnings": 6903.2,
+        "capital": 1700.0,
+        "capital_mrial": 17000000.0,
+        "equity": 8743.3
+      },
+      "cf": {
+        "cfo": 3455.7,
+        "cfi": -308.8,
+        "cff": -895.8,
+        "loan_in": 0.0,
+        "loan_out": 168.0,
+        "loan_net": -168.0,
+        "loan_int": 17.9,
+        "div_paid": 732.7
+      },
+      "products": {
+        "سی . اف . او": {
+          "sales_bt": 391.0,
+          "cogs_bt": 457.5,
+          "gp_bt": -66.5,
+          "margin": -17.0
+        },
+        "پلی بوتاداین": {
+          "sales_bt": 887.5,
+          "cogs_bt": 526.4,
+          "gp_bt": 361.2,
+          "margin": 40.7
+        },
+        "رافینت BBR": {
+          "sales_bt": 381.2,
+          "cogs_bt": 473.8,
+          "gp_bt": -92.6,
+          "margin": -24.3
+        },
+        "دو اتیل هگزانول": {
+          "sales_bt": 2536.3,
+          "cogs_bt": 1886.4,
+          "gp_bt": 649.9,
+          "margin": 25.6
+        },
+        "اتیلن گلایکول": {
+          "sales_bt": 1162.1,
+          "cogs_bt": 1390.9,
+          "gp_bt": -228.8,
+          "margin": -19.7
+        },
+        "وینیل استات": {
+          "sales_bt": 1037.0,
+          "cogs_bt": 626.7,
+          "gp_bt": 410.3,
+          "margin": 39.6
+        },
+        "اتواکسیلاتها": {
+          "sales_bt": 720.0,
+          "cogs_bt": 411.5,
+          "gp_bt": 308.5,
+          "margin": 42.8
+        },
+        "ترکیبات آلی نیتروژن دار": {
+          "sales_bt": 479.6,
+          "cogs_bt": 430.2,
+          "gp_bt": 49.4,
+          "margin": 10.3
+        },
+        "هیدروکربورهای هیدروژینه شده": {
+          "sales_bt": 2799.2,
+          "cogs_bt": 2456.9,
+          "gp_bt": 342.3,
+          "margin": 12.2
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 3504.8,
+          "cogs_bt": 2816.2,
+          "gp_bt": 688.7,
+          "margin": 19.6
+        },
+        "متفرقه": {
+          "sales_bt": 54.2,
+          "cogs_bt": 33.0,
+          "gp_bt": 21.3,
+          "margin": 39.2
+        },
+        "اتیلن اکساید": {
+          "sales_bt": 493.4,
+          "cogs_bt": 186.9,
+          "gp_bt": 306.4,
+          "margin": 62.1
+        },
+        "پلی اتیلن سبک خطی": {
+          "sales_bt": 2311.4,
+          "cogs_bt": 1652.0,
+          "gp_bt": 659.3,
+          "margin": 28.5
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 4967.7,
+          "cogs_bt": 2730.3,
+          "gp_bt": 2237.3,
+          "margin": 45.0
+        },
+        "هیدروکربور A92": {
+          "sales_bt": 1060.6,
+          "cogs_bt": 799.5,
+          "gp_bt": 261.1,
+          "margin": 24.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 18576.4,
+        "dom_use_bt": 15877.7,
+        "dom_end_bt": 3759.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 251.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 244.4,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 10.37,
+          "rial_bt": 1463.5,
+          "rate_kt": 141.1
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 15.37,
+          "rial_bt": 2254.2,
+          "rate_kt": 146.7
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1649318,
+      "pnl": {
+        "revenue": 33910.8,
+        "cogs": 28829.2,
+        "gross_profit": 5081.6,
+        "op_profit": 4184.8,
+        "net_income": 4737.8,
+        "sga": 1510.0,
+        "overhead": 5023.9,
+        "fin_cost": 14.3,
+        "pbt": 5549.7,
+        "tax": 812.0,
+        "other_op": 613.2,
+        "non_op": 1379.2,
+        "other_net": 1992.4,
+        "gpm": 15.0,
+        "npm": 14.0,
+        "ovh_sga_pct": 19.3,
+        "sga_rev_pct": 4.5,
+        "sga_cogs_pct": 5.2,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.3,
+        "tax_eff_pct": 14.6,
+        "tax_op_pct": 19.5,
+        "other_op_in": 481.1,
+        "other_op_ex": 132.1,
+        "inv_in": 0.0,
+        "other_non": 1379.2,
+        "tax_rev_pct": 2.4,
+        "net_income_mrial": 47377672.0
+      },
+      "bs": {
+        "ca": 32471.5,
+        "cl": 23144.6,
+        "current_ratio": 1.4,
+        "cash": 4110.6,
+        "receivables": 7711.2,
+        "inventory": 15742.9,
+        "prepayments": 3942.7,
+        "payables": 14662.8,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 1627.5,
+        "tax_payable": 2487.5,
+        "short_inv": 964.1,
+        "retained_earnings": 9121.0,
+        "capital": 1700.0,
+        "capital_mrial": 17000000.0,
+        "equity": 11009.9
+      },
+      "cf": {
+        "cfo": 20.0,
+        "cfi": 476.5,
+        "cff": -403.5,
+        "loan_in": 0.0,
+        "loan_out": 150.3,
+        "loan_net": -150.3,
+        "loan_int": 15.6,
+        "div_paid": 286.4
+      },
+      "products": {
+        "سی . اف . او": {
+          "sales_bt": 607.8,
+          "cogs_bt": 782.7,
+          "gp_bt": -174.9,
+          "margin": -28.8
+        },
+        "پلی بوتاداین": {
+          "sales_bt": 904.6,
+          "cogs_bt": 620.6,
+          "gp_bt": 284.0,
+          "margin": 31.4
+        },
+        "رافینت BBR": {
+          "sales_bt": 610.1,
+          "cogs_bt": 708.8,
+          "gp_bt": -98.7,
+          "margin": -16.2
+        },
+        "دو اتیل هگزانول": {
+          "sales_bt": 3893.2,
+          "cogs_bt": 2617.0,
+          "gp_bt": 1276.2,
+          "margin": 32.8
+        },
+        "اتیلن گلایکول": {
+          "sales_bt": 2090.8,
+          "cogs_bt": 2112.1,
+          "gp_bt": -21.3,
+          "margin": -1.0
+        },
+        "وینیل استات": {
+          "sales_bt": 1238.9,
+          "cogs_bt": 880.5,
+          "gp_bt": 358.4,
+          "margin": 28.9
+        },
+        "اتواکسیلاتها": {
+          "sales_bt": 443.7,
+          "cogs_bt": 223.7,
+          "gp_bt": 220.0,
+          "margin": 49.6
+        },
+        "هیدروژن": {
+          "sales_bt": 13.3,
+          "cogs_bt": 8.1,
+          "gp_bt": 5.1,
+          "margin": 38.7
+        },
+        "ترکیبات آلی نیتروژن دار": {
+          "sales_bt": 887.7,
+          "cogs_bt": 670.3,
+          "gp_bt": 217.4,
+          "margin": 24.5
+        },
+        "هیدروکربورهای هیدروژینه شده": {
+          "sales_bt": 6513.3,
+          "cogs_bt": 5880.6,
+          "gp_bt": 632.7,
+          "margin": 9.7
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 4408.2,
+          "cogs_bt": 4330.1,
+          "gp_bt": 78.2,
+          "margin": 1.8
+        },
+        "پروپیلن": {
+          "sales_bt": 18.4,
+          "cogs_bt": 20.1,
+          "gp_bt": -1.7,
+          "margin": -9.0
+        },
+        "متفرقه": {
+          "sales_bt": 1394.3,
+          "cogs_bt": 706.8,
+          "gp_bt": 687.5,
+          "margin": 49.3
+        },
+        "پلی اتیلن سبک خطی": {
+          "sales_bt": 3269.8,
+          "cogs_bt": 3287.2,
+          "gp_bt": -17.3,
+          "margin": -0.5
+        },
+        "اتیلن اکساید": {
+          "sales_bt": 783.9,
+          "cogs_bt": 278.6,
+          "gp_bt": 505.3,
+          "margin": 64.5
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 4818.3,
+          "cogs_bt": 3938.7,
+          "gp_bt": 879.6,
+          "margin": 18.3
+        },
+        "هیدروکربور A92": {
+          "sales_bt": 2014.5,
+          "cogs_bt": 1763.5,
+          "gp_bt": 251.0,
+          "margin": 12.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 20846.0,
+        "dom_use_bt": 20903.9,
+        "dom_end_bt": 3701.6,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 289.6,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 279.9,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 32.74,
+          "rial_bt": 4948.6,
+          "rate_kt": 151.1
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 24.15,
+          "rial_bt": 3735.4,
+          "rate_kt": 154.7
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 98.21,
+      "rial_bt": 14848.3,
+      "rate_kt": 151.2
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 146.62,
+      "rial_bt": 22167.7,
+      "rate_kt": 151.2
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "سی . اف . او": {
+        "sales_bt": 539.6,
+        "cogs_bt": null,
+        "gp_bt": -155.4,
+        "margin": -28.8,
+        "gp_is_projected": true
+      },
+      "پلی بوتاداین": {
+        "sales_bt": 1171.9,
+        "cogs_bt": null,
+        "gp_bt": 368.0,
+        "margin": 31.4,
+        "gp_is_projected": true
+      },
+      "رافینت BBR": {
+        "sales_bt": 488.4,
+        "cogs_bt": null,
+        "gp_bt": -79.1,
+        "margin": -16.2,
+        "gp_is_projected": true
+      },
+      "دو اتیل هگزانول": {
+        "sales_bt": 3281.1,
+        "cogs_bt": null,
+        "gp_bt": 1076.2,
+        "margin": 32.8,
+        "gp_is_projected": true
+      },
+      "اتیلن گلایکول": {
+        "sales_bt": 1727.8,
+        "cogs_bt": null,
+        "gp_bt": -17.3,
+        "margin": -1.0,
+        "gp_is_projected": true
+      },
+      "وینیل استات": {
+        "sales_bt": 1149.3,
+        "cogs_bt": null,
+        "gp_bt": 332.2,
+        "margin": 28.9,
+        "gp_is_projected": true
+      },
+      "اتواکسیلاتها": {
+        "sales_bt": 617.2,
+        "cogs_bt": null,
+        "gp_bt": 306.1,
+        "margin": 49.6,
+        "gp_is_projected": true
+      },
+      "ترکیبات آلی نیتروژن دار": {
+        "sales_bt": 702.7,
+        "cogs_bt": null,
+        "gp_bt": 172.2,
+        "margin": 24.5,
+        "gp_is_projected": true
+      },
+      "هیدروکربورهای هیدروژینه شده": {
+        "sales_bt": 10408.9,
+        "cogs_bt": null,
+        "gp_bt": 1009.7,
+        "margin": 9.7,
+        "gp_is_projected": true
+      },
+      "پلی اتیلن سنگین": {
+        "sales_bt": 3857.2,
+        "cogs_bt": null,
+        "gp_bt": 69.4,
+        "margin": 1.8,
+        "gp_is_projected": true
+      },
+      "متفرقه": {
+        "sales_bt": 770.9,
+        "cogs_bt": null,
+        "gp_bt": 380.0,
+        "margin": 49.3,
+        "gp_is_projected": true
+      },
+      "پلی اتیلن سبک خطی": {
+        "sales_bt": 2711.4,
+        "cogs_bt": null,
+        "gp_bt": -13.6,
+        "margin": -0.5,
+        "gp_is_projected": true
+      },
+      "اتیلن اکساید": {
+        "sales_bt": 612.7,
+        "cogs_bt": null,
+        "gp_bt": 395.2,
+        "margin": 64.5,
+        "gp_is_projected": true
+      },
+      "پلی پروپیلن": {
+        "sales_bt": 4922.6,
+        "cogs_bt": null,
+        "gp_bt": 900.8,
+        "margin": 18.3,
+        "gp_is_projected": true
+      },
+      "هیدروکربور A92": {
+        "sales_bt": 3791.4,
+        "cogs_bt": null,
+        "gp_bt": 473.9,
+        "margin": 12.5,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 4195.0,
+      "dps": 4200.0,
+      "pct": 100.1,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 2188.0,
+      "dps": 1330.0,
+      "pct": 60.8,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 399.0,
+      "dps": 300.0,
+      "pct": 75.2,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "",
+      "eps": 1984.0,
+      "dps": 1100.0,
+      "pct": 55.4,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": [],
+  "live_valuation": {
+    "ts": 1798841641,
+    "sym": "شاراک",
+    "p_last": 66860,
+    "p_close": 66270,
+    "mcap_bt": 113662.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": []
+  }
+}
