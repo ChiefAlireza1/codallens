@@ -1,0 +1,598 @@
+{
+  "symbol": "کولان",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 81690.0,
+  "eps_old": null,
+  "eps_new": 5413,
+  "pe_old": null,
+  "pe_new": 15.1,
+  "product_names": [
+    "محصولات شیمیایی",
+    "پد سلولزی"
+  ],
+  "quarters": [
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1491946,
+      "pnl": {
+        "revenue": 227.1,
+        "cogs": 162.2,
+        "gross_profit": 64.9,
+        "op_profit": 39.7,
+        "net_income": 34.4,
+        "sga": 23.8,
+        "overhead": 99.2,
+        "fin_cost": 0.0,
+        "pbt": 38.8,
+        "tax": 4.4,
+        "other_op": -1.4,
+        "non_op": -1.0,
+        "other_net": -2.3,
+        "gpm": 28.6,
+        "npm": 15.1,
+        "ovh_sga_pct": 54.2,
+        "sga_rev_pct": 10.5,
+        "sga_cogs_pct": 14.7,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 11.3,
+        "tax_op_pct": 11.1,
+        "other_op_in": 0.4,
+        "other_op_ex": -1.7,
+        "inv_in": 0.0,
+        "other_non": -1.0,
+        "tax_rev_pct": 1.9,
+        "net_income_mrial": 343806.0
+      },
+      "bs": {
+        "ca": 715.7,
+        "cl": 311.0,
+        "current_ratio": 2.3,
+        "cash": 36.1,
+        "receivables": 361.8,
+        "inventory": 283.2,
+        "prepayments": 34.7,
+        "payables": 268.5,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 15.7,
+        "short_inv": 0.0,
+        "retained_earnings": 405.5,
+        "capital": 102.0,
+        "capital_mrial": 1020000.0,
+        "equity": 517.7
+      },
+      "cf": {
+        "cfo": 23.9,
+        "cfi": -9.9,
+        "cff": 0.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "پد سلولزی": {
+          "sales_bt": 498.4,
+          "cogs_bt": 315.8,
+          "gp_bt": 182.6,
+          "margin": 36.6
+        },
+        "محصولات شیمیایی": {
+          "sales_bt": 271.6,
+          "cogs_bt": 244.7,
+          "gp_bt": 26.9,
+          "margin": 9.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 269.6,
+        "dom_use_bt": 253.3,
+        "dom_end_bt": 74.0,
+        "imp_buy_bt": 239.0,
+        "imp_use_bt": 243.3,
+        "imp_end_bt": 84.5,
+        "dom_buy_rate": 0.55,
+        "dom_use_rate": 0.53,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 98.4,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 103.7,
+        "dom_buy_cov": 98.4,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 97.3,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.51,
+          "rial_bt": 25.2,
+          "rate_kt": 48.9
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 1.89,
+          "rial_bt": 139.2,
+          "rate_kt": 73.6
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 2.36,
+          "rial_bt": 212.0,
+          "rate_kt": 89.8
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 0.15,
+          "rial_bt": 1.8,
+          "rate_kt": 11.7
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1550128,
+      "pnl": {
+        "revenue": 375.3,
+        "cogs": 236.6,
+        "gross_profit": 138.7,
+        "op_profit": 51.2,
+        "net_income": 39.4,
+        "sga": 38.2,
+        "overhead": 58.7,
+        "fin_cost": 0.0,
+        "pbt": 58.9,
+        "tax": 19.5,
+        "other_op": -49.3,
+        "non_op": 7.7,
+        "other_net": -41.6,
+        "gpm": 37.0,
+        "npm": 10.5,
+        "ovh_sga_pct": 25.8,
+        "sga_rev_pct": 10.2,
+        "sga_cogs_pct": 16.1,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 33.1,
+        "tax_op_pct": 38.1,
+        "other_op_in": -46.3,
+        "other_op_ex": -3.0,
+        "inv_in": 0.0,
+        "other_non": 7.7,
+        "tax_rev_pct": 5.2,
+        "net_income_mrial": 394250.0
+      },
+      "bs": {
+        "ca": 533.1,
+        "cl": 150.8,
+        "current_ratio": 3.54,
+        "cash": 10.2,
+        "receivables": 173.9,
+        "inventory": 309.2,
+        "prepayments": 39.7,
+        "payables": 68.8,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 35.2,
+        "short_inv": 0.0,
+        "retained_earnings": 444.7,
+        "capital": 102.0,
+        "capital_mrial": 1020000.0,
+        "equity": 556.9
+      },
+      "cf": {
+        "cfo": 34.1,
+        "cfi": -59.9,
+        "cff": 0.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "پد سلولزی": {
+          "sales_bt": 250.8,
+          "cogs_bt": 144.9,
+          "gp_bt": 105.9,
+          "margin": 42.2
+        },
+        "محصولات شیمیایی": {
+          "sales_bt": 124.5,
+          "cogs_bt": 91.7,
+          "gp_bt": 32.8,
+          "margin": 26.4
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 119.1,
+        "dom_use_bt": 147.9,
+        "dom_end_bt": 45.2,
+        "imp_buy_bt": 70.1,
+        "imp_use_bt": 6.3,
+        "imp_end_bt": 148.3,
+        "dom_buy_rate": null,
+        "dom_use_rate": 1.31,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 63.9,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": 247.6,
+        "dom_use_cov": 80.7,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.27,
+          "rial_bt": 53.8,
+          "rate_kt": 199.9
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.76,
+          "rial_bt": 87.7,
+          "rate_kt": 115.7
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.17,
+          "rial_bt": 16.5,
+          "rate_kt": 96.4
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1565386,
+      "pnl": {
+        "revenue": 584.7,
+        "cogs": 353.8,
+        "gross_profit": 230.8,
+        "op_profit": 211.2,
+        "net_income": 193.4,
+        "sga": 22.6,
+        "overhead": 60.1,
+        "fin_cost": 0.0,
+        "pbt": 212.7,
+        "tax": 19.3,
+        "other_op": 3.0,
+        "non_op": 1.5,
+        "other_net": 4.5,
+        "gpm": 39.5,
+        "npm": 33.1,
+        "ovh_sga_pct": 14.1,
+        "sga_rev_pct": 3.9,
+        "sga_cogs_pct": 6.4,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 9.1,
+        "tax_op_pct": 9.1,
+        "other_op_in": 3.3,
+        "other_op_ex": -0.2,
+        "inv_in": 0.0,
+        "other_non": 1.5,
+        "tax_rev_pct": 3.3,
+        "net_income_mrial": 1933694.0
+      },
+      "bs": {
+        "ca": 763.6,
+        "cl": 186.6,
+        "current_ratio": 4.09,
+        "cash": 119.3,
+        "receivables": 291.9,
+        "inventory": 291.0,
+        "prepayments": 61.4,
+        "payables": 98.5,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 54.5,
+        "short_inv": 0.0,
+        "retained_earnings": 638.1,
+        "capital": 102.0,
+        "capital_mrial": 1020000.0,
+        "equity": 750.3
+      },
+      "cf": {
+        "cfo": 113.2,
+        "cfi": -4.1,
+        "cff": 0.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "محصولات شیمیایی": {
+          "sales_bt": 161.4,
+          "cogs_bt": 126.4,
+          "gp_bt": 35.0,
+          "margin": 21.7
+        },
+        "پد سلولزی": {
+          "sales_bt": 419.2,
+          "cogs_bt": 224.3,
+          "gp_bt": 194.9,
+          "margin": 46.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 151.5,
+        "dom_use_bt": 62.4,
+        "dom_end_bt": 134.3,
+        "imp_buy_bt": 101.4,
+        "imp_use_bt": 156.1,
+        "imp_end_bt": 93.5,
+        "dom_buy_rate": 1.69,
+        "dom_use_rate": 1.25,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 91.5,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 319.5,
+        "dom_buy_cov": 91.5,
+        "dom_buy_n": 1,
+        "dom_use_idx": 237.0,
+        "dom_use_cov": 80.5,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.65,
+          "rial_bt": 101.4,
+          "rate_kt": 155.7
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 1.14,
+          "rial_bt": 163.8,
+          "rate_kt": 144.2
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1619816,
+      "pnl": {
+        "revenue": 684.4,
+        "cogs": 467.8,
+        "gross_profit": 216.6,
+        "op_profit": 280.4,
+        "net_income": 284.9,
+        "sga": 42.8,
+        "overhead": 65.3,
+        "fin_cost": 0.0,
+        "pbt": 273.6,
+        "tax": -11.3,
+        "other_op": 106.6,
+        "non_op": -6.8,
+        "other_net": 99.9,
+        "gpm": 31.6,
+        "npm": 41.6,
+        "ovh_sga_pct": 15.8,
+        "sga_rev_pct": 6.3,
+        "sga_cogs_pct": 9.1,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": -4.1,
+        "tax_op_pct": -4.0,
+        "other_op_in": 107.4,
+        "other_op_ex": -0.8,
+        "inv_in": 0.0,
+        "other_non": -6.8,
+        "tax_rev_pct": -1.7,
+        "net_income_mrial": 2849008.0
+      },
+      "bs": {
+        "ca": 1020.3,
+        "cl": 288.1,
+        "current_ratio": 3.54,
+        "cash": 77.7,
+        "receivables": 498.0,
+        "inventory": 283.9,
+        "prepayments": 160.7,
+        "payables": 164.4,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 26.0,
+        "short_inv": 0.0,
+        "retained_earnings": 802.7,
+        "capital": 102.0,
+        "capital_mrial": 1020000.0,
+        "equity": 914.9
+      },
+      "cf": {
+        "cfo": 91.6,
+        "cfi": -13.1,
+        "cff": -120.1,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 120.1
+      },
+      "products": {
+        "پد سلولزی": {
+          "sales_bt": 297.5,
+          "cogs_bt": 146.5,
+          "gp_bt": 151.0,
+          "margin": 50.8
+        },
+        "محصولات شیمیایی": {
+          "sales_bt": 383.6,
+          "cogs_bt": 319.5,
+          "gp_bt": 64.1,
+          "margin": 16.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 304.6,
+        "dom_use_bt": 328.4,
+        "dom_end_bt": 110.4,
+        "imp_buy_bt": 58.5,
+        "imp_use_bt": 62.7,
+        "imp_end_bt": 89.3,
+        "dom_buy_rate": 2.35,
+        "dom_use_rate": 2.04,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 91.4,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 443.9,
+        "dom_buy_cov": 91.4,
+        "dom_buy_n": 1,
+        "dom_use_idx": 386.3,
+        "dom_use_cov": 93.1,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.33,
+          "rial_bt": 58.5,
+          "rate_kt": 175.1
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 2.03,
+          "rial_bt": 363.3,
+          "rate_kt": 178.8
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 3.17,
+      "rial_bt": 760.4,
+      "rate_kt": 240.0
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 2.23,
+      "rial_bt": 534.0,
+      "rate_kt": 240.0
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "پد سلولزی": {
+        "sales_bt": 422.6,
+        "cogs_bt": null,
+        "gp_bt": 214.7,
+        "margin": 50.8,
+        "gp_is_projected": true
+      },
+      "محصولات شیمیایی": {
+        "sales_bt": 414.6,
+        "cogs_bt": null,
+        "gp_bt": 69.2,
+        "margin": 16.7,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 2570.0,
+      "dps": 1177.0,
+      "pct": 45.8,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 2187.0,
+      "dps": 1177.0,
+      "pct": 53.8,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [],
+  "live_valuation": {
+    "ts": 1798819010,
+    "sym": "کولان",
+    "p_last": 80150,
+    "p_close": 81690,
+    "mcap_bt": 8175.3,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": []
+  }
+}
