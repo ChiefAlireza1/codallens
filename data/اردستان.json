@@ -1,0 +1,827 @@
+{
+  "symbol": "اردستان",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 42570.0,
+  "eps_old": 7332,
+  "eps_new": 7815,
+  "pe_old": 5.8,
+  "pe_new": 5.4,
+  "product_names": [
+    "سیمان فله ای",
+    "سیمان پاکتی",
+    "سیمان صادراتی"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1447865,
+      "pnl": {
+        "revenue": 426.1,
+        "cogs": 129.8,
+        "gross_profit": 296.3,
+        "op_profit": 287.9,
+        "net_income": 236.2,
+        "sga": 8.4,
+        "overhead": 119.8,
+        "fin_cost": 6.9,
+        "pbt": 307.4,
+        "tax": 71.2,
+        "other_op": -0.0,
+        "non_op": 26.5,
+        "other_net": 26.5,
+        "gpm": 69.5,
+        "npm": 55.4,
+        "ovh_sga_pct": 30.1,
+        "sga_rev_pct": 2.0,
+        "sga_cogs_pct": 6.5,
+        "fin_rev_pct": 1.6,
+        "fin_op_pct": 2.4,
+        "tax_eff_pct": 23.2,
+        "tax_op_pct": 25.3,
+        "other_op_in": 0.0,
+        "other_op_ex": -0.0,
+        "inv_in": 0.0,
+        "other_non": 26.5,
+        "tax_rev_pct": 16.7,
+        "net_income_mrial": 2361769.0
+      },
+      "bs": {
+        "ca": 1287.9,
+        "cl": 946.2,
+        "current_ratio": 1.36,
+        "cash": 225.7,
+        "receivables": 81.7,
+        "inventory": 593.6,
+        "prepayments": 35.1,
+        "payables": 212.6,
+        "loans": 295.8,
+        "st_loans": 295.8,
+        "lt_loans": 0.0,
+        "div_payable": 194.9,
+        "tax_payable": 135.7,
+        "short_inv": 351.7,
+        "retained_earnings": 626.7,
+        "capital": 227.0,
+        "capital_mrial": 2270000.0,
+        "equity": 808.9
+      },
+      "cf": {
+        "cfo": 195.6,
+        "cfi": 126.1,
+        "cff": -367.4,
+        "loan_in": 290.0,
+        "loan_out": 71.7,
+        "loan_net": 218.3,
+        "loan_int": 5.8,
+        "div_paid": 578.0
+      },
+      "products": {
+        "سیمان فله ای": {
+          "sales_bt": 257.1,
+          "cogs_bt": 72.9,
+          "gp_bt": 184.2,
+          "margin": 71.6
+        },
+        "سیمان پاکتی": {
+          "sales_bt": 169.0,
+          "cogs_bt": 56.9,
+          "gp_bt": 112.1,
+          "margin": 66.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 25.5,
+        "dom_use_bt": 33.4,
+        "dom_end_bt": 135.1,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 116.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 97.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": -2.29,
+          "rial_bt": 0.2,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.2,
+          "rial_bt": 0.4,
+          "rate_kt": 2.2
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": 353.0
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1472442,
+      "pnl": {
+        "revenue": 0.0,
+        "cogs": 0.0,
+        "gross_profit": 0.0,
+        "op_profit": 0.0,
+        "net_income": 0.0,
+        "sga": -31.1,
+        "overhead": -332.7,
+        "fin_cost": 0.0,
+        "pbt": 0.0,
+        "tax": 0.0,
+        "other_op": 0.0,
+        "non_op": 0.0,
+        "other_net": 0.0,
+        "gpm": 0.0,
+        "npm": 0.0,
+        "ovh_sga_pct": 0.0,
+        "sga_rev_pct": 0.0,
+        "sga_cogs_pct": 0.0,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 0.0,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": 0.0
+      },
+      "bs": {
+        "ca": 0.0,
+        "cl": 0.0,
+        "current_ratio": 0.0,
+        "cash": 0.0,
+        "receivables": 0.0,
+        "inventory": 0.0,
+        "prepayments": 0.0,
+        "payables": 0.0,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 0.0,
+        "short_inv": 0.0,
+        "retained_earnings": 0.0,
+        "capital": 0.0,
+        "capital_mrial": 0.0,
+        "equity": 0.0
+      },
+      "cf": {
+        "cfo": 0.0,
+        "cfi": 0.0,
+        "cff": 0.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {},
+      "materials": {
+        "dom_buy_bt": 0.0,
+        "dom_use_bt": 0.0,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1564632,
+      "pnl": {
+        "revenue": 1894.0,
+        "cogs": 738.8,
+        "gross_profit": 1155.2,
+        "op_profit": 1088.8,
+        "net_income": 1112.7,
+        "sga": 66.3,
+        "overhead": 725.8,
+        "fin_cost": 46.1,
+        "pbt": 1304.4,
+        "tax": 191.7,
+        "other_op": -0.1,
+        "non_op": 261.6,
+        "other_net": 261.6,
+        "gpm": 61.0,
+        "npm": 58.7,
+        "ovh_sga_pct": 41.8,
+        "sga_rev_pct": 3.5,
+        "sga_cogs_pct": 9.0,
+        "fin_rev_pct": 2.4,
+        "fin_op_pct": 4.2,
+        "tax_eff_pct": 14.7,
+        "tax_op_pct": 18.4,
+        "other_op_in": 0.0,
+        "other_op_ex": -0.1,
+        "inv_in": 0.0,
+        "other_non": 261.6,
+        "tax_rev_pct": 10.1,
+        "net_income_mrial": 11126970.0
+      },
+      "bs": {
+        "ca": 1742.4,
+        "cl": 871.2,
+        "current_ratio": 2.0,
+        "cash": 194.7,
+        "receivables": 175.6,
+        "inventory": 715.9,
+        "prepayments": 62.8,
+        "payables": 224.3,
+        "loans": 280.2,
+        "st_loans": 280.2,
+        "lt_loans": 0.0,
+        "div_payable": 4.4,
+        "tax_payable": 213.8,
+        "short_inv": 593.3,
+        "retained_earnings": 1226.8,
+        "capital": 227.0,
+        "capital_mrial": 2270000.0,
+        "equity": 1375.6
+      },
+      "cf": {
+        "cfo": 821.2,
+        "cfi": -175.4,
+        "cff": -672.4,
+        "loan_in": 752.9,
+        "loan_out": 579.3,
+        "loan_net": 173.6,
+        "loan_int": 42.2,
+        "div_paid": 768.9
+      },
+      "products": {
+        "سیمان پاکتی": {
+          "sales_bt": 766.8,
+          "cogs_bt": 329.6,
+          "gp_bt": 437.2,
+          "margin": 57.0
+        },
+        "سیمان فله ای": {
+          "sales_bt": 1127.2,
+          "cogs_bt": 409.2,
+          "gp_bt": 718.0,
+          "margin": 63.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 127.0,
+        "dom_use_bt": 136.3,
+        "dom_end_bt": 135.4,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 130.0,
+        "dom_buy_cov": 98.8,
+        "dom_buy_n": 4,
+        "dom_use_idx": 107.4,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 7,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_فرانک": {
+          "curr": "فرانک",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": 172.6
+        },
+        "out_ریال عمان": {
+          "curr": "ریال عمان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 318.8
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 2.35,
+          "rial_bt": 88.8,
+          "rate_kt": 37.7
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 1.27,
+          "rial_bt": 173.5,
+          "rate_kt": 136.2
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.22,
+          "rial_bt": 32.0,
+          "rate_kt": 143.3
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1571061,
+      "pnl": {
+        "revenue": 643.2,
+        "cogs": 259.4,
+        "gross_profit": 383.9,
+        "op_profit": 343.4,
+        "net_income": 315.5,
+        "sga": 40.5,
+        "overhead": 290.5,
+        "fin_cost": 12.3,
+        "pbt": 361.5,
+        "tax": 46.0,
+        "other_op": -0.0,
+        "non_op": 30.4,
+        "other_net": 30.4,
+        "gpm": 59.7,
+        "npm": 49.0,
+        "ovh_sga_pct": 51.5,
+        "sga_rev_pct": 6.3,
+        "sga_cogs_pct": 15.6,
+        "fin_rev_pct": 1.9,
+        "fin_op_pct": 3.6,
+        "tax_eff_pct": 12.7,
+        "tax_op_pct": 13.9,
+        "other_op_in": 0.0,
+        "other_op_ex": -0.0,
+        "inv_in": 0.0,
+        "other_non": 30.4,
+        "tax_rev_pct": 7.2,
+        "net_income_mrial": 3154750.0
+      },
+      "bs": {
+        "ca": 2243.8,
+        "cl": 2085.4,
+        "current_ratio": 1.08,
+        "cash": 322.9,
+        "receivables": 270.3,
+        "inventory": 886.0,
+        "prepayments": 47.5,
+        "payables": 286.9,
+        "loans": 215.5,
+        "st_loans": 215.5,
+        "lt_loans": 0.0,
+        "div_payable": 1048.6,
+        "tax_payable": 259.8,
+        "short_inv": 717.1,
+        "retained_earnings": 498.1,
+        "capital": 227.0,
+        "capital_mrial": 2270000.0,
+        "equity": 652.9
+      },
+      "cf": {
+        "cfo": 304.6,
+        "cfi": -105.8,
+        "cff": -70.6,
+        "loan_in": 124.2,
+        "loan_out": 187.8,
+        "loan_net": -63.6,
+        "loan_int": 13.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "سیمان پاکتی": {
+          "sales_bt": 278.8,
+          "cogs_bt": 118.1,
+          "gp_bt": 160.7,
+          "margin": 57.6
+        },
+        "سیمان فله ای": {
+          "sales_bt": 341.2,
+          "cogs_bt": 136.4,
+          "gp_bt": 204.8,
+          "margin": 60.0
+        },
+        "سیمان صادراتی": {
+          "sales_bt": 23.2,
+          "cogs_bt": 4.9,
+          "gp_bt": 18.4,
+          "margin": 79.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 46.3,
+        "dom_use_bt": 61.1,
+        "dom_end_bt": 120.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 181.5,
+        "dom_buy_cov": 99.6,
+        "dom_buy_n": 4,
+        "dom_use_idx": 129.4,
+        "dom_use_cov": 99.8,
+        "dom_use_n": 6,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_ریال عمان": {
+          "curr": "ریال عمان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 350.0
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 2.76,
+          "rial_bt": 103.3,
+          "rate_kt": 37.5
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 1.4,
+          "rial_bt": 195.8,
+          "rate_kt": 139.8
+        },
+        "out_فرانک": {
+          "curr": "فرانک",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": 172.6
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.21,
+          "rial_bt": 30.5,
+          "rate_kt": 142.7
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1650623,
+      "pnl": {
+        "revenue": 791.2,
+        "cogs": 395.7,
+        "gross_profit": 395.5,
+        "op_profit": 401.7,
+        "net_income": 345.9,
+        "sga": 11.0,
+        "overhead": 356.5,
+        "fin_cost": 21.6,
+        "pbt": 509.2,
+        "tax": 163.3,
+        "other_op": 17.2,
+        "non_op": 129.0,
+        "other_net": 146.3,
+        "gpm": 50.0,
+        "npm": 43.7,
+        "ovh_sga_pct": 46.4,
+        "sga_rev_pct": 1.4,
+        "sga_cogs_pct": 2.8,
+        "fin_rev_pct": 2.7,
+        "fin_op_pct": 5.4,
+        "tax_eff_pct": 32.1,
+        "tax_op_pct": 43.0,
+        "other_op_in": 17.3,
+        "other_op_ex": -0.0,
+        "inv_in": 0.0,
+        "other_non": 129.0,
+        "tax_rev_pct": 20.6,
+        "net_income_mrial": 3459109.0
+      },
+      "bs": {
+        "ca": 2149.0,
+        "cl": 1644.2,
+        "current_ratio": 1.31,
+        "cash": 287.2,
+        "receivables": 200.8,
+        "inventory": 992.6,
+        "prepayments": 47.4,
+        "payables": 330.7,
+        "loans": 554.4,
+        "st_loans": 554.4,
+        "lt_loans": 0.0,
+        "div_payable": 228.3,
+        "tax_payable": 367.0,
+        "short_inv": 621.0,
+        "retained_earnings": 869.8,
+        "capital": 227.0,
+        "capital_mrial": 2270000.0,
+        "equity": 1032.7
+      },
+      "cf": {
+        "cfo": 274.7,
+        "cfi": 179.6,
+        "cff": -513.2,
+        "loan_in": 529.2,
+        "loan_out": 193.7,
+        "loan_net": 335.5,
+        "loan_int": 12.8,
+        "div_paid": 820.3
+      },
+      "products": {
+        "سیمان پاکتی": {
+          "sales_bt": 303.3,
+          "cogs_bt": 154.6,
+          "gp_bt": 148.7,
+          "margin": 49.0
+        },
+        "سیمان فله ای": {
+          "sales_bt": 461.3,
+          "cogs_bt": 222.2,
+          "gp_bt": 239.1,
+          "margin": 51.8
+        },
+        "سیمان صادراتی": {
+          "sales_bt": 75.9,
+          "cogs_bt": 18.9,
+          "gp_bt": 57.0,
+          "margin": 75.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 43.5,
+        "dom_use_bt": 61.0,
+        "dom_end_bt": 102.9,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 237.4,
+        "dom_buy_cov": 99.7,
+        "dom_buy_n": 5,
+        "dom_use_idx": 131.9,
+        "dom_use_cov": 99.9,
+        "dom_use_n": 6,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_ریال عمان": {
+          "curr": "ریال عمان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": -0.47,
+          "rial_bt": 0.6,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.41,
+          "rial_bt": 107.0,
+          "rate_kt": 258.3
+        },
+        "out_فرانک": {
+          "curr": "فرانک",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.1,
+          "rial_bt": 10.4,
+          "rate_kt": 104.0
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "سیمان پاکتی": {
+        "sales_bt": 327.6,
+        "cogs_bt": null,
+        "gp_bt": 160.5,
+        "margin": 49.0,
+        "gp_is_projected": true
+      },
+      "سیمان فله ای": {
+        "sales_bt": 335.7,
+        "cogs_bt": null,
+        "gp_bt": 173.9,
+        "margin": 51.8,
+        "gp_is_projected": true
+      },
+      "سیمان صادراتی": {
+        "sales_bt": 58.5,
+        "cogs_bt": null,
+        "gp_bt": 43.9,
+        "margin": 75.1,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "",
+      "eps": 2482.0,
+      "dps": 2200.0,
+      "pct": 88.6,
+      "src": "tg"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "",
+      "eps": 3549.0,
+      "dps": 3400.0,
+      "pct": 95.8,
+      "src": "tg"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "",
+      "eps": 4902.0,
+      "dps": 4600.0,
+      "pct": 93.8,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "حمل و نقل سیمان ساز اردستان",
+      "ownership": 99.0,
+      "cost_bt": 7.5,
+      "income_bt": 3.7,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 3.7,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "خدماتی"
+    },
+    {
+      "name": "آینده سازان صنعت سیمان",
+      "ownership": 5.0,
+      "cost_bt": 0.7,
+      "income_bt": 0.3,
+      "curr_income_bt": 0.3,
+      "prev_income_bt": 0.3,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "توسعه صادرات صنعت سیمان",
+      "ownership": 1.0,
+      "cost_bt": 0.1,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798845873,
+    "sym": "اردستان",
+    "p_last": 42310,
+    "p_close": 42570,
+    "mcap_bt": 9604.4,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "حمل و نقل سیمان ساز اردستان",
+        "ownership": 99.0,
+        "income_bt": 3.7,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "آینده سازان صنعت سیمان",
+        "ownership": 5.0,
+        "income_bt": 0.3,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "توسعه صادرات صنعت سیمان",
+        "ownership": 1.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
