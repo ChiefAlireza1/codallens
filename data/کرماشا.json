@@ -1,0 +1,909 @@
+{
+  "symbol": "کرماشا",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 61050.0,
+  "eps_old": 3386,
+  "eps_new": 4594,
+  "pe_old": 18.0,
+  "pe_new": 13.3,
+  "product_names": [
+    "اوره",
+    "آمونیاک"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1436914,
+      "pnl": {
+        "revenue": 6436.0,
+        "cogs": 2313.7,
+        "gross_profit": 4122.3,
+        "op_profit": 3754.9,
+        "net_income": 2675.9,
+        "sga": 390.2,
+        "overhead": 920.9,
+        "fin_cost": 293.8,
+        "pbt": 3307.3,
+        "tax": 631.4,
+        "other_op": 22.8,
+        "non_op": -153.8,
+        "other_net": -131.0,
+        "gpm": 64.1,
+        "npm": 41.6,
+        "ovh_sga_pct": 20.4,
+        "sga_rev_pct": 6.1,
+        "sga_cogs_pct": 16.9,
+        "fin_rev_pct": 4.6,
+        "fin_op_pct": 7.8,
+        "tax_eff_pct": 19.1,
+        "tax_op_pct": 18.2,
+        "other_op_in": 27.2,
+        "other_op_ex": -4.4,
+        "inv_in": 0.0,
+        "other_non": -153.8,
+        "tax_rev_pct": 9.8,
+        "net_income_mrial": 26759143.0
+      },
+      "bs": {
+        "ca": 8149.4,
+        "cl": 11694.6,
+        "current_ratio": 0.7,
+        "cash": 423.6,
+        "receivables": 6618.5,
+        "inventory": 972.4,
+        "prepayments": 134.8,
+        "payables": 2927.5,
+        "loans": 5425.2,
+        "st_loans": 3980.9,
+        "lt_loans": 1444.4,
+        "div_payable": 2328.4,
+        "tax_payable": 1544.1,
+        "short_inv": 0.0,
+        "retained_earnings": 10552.2,
+        "capital": 1058.8,
+        "capital_mrial": 10587600.0,
+        "equity": 11668.3
+      },
+      "cf": {
+        "cfo": 1204.5,
+        "cfi": -484.2,
+        "cff": -545.9,
+        "loan_in": 99.0,
+        "loan_out": 240.9,
+        "loan_net": -141.9,
+        "loan_int": 55.4,
+        "div_paid": 361.3
+      },
+      "products": {
+        "اوره": {
+          "sales_bt": 1333.7,
+          "cogs_bt": 448.7,
+          "gp_bt": 885.0,
+          "margin": 66.4
+        },
+        "آمونیاک": {
+          "sales_bt": 19.6,
+          "cogs_bt": 12.8,
+          "gp_bt": 6.9,
+          "margin": 35.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 686.3,
+        "dom_use_bt": 686.3,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 33.03,
+          "rial_bt": 2296.5,
+          "rate_kt": 69.5
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 146.77,
+          "rial_bt": 2786.1,
+          "rate_kt": 19.0
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 1.61,
+          "rial_bt": 112.8,
+          "rate_kt": 69.8
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 15.2,
+          "rate_kt": null
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 1.25,
+          "rial_bt": 31.6,
+          "rate_kt": 25.2
+        },
+        "out_ین": {
+          "curr": "ین",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_پوند": {
+          "curr": "پوند",
+          "type": "out",
+          "fx_m": -0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1471852,
+      "pnl": {
+        "revenue": 5130.0,
+        "cogs": 2410.7,
+        "gross_profit": 2719.3,
+        "op_profit": 2722.1,
+        "net_income": 3129.5,
+        "sga": 320.1,
+        "overhead": 981.3,
+        "fin_cost": 316.4,
+        "pbt": 2694.7,
+        "tax": -434.8,
+        "other_op": 322.9,
+        "non_op": 289.0,
+        "other_net": 611.9,
+        "gpm": 53.0,
+        "npm": 61.0,
+        "ovh_sga_pct": 25.4,
+        "sga_rev_pct": 6.2,
+        "sga_cogs_pct": 13.3,
+        "fin_rev_pct": 6.2,
+        "fin_op_pct": 11.6,
+        "tax_eff_pct": -16.1,
+        "tax_op_pct": -18.1,
+        "other_op_in": 294.9,
+        "other_op_ex": 28.0,
+        "inv_in": 0.0,
+        "other_non": 289.0,
+        "tax_rev_pct": -8.5,
+        "net_income_mrial": 31294602.0
+      },
+      "bs": {
+        "ca": 9340.2,
+        "cl": 10544.0,
+        "current_ratio": 0.89,
+        "cash": 254.7,
+        "receivables": 8310.5,
+        "inventory": 634.5,
+        "prepayments": 140.6,
+        "payables": 2171.3,
+        "loans": 5295.0,
+        "st_loans": 4009.8,
+        "lt_loans": 1285.2,
+        "div_payable": 2216.3,
+        "tax_payable": 900.8,
+        "short_inv": 0.0,
+        "retained_earnings": 13681.7,
+        "capital": 1058.8,
+        "capital_mrial": 10587600.0,
+        "equity": 14799.6
+      },
+      "cf": {
+        "cfo": 890.6,
+        "cfi": -451.4,
+        "cff": -613.5,
+        "loan_in": 1111.0,
+        "loan_out": 1347.6,
+        "loan_net": -236.6,
+        "loan_int": 261.6,
+        "div_paid": 115.3
+      },
+      "products": {
+        "اوره": {
+          "sales_bt": 1068.7,
+          "cogs_bt": 533.8,
+          "gp_bt": 534.9,
+          "margin": 50.1
+        },
+        "آمونیاک": {
+          "sales_bt": 30.3,
+          "cogs_bt": 26.4,
+          "gp_bt": 3.9,
+          "margin": 13.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 962.8,
+        "dom_use_bt": 962.8,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 146.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 146.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 106.16,
+          "rial_bt": 7464.3,
+          "rate_kt": 70.3
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.04,
+          "rial_bt": -99.2,
+          "rate_kt": -2527.3
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": -0.06,
+          "rial_bt": 16.9,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1545669,
+      "pnl": {
+        "revenue": 889.2,
+        "cogs": 1249.3,
+        "gross_profit": -360.0,
+        "op_profit": 583.0,
+        "net_income": 166.9,
+        "sga": 365.0,
+        "overhead": 1045.2,
+        "fin_cost": 259.0,
+        "pbt": 1.9,
+        "tax": -165.0,
+        "other_op": 1308.0,
+        "non_op": -322.0,
+        "other_net": 986.0,
+        "gpm": -40.5,
+        "npm": 18.8,
+        "ovh_sga_pct": 158.6,
+        "sga_rev_pct": 41.0,
+        "sga_cogs_pct": 29.2,
+        "fin_rev_pct": 29.1,
+        "fin_op_pct": 44.4,
+        "tax_eff_pct": -8684.2,
+        "tax_op_pct": -50.9,
+        "other_op_in": 1624.3,
+        "other_op_ex": -316.3,
+        "inv_in": 0.0,
+        "other_non": -322.0,
+        "tax_rev_pct": -18.6,
+        "net_income_mrial": 1669483.0
+      },
+      "bs": {
+        "ca": 9088.9,
+        "cl": 13465.2,
+        "current_ratio": 0.67,
+        "cash": 1298.5,
+        "receivables": 6510.9,
+        "inventory": 1091.8,
+        "prepayments": 187.7,
+        "payables": 3142.9,
+        "loans": 6664.7,
+        "st_loans": 6664.7,
+        "lt_loans": 0.0,
+        "div_payable": 2064.1,
+        "tax_payable": 155.0,
+        "short_inv": 0.0,
+        "retained_earnings": 13848.6,
+        "capital": 1058.8,
+        "capital_mrial": 10587600.0,
+        "equity": 14977.4
+      },
+      "cf": {
+        "cfo": 414.2,
+        "cfi": -1400.0,
+        "cff": -142.9,
+        "loan_in": 129.0,
+        "loan_out": 74.1,
+        "loan_net": 54.9,
+        "loan_int": 48.7,
+        "div_paid": 149.0
+      },
+      "products": {
+        "اوره": {
+          "sales_bt": 692.6,
+          "cogs_bt": 433.6,
+          "gp_bt": 259.0,
+          "margin": 37.4
+        },
+        "آمونیاک": {
+          "sales_bt": 73.5,
+          "cogs_bt": 40.6,
+          "gp_bt": 32.9,
+          "margin": 44.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 672.9,
+        "dom_use_bt": 672.9,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 266.1,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 266.1,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 195.86,
+          "rial_bt": 3716.8,
+          "rate_kt": 19.0
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.04,
+          "rial_bt": 219.4,
+          "rate_kt": 5655.1
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.05,
+          "rial_bt": 306.3,
+          "rate_kt": 291.2
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.9,
+          "rial_bt": 890.0,
+          "rate_kt": 990.3
+        },
+        "out_ین": {
+          "curr": "ین",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.7,
+          "rate_kt": null
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_پوند": {
+          "curr": "پوند",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 183.0
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1569544,
+      "pnl": {
+        "revenue": 2917.3,
+        "cogs": 1052.4,
+        "gross_profit": 1864.9,
+        "op_profit": 1606.3,
+        "net_income": 1101.8,
+        "sga": 299.1,
+        "overhead": 1499.2,
+        "fin_cost": 296.5,
+        "pbt": 1273.5,
+        "tax": 171.7,
+        "other_op": 40.5,
+        "non_op": -36.4,
+        "other_net": 4.2,
+        "gpm": 63.9,
+        "npm": 37.8,
+        "ovh_sga_pct": 61.6,
+        "sga_rev_pct": 10.3,
+        "sga_cogs_pct": 28.4,
+        "fin_rev_pct": 10.2,
+        "fin_op_pct": 18.5,
+        "tax_eff_pct": 13.5,
+        "tax_op_pct": 13.1,
+        "other_op_in": 94.8,
+        "other_op_ex": -54.3,
+        "inv_in": 0.0,
+        "other_non": -36.4,
+        "tax_rev_pct": 5.9,
+        "net_income_mrial": 11017707.0
+      },
+      "bs": {
+        "ca": 12074.6,
+        "cl": 15459.9,
+        "current_ratio": 0.78,
+        "cash": 1012.3,
+        "receivables": 8061.6,
+        "inventory": 2794.4,
+        "prepayments": 206.2,
+        "payables": 4437.6,
+        "loans": 7397.4,
+        "st_loans": 7397.4,
+        "lt_loans": 0.0,
+        "div_payable": 2010.3,
+        "tax_payable": 326.7,
+        "short_inv": 0.0,
+        "retained_earnings": 13919.9,
+        "capital": 1058.8,
+        "capital_mrial": 10587600.0,
+        "equity": 16088.2
+      },
+      "cf": {
+        "cfo": -305.0,
+        "cfi": -243.3,
+        "cff": 173.9,
+        "loan_in": 446.2,
+        "loan_out": 170.1,
+        "loan_net": 276.1,
+        "loan_int": 48.4,
+        "div_paid": 53.8
+      },
+      "products": {
+        "اوره": {
+          "sales_bt": 1896.9,
+          "cogs_bt": 638.3,
+          "gp_bt": 1258.6,
+          "margin": 66.4
+        },
+        "آمونیاک": {
+          "sales_bt": 72.2,
+          "cogs_bt": 42.4,
+          "gp_bt": 29.8,
+          "margin": 41.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1115.7,
+        "dom_use_bt": 1115.7,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 208.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 208.5,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 7.72,
+          "rial_bt": 948.2,
+          "rate_kt": 122.8
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 2.04,
+          "rial_bt": 298.1,
+          "rate_kt": 145.8
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 3.2,
+          "rial_bt": 534.7,
+          "rate_kt": 167.3
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 56.26,
+          "rial_bt": 2233.2,
+          "rate_kt": 39.7
+        },
+        "out_ین": {
+          "curr": "ین",
+          "type": "out",
+          "fx_m": 2.14,
+          "rial_bt": 1.5,
+          "rate_kt": 0.7
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 3.1
+        },
+        "out_پوند": {
+          "curr": "پوند",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 193.6
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1634807,
+      "pnl": {
+        "revenue": 9524.6,
+        "cogs": 3895.9,
+        "gross_profit": 5628.7,
+        "op_profit": 5588.2,
+        "net_income": 5200.5,
+        "sga": 507.5,
+        "overhead": 2060.1,
+        "fin_cost": 260.1,
+        "pbt": 5559.5,
+        "tax": 358.9,
+        "other_op": 467.0,
+        "non_op": 231.3,
+        "other_net": 698.3,
+        "gpm": 59.1,
+        "npm": 54.6,
+        "ovh_sga_pct": 27.0,
+        "sga_rev_pct": 5.3,
+        "sga_cogs_pct": 13.0,
+        "fin_rev_pct": 2.7,
+        "fin_op_pct": 4.7,
+        "tax_eff_pct": 6.5,
+        "tax_op_pct": 6.7,
+        "other_op_in": 561.0,
+        "other_op_ex": -94.0,
+        "inv_in": 0.0,
+        "other_non": 231.3,
+        "tax_rev_pct": 3.8,
+        "net_income_mrial": 52005112.0
+      },
+      "bs": {
+        "ca": 17982.1,
+        "cl": 20357.3,
+        "current_ratio": 0.88,
+        "cash": 4951.3,
+        "receivables": 9275.8,
+        "inventory": 3425.7,
+        "prepayments": 329.3,
+        "payables": 7570.4,
+        "loans": 6612.2,
+        "st_loans": 5749.1,
+        "lt_loans": 863.0,
+        "div_payable": 4285.3,
+        "tax_payable": 645.6,
+        "short_inv": 0.0,
+        "retained_earnings": 16460.7,
+        "capital": 2089.3,
+        "capital_mrial": 20892788.0,
+        "equity": 18750.3
+      },
+      "cf": {
+        "cfo": 7033.0,
+        "cfi": -1924.5,
+        "cff": -1698.3,
+        "loan_in": 0.0,
+        "loan_out": 807.8,
+        "loan_net": -807.8,
+        "loan_int": 816.7,
+        "div_paid": 73.9
+      },
+      "products": {
+        "اوره": {
+          "sales_bt": 2139.8,
+          "cogs_bt": 978.6,
+          "gp_bt": 1161.2,
+          "margin": 54.3
+        },
+        "آمونیاک": {
+          "sales_bt": 98.8,
+          "cogs_bt": 64.9,
+          "gp_bt": 33.9,
+          "margin": 34.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2377.9,
+        "dom_use_bt": 2377.9,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 328.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 328.5,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 47.74,
+          "rial_bt": 7286.0,
+          "rate_kt": 152.6
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.04,
+          "rial_bt": 53.0,
+          "rate_kt": 1307.4
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": -0.38,
+          "rial_bt": 8.7,
+          "rate_kt": null
+        },
+        "out_ین": {
+          "curr": "ین",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.7,
+          "rate_kt": null
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_پوند": {
+          "curr": "پوند",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 41.8,
+      "rial_bt": 8040.0,
+      "rate_kt": 192.3
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 18.86,
+      "rial_bt": 3175.1,
+      "rate_kt": 168.4
+    },
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 2.81,
+      "rial_bt": 543.4,
+      "rate_kt": 193.1
+    },
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 20.54,
+      "rial_bt": 941.8,
+      "rate_kt": 45.8
+    },
+    "out_ین": {
+      "curr": "ین",
+      "type": "out",
+      "fx_m": 2.14,
+      "rial_bt": 2.3,
+      "rate_kt": 1.1
+    },
+    "out_لیر ترکیه": {
+      "curr": "لیر ترکیه",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 0.0,
+      "rate_kt": 3.5
+    },
+    "out_پوند": {
+      "curr": "پوند",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 0.0,
+      "rate_kt": 225.5
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "اوره": {
+        "sales_bt": 5262.8,
+        "cogs_bt": null,
+        "gp_bt": 2857.7,
+        "margin": 54.3,
+        "gp_is_projected": true
+      },
+      "آمونیاک": {
+        "sales_bt": 32.4,
+        "cogs_bt": null,
+        "gp_bt": 11.1,
+        "margin": 34.3,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "",
+      "eps": 2860.0,
+      "dps": 2000.0,
+      "pct": 69.9,
+      "src": "tg"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "",
+      "eps": 1940.0,
+      "dps": 970.0,
+      "pct": 50.0,
+      "src": "tg"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "",
+      "eps": 3066.0,
+      "dps": 1227.0,
+      "pct": 40.0,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "سرمایه گذاری گنجینه سازان آتی",
+      "ownership": 99.0,
+      "cost_bt": 0.5,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798842084,
+    "sym": "کرماشا",
+    "p_last": 59070,
+    "p_close": 61050,
+    "mcap_bt": 123413.7,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "سرمایه گذاری گنجینه سازان آتی",
+        "ownership": 99.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
