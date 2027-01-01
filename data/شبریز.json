@@ -1,0 +1,1426 @@
+{
+  "symbol": "شبریز",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 86210.0,
+  "eps_old": 9661,
+  "eps_new": 20387,
+  "pe_old": 8.9,
+  "pe_new": 4.2,
+  "product_names": [
+    "نفت گاز با گوگرد بیشتر از PPM10 کمتر مساوی 50 PPM",
+    "بنزین یورو(5) اکتان91",
+    "نفت کوره سبک 280FO",
+    "نفت کوره سنگین380FO",
+    "نفت گاز یورو با گوگرد کمتر مساوی 10 PPM",
+    "وکیوم باتوم و قیر",
+    "آیزوفید",
+    "نفت گاز با گوگرد بالای 5000PPM",
+    "گاز بوتان به پتروشیمی",
+    "سوخت هوایی",
+    "گاز مایع",
+    "حلالها",
+    "بنزن",
+    "لوبکات",
+    "گوگرد",
+    "نتای سبک و سنگین",
+    "نفت سفید",
+    "روغن موتور",
+    "گاز بوتان صادراتی",
+    "آیزوریسایکل",
+    "خوراک ویژه صنایع LAB"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1445535,
+      "pnl": {
+        "revenue": 52947.8,
+        "cogs": 46569.9,
+        "gross_profit": 6377.9,
+        "op_profit": 5998.0,
+        "net_income": 4377.1,
+        "sga": 401.7,
+        "overhead": 1470.5,
+        "fin_cost": 100.1,
+        "pbt": 5517.4,
+        "tax": 1140.3,
+        "other_op": 21.8,
+        "non_op": -380.5,
+        "other_net": -358.7,
+        "gpm": 12.0,
+        "npm": 8.3,
+        "ovh_sga_pct": 3.5,
+        "sga_rev_pct": 0.8,
+        "sga_cogs_pct": 0.9,
+        "fin_rev_pct": 0.2,
+        "fin_op_pct": 1.7,
+        "tax_eff_pct": 20.7,
+        "tax_op_pct": 19.3,
+        "other_op_in": 61.0,
+        "other_op_ex": -39.3,
+        "inv_in": 0.0,
+        "other_non": -380.5,
+        "tax_rev_pct": 2.2,
+        "net_income_mrial": 43770762.0
+      },
+      "bs": {
+        "ca": 35425.8,
+        "cl": 18811.0,
+        "current_ratio": 1.88,
+        "cash": 1612.1,
+        "receivables": 22589.3,
+        "inventory": 8290.5,
+        "prepayments": 573.8,
+        "payables": 6617.8,
+        "loans": 441.0,
+        "st_loans": 441.0,
+        "lt_loans": 0.0,
+        "div_payable": 6228.6,
+        "tax_payable": 3569.8,
+        "short_inv": 2360.0,
+        "retained_earnings": 9022.5,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 23976.2
+      },
+      "cf": {
+        "cfo": -709.8,
+        "cfi": 1033.3,
+        "cff": 340.9,
+        "loan_in": 2177.4,
+        "loan_out": 1777.0,
+        "loan_net": 400.4,
+        "loan_int": 59.5,
+        "div_paid": 0.0
+      },
+      "products": {
+        "گاز مایع": {
+          "sales_bt": 568.3,
+          "cogs_bt": 297.6,
+          "gp_bt": 270.7,
+          "margin": 47.6
+        },
+        "سوخت هوایی": {
+          "sales_bt": 301.8,
+          "cogs_bt": 264.3,
+          "gp_bt": 37.6,
+          "margin": 12.4
+        },
+        "گاز بوتان به پتروشیمی": {
+          "sales_bt": 283.4,
+          "cogs_bt": 249.8,
+          "gp_bt": 33.6,
+          "margin": 11.9
+        },
+        "آیزوفید": {
+          "sales_bt": 6.8,
+          "cogs_bt": 5.9,
+          "gp_bt": 0.8,
+          "margin": 12.1
+        },
+        "حلالها": {
+          "sales_bt": 400.8,
+          "cogs_bt": 352.3,
+          "gp_bt": 48.4,
+          "margin": 12.1
+        },
+        "روغن پایه": {
+          "sales_bt": 148.2,
+          "cogs_bt": 117.7,
+          "gp_bt": 30.5,
+          "margin": 20.6
+        },
+        "آیزوریسایکل": {
+          "sales_bt": 2.8,
+          "cogs_bt": 2.5,
+          "gp_bt": 0.3,
+          "margin": 11.9
+        },
+        "گوگرد": {
+          "sales_bt": 86.6,
+          "cogs_bt": 75.7,
+          "gp_bt": 10.9,
+          "margin": 12.6
+        },
+        "بنزن": {
+          "sales_bt": 180.8,
+          "cogs_bt": 161.3,
+          "gp_bt": 19.6,
+          "margin": 10.8
+        },
+        "روغن موتور": {
+          "sales_bt": 60.8,
+          "cogs_bt": 48.0,
+          "gp_bt": 12.8,
+          "margin": 21.1
+        },
+        "نفتای سبک وسنگین": {
+          "sales_bt": 925.1,
+          "cogs_bt": 811.0,
+          "gp_bt": 114.1,
+          "margin": 12.3
+        },
+        "لوبکات": {
+          "sales_bt": 344.6,
+          "cogs_bt": 302.9,
+          "gp_bt": 41.7,
+          "margin": 12.1
+        },
+        "خوراک ویژه صنایع LAB": {
+          "sales_bt": 2121.0,
+          "cogs_bt": 1864.7,
+          "gp_bt": 256.3,
+          "margin": 12.1
+        },
+        "وکیوم باتوم": {
+          "sales_bt": 2159.2,
+          "cogs_bt": 1900.3,
+          "gp_bt": 259.0,
+          "margin": 12.0
+        },
+        "نفت گاز با گوگرد بالای 5000PPM": {
+          "sales_bt": 9132.4,
+          "cogs_bt": 7983.4,
+          "gp_bt": 1149.0,
+          "margin": 12.6
+        },
+        "نفت و گاز بورو با گوگرد کمتر مساوی 10PPM": {
+          "sales_bt": 14396.4,
+          "cogs_bt": 12650.7,
+          "gp_bt": 1745.8,
+          "margin": 12.1
+        },
+        "بنزین یورو 4 اکتان 87": {
+          "sales_bt": 504.4,
+          "cogs_bt": 435.1,
+          "gp_bt": 69.3,
+          "margin": 13.7
+        },
+        "بنزین یورو(5)اکتان 87": {
+          "sales_bt": 692.3,
+          "cogs_bt": 602.8,
+          "gp_bt": 89.5,
+          "margin": 12.9
+        },
+        "بنزین یورو(5) اکتان91": {
+          "sales_bt": 8721.1,
+          "cogs_bt": 7874.3,
+          "gp_bt": 846.8,
+          "margin": 9.7
+        },
+        "نفت کوره سبک 280FO": {
+          "sales_bt": 4033.1,
+          "cogs_bt": 3553.0,
+          "gp_bt": 480.1,
+          "margin": 11.9
+        },
+        "نفت کوره سنگین380FO": {
+          "sales_bt": 6304.4,
+          "cogs_bt": 5556.8,
+          "gp_bt": 747.6,
+          "margin": 11.9
+        },
+        "نفت گاز با گوگرد بیشتر از 500 PPM کمتر مساوی 2500 PPM": {
+          "sales_bt": 249.7,
+          "cogs_bt": 219.4,
+          "gp_bt": 30.3,
+          "margin": 12.1
+        },
+        "نفت گاز با گوگرد بیشتر از PPM10 کمتر مساوی 50 PPM": {
+          "sales_bt": 269.2,
+          "cogs_bt": 236.6,
+          "gp_bt": 32.6,
+          "margin": 12.1
+        },
+        "بنزین اکتان 87 معمولی": {
+          "sales_bt": 1054.5,
+          "cogs_bt": 1003.8,
+          "gp_bt": 50.7,
+          "margin": 4.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 44907.1,
+        "dom_use_bt": 44945.2,
+        "dom_end_bt": 2467.9,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.2,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 5,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1473150,
+      "pnl": {
+        "revenue": 47734.3,
+        "cogs": 41701.0,
+        "gross_profit": 6033.3,
+        "op_profit": 10417.6,
+        "net_income": 8173.7,
+        "sga": 400.2,
+        "overhead": 1516.5,
+        "fin_cost": 63.2,
+        "pbt": 10347.1,
+        "tax": 2173.4,
+        "other_op": 4784.5,
+        "non_op": -7.3,
+        "other_net": 4777.3,
+        "gpm": 12.6,
+        "npm": 17.1,
+        "ovh_sga_pct": 4.0,
+        "sga_rev_pct": 0.8,
+        "sga_cogs_pct": 1.0,
+        "fin_rev_pct": 0.1,
+        "fin_op_pct": 0.6,
+        "tax_eff_pct": 21.0,
+        "tax_op_pct": 21.0,
+        "other_op_in": 4896.4,
+        "other_op_ex": -111.9,
+        "inv_in": 0.0,
+        "other_non": -7.3,
+        "tax_rev_pct": 4.6,
+        "net_income_mrial": 81737059.0
+      },
+      "bs": {
+        "ca": 49481.3,
+        "cl": 25576.2,
+        "current_ratio": 1.93,
+        "cash": 3771.9,
+        "receivables": 33514.0,
+        "inventory": 9066.7,
+        "prepayments": 976.8,
+        "payables": 7242.6,
+        "loans": 1985.8,
+        "st_loans": 1985.8,
+        "lt_loans": 0.0,
+        "div_payable": 3225.3,
+        "tax_payable": 5156.6,
+        "short_inv": 2151.9,
+        "retained_earnings": 17196.2,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 32150.0
+      },
+      "cf": {
+        "cfo": 5151.4,
+        "cfi": 11.5,
+        "cff": -3003.2,
+        "loan_in": 0.0,
+        "loan_out": 1777.0,
+        "loan_net": -1777.0,
+        "loan_int": 59.5,
+        "div_paid": 3003.2
+      },
+      "products": {
+        "گاز مایع": {
+          "sales_bt": 607.7,
+          "cogs_bt": 538.5,
+          "gp_bt": 69.2,
+          "margin": 11.4
+        },
+        "سوخت هوایی": {
+          "sales_bt": 32.4,
+          "cogs_bt": 27.2,
+          "gp_bt": 5.2,
+          "margin": 16.0
+        },
+        "گاز بوتان به پتروشیمی": {
+          "sales_bt": 372.0,
+          "cogs_bt": 325.8,
+          "gp_bt": 46.2,
+          "margin": 12.4
+        },
+        "آیزوفید": {
+          "sales_bt": 1010.7,
+          "cogs_bt": 887.2,
+          "gp_bt": 123.5,
+          "margin": 12.2
+        },
+        "حلالها": {
+          "sales_bt": 605.8,
+          "cogs_bt": 531.3,
+          "gp_bt": 74.5,
+          "margin": 12.3
+        },
+        "روغن پایه": {
+          "sales_bt": 56.7,
+          "cogs_bt": 44.7,
+          "gp_bt": 12.0,
+          "margin": 21.2
+        },
+        "آیزوریسایکل": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.0,
+          "gp_bt": 0.0,
+          "margin": 812.5
+        },
+        "گوگرد": {
+          "sales_bt": 96.9,
+          "cogs_bt": 81.9,
+          "gp_bt": 14.9,
+          "margin": 15.4
+        },
+        "بنزن": {
+          "sales_bt": 225.2,
+          "cogs_bt": 197.2,
+          "gp_bt": 28.0,
+          "margin": 12.4
+        },
+        "روغن موتور": {
+          "sales_bt": 148.4,
+          "cogs_bt": 4.9,
+          "gp_bt": 143.4,
+          "margin": 96.7
+        },
+        "نفتای سبک وسنگین": {
+          "sales_bt": 0.0,
+          "cogs_bt": -1.2,
+          "gp_bt": 1.2,
+          "margin": 0.0
+        },
+        "لوبکات": {
+          "sales_bt": 698.7,
+          "cogs_bt": 613.0,
+          "gp_bt": 85.7,
+          "margin": 12.3
+        },
+        "خوراک ویژه صنایع LAB": {
+          "sales_bt": 2377.0,
+          "cogs_bt": 2084.0,
+          "gp_bt": 293.0,
+          "margin": 12.3
+        },
+        "وکیوم باتوم": {
+          "sales_bt": 4694.8,
+          "cogs_bt": 4117.4,
+          "gp_bt": 577.5,
+          "margin": 12.3
+        },
+        "نفت گاز با گوگرد بالای 5000PPM": {
+          "sales_bt": 8845.1,
+          "cogs_bt": 7736.6,
+          "gp_bt": 1108.4,
+          "margin": 12.5
+        },
+        "نفت و گاز بورو با گوگرد کمتر مساوی 10PPM": {
+          "sales_bt": 7238.3,
+          "cogs_bt": 6319.9,
+          "gp_bt": 918.4,
+          "margin": 12.7
+        },
+        "بنزین یورو 4 اکتان 87": {
+          "sales_bt": 0.0,
+          "cogs_bt": -1.1,
+          "gp_bt": 1.1,
+          "margin": 0.0
+        },
+        "بنزین یورو(5)اکتان 87": {
+          "sales_bt": 0.0,
+          "cogs_bt": -1.1,
+          "gp_bt": 1.1,
+          "margin": 0.0
+        },
+        "بنزین یورو(5) اکتان91": {
+          "sales_bt": 10010.1,
+          "cogs_bt": 8870.4,
+          "gp_bt": 1139.7,
+          "margin": 11.4
+        },
+        "نفت کوره سبک 280FO": {
+          "sales_bt": 5570.2,
+          "cogs_bt": 4887.0,
+          "gp_bt": 683.3,
+          "margin": 12.3
+        },
+        "نفت کوره سنگین380FO": {
+          "sales_bt": 3037.1,
+          "cogs_bt": 2665.7,
+          "gp_bt": 371.5,
+          "margin": 12.2
+        },
+        "نفت گاز با گوگرد بیشتر از 500 PPM کمتر مساوی 2500 PPM": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.2,
+          "gp_bt": 0.2,
+          "margin": 0.0
+        },
+        "نفت گاز با گوگرد بیشتر از PPM10 کمتر مساوی 50 PPM": {
+          "sales_bt": 2107.2,
+          "cogs_bt": 1849.5,
+          "gp_bt": 257.7,
+          "margin": 12.2
+        },
+        "بنزین اکتان 87 معمولی": {
+          "sales_bt": 0.0,
+          "cogs_bt": -77.5,
+          "gp_bt": 77.5,
+          "margin": 0.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 41304.2,
+        "dom_use_bt": 41121.1,
+        "dom_end_bt": 2651.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 92.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 92.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 4,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1561144,
+      "pnl": {
+        "revenue": 79037.0,
+        "cogs": 69359.7,
+        "gross_profit": 9677.2,
+        "op_profit": 7740.7,
+        "net_income": 6792.2,
+        "sga": 1097.8,
+        "overhead": 2067.8,
+        "fin_cost": 92.8,
+        "pbt": 8223.2,
+        "tax": 1431.0,
+        "other_op": -838.7,
+        "non_op": 575.3,
+        "other_net": -263.5,
+        "gpm": 12.2,
+        "npm": 8.6,
+        "ovh_sga_pct": 4.0,
+        "sga_rev_pct": 1.4,
+        "sga_cogs_pct": 1.6,
+        "fin_rev_pct": 0.1,
+        "fin_op_pct": 1.2,
+        "tax_eff_pct": 17.4,
+        "tax_op_pct": 18.7,
+        "other_op_in": -827.0,
+        "other_op_ex": -11.7,
+        "inv_in": 0.0,
+        "other_non": 575.3,
+        "tax_rev_pct": 1.8,
+        "net_income_mrial": 67921935.0
+      },
+      "bs": {
+        "ca": 45739.6,
+        "cl": 19113.4,
+        "current_ratio": 2.39,
+        "cash": 857.6,
+        "receivables": 35291.7,
+        "inventory": 8124.6,
+        "prepayments": 802.4,
+        "payables": 0.0,
+        "loans": 1711.6,
+        "st_loans": 1711.6,
+        "lt_loans": 0.0,
+        "div_payable": 255.4,
+        "tax_payable": 4901.1,
+        "short_inv": 663.2,
+        "retained_earnings": 23988.4,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 38913.2
+      },
+      "cf": {
+        "cfo": 1518.6,
+        "cfi": -2644.0,
+        "cff": -1855.3,
+        "loan_in": 2000.0,
+        "loan_out": 299.6,
+        "loan_net": 1700.4,
+        "loan_int": 76.7,
+        "div_paid": 2969.9
+      },
+      "products": {
+        "گاز مایع": {
+          "sales_bt": 952.6,
+          "cogs_bt": 1052.9,
+          "gp_bt": -100.3,
+          "margin": -10.5
+        },
+        "سوخت هوایی": {
+          "sales_bt": -0.0,
+          "cogs_bt": -0.5,
+          "gp_bt": 0.5,
+          "margin": 0.0
+        },
+        "گاز بوتان به پتروشیمی": {
+          "sales_bt": 507.5,
+          "cogs_bt": 569.2,
+          "gp_bt": -61.7,
+          "margin": -12.2
+        },
+        "آیزوفید": {
+          "sales_bt": 3839.2,
+          "cogs_bt": 3366.7,
+          "gp_bt": 472.5,
+          "margin": 12.3
+        },
+        "حلالها": {
+          "sales_bt": 931.9,
+          "cogs_bt": 816.6,
+          "gp_bt": 115.3,
+          "margin": 12.4
+        },
+        "روغن پایه": {
+          "sales_bt": -0.6,
+          "cogs_bt": -0.4,
+          "gp_bt": -0.2,
+          "margin": 0.0
+        },
+        "آیزوریسایکل": {
+          "sales_bt": -0.0,
+          "cogs_bt": -0.0,
+          "gp_bt": 0.0,
+          "margin": 0.0
+        },
+        "گوگرد": {
+          "sales_bt": 40.4,
+          "cogs_bt": 35.3,
+          "gp_bt": 5.1,
+          "margin": 12.7
+        },
+        "بنزن": {
+          "sales_bt": 289.1,
+          "cogs_bt": 250.3,
+          "gp_bt": 38.7,
+          "margin": 13.4
+        },
+        "روغن موتور": {
+          "sales_bt": 113.7,
+          "cogs_bt": 171.1,
+          "gp_bt": -57.4,
+          "margin": -50.5
+        },
+        "نفتای سبک وسنگین": {
+          "sales_bt": -285.9,
+          "cogs_bt": -220.5,
+          "gp_bt": -65.4,
+          "margin": 0.0
+        },
+        "لوبکات": {
+          "sales_bt": 802.7,
+          "cogs_bt": 703.3,
+          "gp_bt": 99.4,
+          "margin": 12.4
+        },
+        "وکیوم باتوم": {
+          "sales_bt": 3729.0,
+          "cogs_bt": 3264.4,
+          "gp_bt": 464.6,
+          "margin": 12.5
+        },
+        "خوراک ویژه صنایع LAB": {
+          "sales_bt": 1093.0,
+          "cogs_bt": 955.0,
+          "gp_bt": 138.0,
+          "margin": 12.6
+        },
+        "نفت و گاز بورو با گوگرد کمتر مساوی 10PPM": {
+          "sales_bt": 1964.4,
+          "cogs_bt": 1683.1,
+          "gp_bt": 281.3,
+          "margin": 14.3
+        },
+        "نفت گاز با گوگرد بالای 5000PPM": {
+          "sales_bt": 13506.1,
+          "cogs_bt": 11641.7,
+          "gp_bt": 1864.4,
+          "margin": 13.8
+        },
+        "نفت کوره سنگین380FO": {
+          "sales_bt": 3394.1,
+          "cogs_bt": 3212.1,
+          "gp_bt": 181.9,
+          "margin": 5.4
+        },
+        "نفت کوره سبک 280FO": {
+          "sales_bt": 13087.5,
+          "cogs_bt": 11136.2,
+          "gp_bt": 1951.3,
+          "margin": 14.9
+        },
+        "بنزین یورو(5) اکتان91": {
+          "sales_bt": 15628.1,
+          "cogs_bt": 13797.9,
+          "gp_bt": 1830.2,
+          "margin": 11.7
+        },
+        "بنزین یورو(5)اکتان 87": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.8,
+          "gp_bt": 0.8,
+          "margin": 0.0
+        },
+        "بنزین یورو 4 اکتان 87": {
+          "sales_bt": 1782.7,
+          "cogs_bt": 1562.8,
+          "gp_bt": 219.9,
+          "margin": 12.3
+        },
+        "نفت گاز با گوگرد بیشتر از PPM10 کمتر مساوی 50 PPM": {
+          "sales_bt": 17444.6,
+          "cogs_bt": 15299.1,
+          "gp_bt": 2145.5,
+          "margin": 12.3
+        },
+        "بنزین اکتان 87 معمولی": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.7,
+          "gp_bt": 0.7,
+          "margin": 0.0
+        },
+        "نفت گاز با گوگرد بیشتر از 500 PPM کمتر مساوی 2500 PPM": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.2,
+          "gp_bt": 0.2,
+          "margin": 0.0
+        },
+        "گاز بوتان صادراتی": {
+          "sales_bt": 217.1,
+          "cogs_bt": 65.5,
+          "gp_bt": 151.6,
+          "margin": 69.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 66138.1,
+        "dom_use_bt": 66352.9,
+        "dom_end_bt": 2436.1,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 147.8,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 146.1,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 4,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1570537,
+      "pnl": {
+        "revenue": 93768.7,
+        "cogs": 81083.6,
+        "gross_profit": 12685.1,
+        "op_profit": 11699.1,
+        "net_income": 9638.8,
+        "sga": 1003.6,
+        "overhead": 2543.6,
+        "fin_cost": 74.5,
+        "pbt": 11972.2,
+        "tax": 2333.4,
+        "other_op": 17.5,
+        "non_op": 347.6,
+        "other_net": 365.2,
+        "gpm": 13.5,
+        "npm": 10.3,
+        "ovh_sga_pct": 3.8,
+        "sga_rev_pct": 1.1,
+        "sga_cogs_pct": 1.2,
+        "fin_rev_pct": 0.1,
+        "fin_op_pct": 0.6,
+        "tax_eff_pct": 19.5,
+        "tax_op_pct": 20.1,
+        "other_op_in": 17.5,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 347.6,
+        "tax_rev_pct": 2.5,
+        "net_income_mrial": 96388154.0
+      },
+      "bs": {
+        "ca": 59509.5,
+        "cl": 36790.8,
+        "current_ratio": 1.62,
+        "cash": 686.4,
+        "receivables": 38860.4,
+        "inventory": 14872.6,
+        "prepayments": 1366.8,
+        "payables": 8635.5,
+        "loans": 1221.6,
+        "st_loans": 1221.6,
+        "lt_loans": 0.0,
+        "div_payable": 14432.8,
+        "tax_payable": 6034.5,
+        "short_inv": 3723.2,
+        "retained_earnings": 9652.1,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 34257.3
+      },
+      "cf": {
+        "cfo": 4776.2,
+        "cfi": -4187.2,
+        "cff": -772.1,
+        "loan_in": 0.0,
+        "loan_out": 461.3,
+        "loan_net": -461.3,
+        "loan_int": 103.2,
+        "div_paid": 207.6
+      },
+      "products": {
+        "نفت سفید": {
+          "sales_bt": 251.1,
+          "cogs_bt": 220.3,
+          "gp_bt": 30.8,
+          "margin": 12.3
+        },
+        "گاز بوتان به پتروشیمی": {
+          "sales_bt": 821.3,
+          "cogs_bt": 655.5,
+          "gp_bt": 165.8,
+          "margin": 20.2
+        },
+        "سوخت هوایی": {
+          "sales_bt": 236.6,
+          "cogs_bt": 183.5,
+          "gp_bt": 53.1,
+          "margin": 22.4
+        },
+        "گاز مایع": {
+          "sales_bt": 971.2,
+          "cogs_bt": 931.3,
+          "gp_bt": 39.9,
+          "margin": 4.1
+        },
+        "آیزوفید": {
+          "sales_bt": 2675.2,
+          "cogs_bt": 2347.2,
+          "gp_bt": 328.0,
+          "margin": 12.3
+        },
+        "حلالها": {
+          "sales_bt": 114.1,
+          "cogs_bt": 100.1,
+          "gp_bt": 14.0,
+          "margin": 12.3
+        },
+        "نفت کوره سبک 280FO": {
+          "sales_bt": 14628.9,
+          "cogs_bt": 12712.7,
+          "gp_bt": 1916.2,
+          "margin": 13.1
+        },
+        "گوگرد": {
+          "sales_bt": 638.9,
+          "cogs_bt": 336.7,
+          "gp_bt": 302.1,
+          "margin": 47.3
+        },
+        "بنزین یورو(5)اکتان 87": {
+          "sales_bt": 8088.1,
+          "cogs_bt": 7038.1,
+          "gp_bt": 1050.0,
+          "margin": 13.0
+        },
+        "بنزن": {
+          "sales_bt": 390.7,
+          "cogs_bt": 331.3,
+          "gp_bt": 59.4,
+          "margin": 15.2
+        },
+        "روغن موتور": {
+          "sales_bt": 131.9,
+          "cogs_bt": 77.6,
+          "gp_bt": 54.3,
+          "margin": 41.2
+        },
+        "نفتای سبک وسنگین": {
+          "sales_bt": 0.6,
+          "cogs_bt": 0.5,
+          "gp_bt": 0.1,
+          "margin": 12.3
+        },
+        "خوراک ویژه صنایع LAB": {
+          "sales_bt": 3016.5,
+          "cogs_bt": 2646.6,
+          "gp_bt": 369.8,
+          "margin": 12.3
+        },
+        "نفت و گاز بورو با گوگرد کمتر مساوی 10PPM": {
+          "sales_bt": 2326.0,
+          "cogs_bt": 1991.9,
+          "gp_bt": 334.1,
+          "margin": 14.4
+        },
+        "نفت گاز با گوگرد بالای 5000PPM": {
+          "sales_bt": 8845.3,
+          "cogs_bt": 7501.6,
+          "gp_bt": 1343.7,
+          "margin": 15.2
+        },
+        "نفت کوره سنگین380FO": {
+          "sales_bt": 10413.6,
+          "cogs_bt": 8913.9,
+          "gp_bt": 1499.7,
+          "margin": 14.4
+        },
+        "بنزین یورو(5) اکتان91": {
+          "sales_bt": 5014.8,
+          "cogs_bt": 4320.9,
+          "gp_bt": 694.0,
+          "margin": 13.8
+        },
+        "لوبکات": {
+          "sales_bt": 567.5,
+          "cogs_bt": 497.9,
+          "gp_bt": 69.6,
+          "margin": 12.3
+        },
+        "وکیوم باتوم": {
+          "sales_bt": 3153.4,
+          "cogs_bt": 2766.7,
+          "gp_bt": 386.6,
+          "margin": 12.3
+        },
+        "بنزین یورو 4 اکتان 87": {
+          "sales_bt": 1313.2,
+          "cogs_bt": 1158.9,
+          "gp_bt": 154.3,
+          "margin": 11.7
+        },
+        "گاز بوتان صادراتی": {
+          "sales_bt": 0.0,
+          "cogs_bt": 65.1,
+          "gp_bt": -65.1,
+          "margin": 0.0
+        },
+        "نفت گاز با گوگرد بیشتر از PPM10 کمتر مساوی 50 PPM": {
+          "sales_bt": 26707.1,
+          "cogs_bt": 23228.3,
+          "gp_bt": 3478.8,
+          "margin": 13.0
+        },
+        "بنزین اکتان 87 معمولی": {
+          "sales_bt": 3462.9,
+          "cogs_bt": 3056.9,
+          "gp_bt": 406.0,
+          "margin": 11.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 84918.9,
+        "dom_use_bt": 82728.2,
+        "dom_end_bt": 4626.9,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 194.4,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 189.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1636282,
+      "pnl": {
+        "revenue": 182077.0,
+        "cogs": 134313.1,
+        "gross_profit": 47763.9,
+        "op_profit": 46748.0,
+        "net_income": 36556.6,
+        "sga": 1428.5,
+        "overhead": 2839.7,
+        "fin_cost": 67.4,
+        "pbt": 45697.8,
+        "tax": 9141.2,
+        "other_op": 412.6,
+        "non_op": -982.8,
+        "other_net": -570.2,
+        "gpm": 26.2,
+        "npm": 20.1,
+        "ovh_sga_pct": 2.3,
+        "sga_rev_pct": 0.8,
+        "sga_cogs_pct": 1.1,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.1,
+        "tax_eff_pct": 20.0,
+        "tax_op_pct": 19.6,
+        "other_op_in": 479.3,
+        "other_op_ex": -66.6,
+        "inv_in": 0.0,
+        "other_non": -982.8,
+        "tax_rev_pct": 5.0,
+        "net_income_mrial": 365565797.0
+      },
+      "bs": {
+        "ca": 100477.6,
+        "cl": 44564.9,
+        "current_ratio": 2.25,
+        "cash": 3613.3,
+        "receivables": 77469.0,
+        "inventory": 16932.9,
+        "prepayments": 1357.3,
+        "payables": 0.0,
+        "loans": 724.5,
+        "st_loans": 724.5,
+        "lt_loans": 0.0,
+        "div_payable": 14082.6,
+        "tax_payable": 12967.0,
+        "short_inv": 1105.1,
+        "retained_earnings": 46208.6,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 70810.3
+      },
+      "cf": {
+        "cfo": 3562.2,
+        "cfi": 166.9,
+        "cff": -914.7,
+        "loan_in": 0.0,
+        "loan_out": 503.7,
+        "loan_net": -503.7,
+        "loan_int": 60.7,
+        "div_paid": 350.2
+      },
+      "products": {
+        "نفت گاز با گوگرد بالای 5000PPM": {
+          "sales_bt": 5390.8,
+          "cogs_bt": 4316.0,
+          "gp_bt": 1074.9,
+          "margin": 19.9
+        },
+        "نفت گاز با گوگرد بیشتر از PPM10 کمتر مساوی 50 PPM": {
+          "sales_bt": 73317.4,
+          "cogs_bt": 54106.9,
+          "gp_bt": 19210.5,
+          "margin": 26.2
+        },
+        "نفت گاز یورو با گوگرد کمتر مساوی 10 PPM": {
+          "sales_bt": 8311.6,
+          "cogs_bt": 6268.8,
+          "gp_bt": 2042.8,
+          "margin": 24.6
+        },
+        "بنزین یورو(5) اکتان91": {
+          "sales_bt": 60094.1,
+          "cogs_bt": 47825.6,
+          "gp_bt": 12268.5,
+          "margin": 20.4
+        },
+        "نفت کوره سبک 280FO": {
+          "sales_bt": 20443.8,
+          "cogs_bt": 14261.2,
+          "gp_bt": 6182.6,
+          "margin": 30.2
+        },
+        "نفت کوره سنگین380FO": {
+          "sales_bt": 11533.6,
+          "cogs_bt": 7804.1,
+          "gp_bt": 3729.5,
+          "margin": 32.3
+        },
+        "نفت سفید": {
+          "sales_bt": 232.3,
+          "cogs_bt": 153.4,
+          "gp_bt": 78.9,
+          "margin": 34.0
+        },
+        "گاز مایع": {
+          "sales_bt": 1210.0,
+          "cogs_bt": 755.5,
+          "gp_bt": 454.5,
+          "margin": 37.6
+        },
+        "سوخت هوایی": {
+          "sales_bt": 1848.4,
+          "cogs_bt": 1384.9,
+          "gp_bt": 463.6,
+          "margin": 25.1
+        },
+        "وکیوم باتوم و قیر": {
+          "sales_bt": 7153.9,
+          "cogs_bt": 5530.9,
+          "gp_bt": 1623.0,
+          "margin": 22.7
+        },
+        "حلالها": {
+          "sales_bt": 913.6,
+          "cogs_bt": 694.4,
+          "gp_bt": 219.2,
+          "margin": 24.0
+        },
+        "آیزوریسایکل": {
+          "sales_bt": 105.7,
+          "cogs_bt": 81.7,
+          "gp_bt": 24.0,
+          "margin": 22.7
+        },
+        "آیزوفید": {
+          "sales_bt": 5838.2,
+          "cogs_bt": 4234.7,
+          "gp_bt": 1603.4,
+          "margin": 27.5
+        },
+        "گوگرد": {
+          "sales_bt": 397.2,
+          "cogs_bt": 310.9,
+          "gp_bt": 86.3,
+          "margin": 21.7
+        },
+        "لوبکات": {
+          "sales_bt": 415.1,
+          "cogs_bt": 261.8,
+          "gp_bt": 153.3,
+          "margin": 36.9
+        },
+        "روغن موتور": {
+          "sales_bt": 228.1,
+          "cogs_bt": 115.5,
+          "gp_bt": 112.6,
+          "margin": 49.4
+        },
+        "گاز بوتان صادراتی": {
+          "sales_bt": 154.8,
+          "cogs_bt": 54.6,
+          "gp_bt": 100.2,
+          "margin": 64.7
+        },
+        "نتای سبک و سنگین": {
+          "sales_bt": 309.9,
+          "cogs_bt": 239.6,
+          "gp_bt": 70.3,
+          "margin": 22.7
+        },
+        "بنزن": {
+          "sales_bt": 636.7,
+          "cogs_bt": 450.3,
+          "gp_bt": 186.4,
+          "margin": 29.3
+        },
+        "گاز بوتان به پتروشیمی": {
+          "sales_bt": 1901.7,
+          "cogs_bt": 1802.1,
+          "gp_bt": 99.6,
+          "margin": 5.2
+        },
+        "خوراک ویژه صنایع LAB": {
+          "sales_bt": -15.7,
+          "cogs_bt": -326.6,
+          "gp_bt": 311.0,
+          "margin": 0.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 133018.8,
+        "dom_use_bt": 131256.4,
+        "dom_end_bt": 6389.3,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 247.4,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 6,
+        "dom_use_idx": 246.2,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 6,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "نفت گاز با گوگرد بالای 5000PPM": {
+        "sales_bt": 5587.7,
+        "cogs_bt": null,
+        "gp_bt": 1112.0,
+        "margin": 19.9,
+        "gp_is_projected": true
+      },
+      "نفت گاز یورو با گوگرد کمتر مساوی 10 PPM": {
+        "sales_bt": 41308.4,
+        "cogs_bt": null,
+        "gp_bt": 10161.9,
+        "margin": 24.6,
+        "gp_is_projected": true
+      },
+      "بنزین یورو(5) اکتان91": {
+        "sales_bt": 24202.9,
+        "cogs_bt": null,
+        "gp_bt": 4937.4,
+        "margin": 20.4,
+        "gp_is_projected": true
+      },
+      "نفت کوره سبک 280FO": {
+        "sales_bt": 9962.2,
+        "cogs_bt": null,
+        "gp_bt": 3008.6,
+        "margin": 30.2,
+        "gp_is_projected": true
+      },
+      "نفت کوره سنگین380FO": {
+        "sales_bt": 12590.8,
+        "cogs_bt": null,
+        "gp_bt": 4066.8,
+        "margin": 32.3,
+        "gp_is_projected": true
+      },
+      "گاز مایع": {
+        "sales_bt": 1340.2,
+        "cogs_bt": null,
+        "gp_bt": 503.9,
+        "margin": 37.6,
+        "gp_is_projected": true
+      },
+      "سوخت هوایی": {
+        "sales_bt": 2772.3,
+        "cogs_bt": null,
+        "gp_bt": 695.8,
+        "margin": 25.1,
+        "gp_is_projected": true
+      },
+      "وکیوم باتوم و قیر": {
+        "sales_bt": 8789.2,
+        "cogs_bt": null,
+        "gp_bt": 1995.2,
+        "margin": 22.7,
+        "gp_is_projected": true
+      },
+      "حلالها": {
+        "sales_bt": 4553.6,
+        "cogs_bt": null,
+        "gp_bt": 1092.9,
+        "margin": 24.0,
+        "gp_is_projected": true
+      },
+      "آیزوریسایکل": {
+        "sales_bt": 1024.6,
+        "cogs_bt": null,
+        "gp_bt": 232.6,
+        "margin": 22.7,
+        "gp_is_projected": true
+      },
+      "آیزوفید": {
+        "sales_bt": 6127.4,
+        "cogs_bt": null,
+        "gp_bt": 1685.0,
+        "margin": 27.5,
+        "gp_is_projected": true
+      },
+      "گوگرد": {
+        "sales_bt": 1064.9,
+        "cogs_bt": null,
+        "gp_bt": 231.1,
+        "margin": 21.7,
+        "gp_is_projected": true
+      },
+      "لوبکات": {
+        "sales_bt": 1516.2,
+        "cogs_bt": null,
+        "gp_bt": 559.5,
+        "margin": 36.9,
+        "gp_is_projected": true
+      },
+      "روغن موتور": {
+        "sales_bt": 196.6,
+        "cogs_bt": null,
+        "gp_bt": 97.1,
+        "margin": 49.4,
+        "gp_is_projected": true
+      },
+      "گاز بوتان صادراتی": {
+        "sales_bt": 786.3,
+        "cogs_bt": null,
+        "gp_bt": 508.8,
+        "margin": 64.7,
+        "gp_is_projected": true
+      },
+      "بنزن": {
+        "sales_bt": 626.1,
+        "cogs_bt": null,
+        "gp_bt": 183.5,
+        "margin": 29.3,
+        "gp_is_projected": true
+      },
+      "گاز بوتان به پتروشیمی": {
+        "sales_bt": 701.8,
+        "cogs_bt": null,
+        "gp_bt": 36.5,
+        "margin": 5.2,
+        "gp_is_projected": true
+      },
+      "خوراک ویژه صنایع LAB": {
+        "sales_bt": 6937.5,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 3350.0,
+      "dps": 2270.0,
+      "pct": 67.8,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 2764.0,
+      "dps": 1680.0,
+      "pct": 60.8,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 3329.0,
+      "dps": 1997.0,
+      "pct": 60.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 7992.0,
+      "dps": 4795.0,
+      "pct": 60.0,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "پتروشیمی تبریز",
+      "ownership": 48.0,
+      "cost_bt": 995.9,
+      "income_bt": 89.1,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 89.1,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798820553,
+    "sym": "شبریز",
+    "p_last": 86290,
+    "p_close": 86210,
+    "mcap_bt": 258870.0,
+    "listed_total_bt": 39098.7,
+    "listed_total_pct": 15.1,
+    "subs": [
+      {
+        "name": "پتروشیمی تبریز",
+        "ownership": 48.0,
+        "income_bt": 89.1,
+        "listed": true,
+        "ticker": "شتبریز",
+        "sub_mcap_bt": 81455.7,
+        "stake_bt": 39098.7,
+        "pct_parent": 15.1
+      }
+    ]
+  }
+}
