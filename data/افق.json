@@ -1,0 +1,1111 @@
+{
+  "symbol": "افق",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": null,
+  "eps_old": 5195,
+  "eps_new": 7001,
+  "pe_old": null,
+  "pe_new": null,
+  "product_names": [
+    "خوراکی",
+    "پروتئینی",
+    "شوینده",
+    "نوشیدنی",
+    "لوازم منزل سبک",
+    "ملزومات/تجهیزات",
+    "پوشاک",
+    "دخانیات"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1447757,
+      "pnl": {
+        "revenue": 43932.9,
+        "cogs": 36229.4,
+        "gross_profit": 7703.5,
+        "op_profit": 2327.6,
+        "net_income": 2276.0,
+        "sga": 7580.8,
+        "overhead": 0.0,
+        "fin_cost": -0.4,
+        "pbt": 2971.0,
+        "tax": 695.0,
+        "other_op": 2204.9,
+        "non_op": 643.0,
+        "other_net": 2847.9,
+        "gpm": 17.5,
+        "npm": 5.2,
+        "ovh_sga_pct": 17.3,
+        "sga_rev_pct": 17.3,
+        "sga_cogs_pct": 20.9,
+        "fin_rev_pct": -0.0,
+        "fin_op_pct": -0.0,
+        "tax_eff_pct": 23.4,
+        "tax_op_pct": 29.9,
+        "other_op_in": 2831.1,
+        "other_op_ex": -626.2,
+        "inv_in": 0.0,
+        "other_non": 643.0,
+        "tax_rev_pct": 1.6,
+        "net_income_mrial": 22759897.0
+      },
+      "bs": {
+        "ca": 29200.2,
+        "cl": 40169.6,
+        "current_ratio": 0.73,
+        "cash": 1097.2,
+        "receivables": 5194.5,
+        "inventory": 13864.7,
+        "prepayments": 2277.6,
+        "payables": 37128.1,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 1202.2,
+        "tax_payable": 1258.6,
+        "short_inv": 6766.2,
+        "retained_earnings": 6143.8,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 9300.0
+      },
+      "cf": {
+        "cfo": 6326.7,
+        "cfi": -6454.6,
+        "cff": -429.6,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 417.3
+      },
+      "products": {
+        "لوازم منزل سبک": {
+          "sales_bt": 825.3,
+          "cogs_bt": 519.3,
+          "gp_bt": 306.0,
+          "margin": 37.1
+        },
+        "ملزومات/تجهیزات": {
+          "sales_bt": 561.2,
+          "cogs_bt": 491.4,
+          "gp_bt": 69.7,
+          "margin": 12.4
+        },
+        "خوراکی": {
+          "sales_bt": 17912.8,
+          "cogs_bt": 14772.0,
+          "gp_bt": 3140.8,
+          "margin": 17.5
+        },
+        "پوشاک": {
+          "sales_bt": 17.3,
+          "cogs_bt": 9.9,
+          "gp_bt": 7.4,
+          "margin": 43.0
+        },
+        "پروتئینی": {
+          "sales_bt": 15173.2,
+          "cogs_bt": 13198.7,
+          "gp_bt": 1974.5,
+          "margin": 13.0
+        },
+        "دخانیات": {
+          "sales_bt": 87.7,
+          "cogs_bt": 82.2,
+          "gp_bt": 5.5,
+          "margin": 6.3
+        },
+        "شوینده": {
+          "sales_bt": 6545.2,
+          "cogs_bt": 5051.7,
+          "gp_bt": 1493.5,
+          "margin": 22.8
+        },
+        "نوشیدنی": {
+          "sales_bt": 2810.3,
+          "cogs_bt": 2104.4,
+          "gp_bt": 705.9,
+          "margin": 25.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 42954.0,
+        "dom_use_bt": 42954.0,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1471165,
+      "pnl": {
+        "revenue": 50529.9,
+        "cogs": 42060.5,
+        "gross_profit": 8469.5,
+        "op_profit": 2445.0,
+        "net_income": 2400.5,
+        "sga": 7832.8,
+        "overhead": 0.0,
+        "fin_cost": 3.4,
+        "pbt": 2926.8,
+        "tax": 526.4,
+        "other_op": 1808.3,
+        "non_op": 485.3,
+        "other_net": 2293.5,
+        "gpm": 16.8,
+        "npm": 4.8,
+        "ovh_sga_pct": 15.5,
+        "sga_rev_pct": 15.5,
+        "sga_cogs_pct": 18.6,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.1,
+        "tax_eff_pct": 18.0,
+        "tax_op_pct": 21.6,
+        "other_op_in": 2101.4,
+        "other_op_ex": -293.1,
+        "inv_in": 0.0,
+        "other_non": 485.3,
+        "tax_rev_pct": 1.0,
+        "net_income_mrial": 24004813.0
+      },
+      "bs": {
+        "ca": 32933.3,
+        "cl": 44199.2,
+        "current_ratio": 0.75,
+        "cash": 654.9,
+        "receivables": 7729.4,
+        "inventory": 14435.5,
+        "prepayments": 1740.0,
+        "payables": 41573.7,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 42.2,
+        "tax_payable": 1825.7,
+        "short_inv": 8373.6,
+        "retained_earnings": 8544.3,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 11640.5
+      },
+      "cf": {
+        "cfo": 1650.8,
+        "cfi": -1864.3,
+        "cff": -228.8,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 168.8
+      },
+      "products": {
+        "لوازم منزل سبک": {
+          "sales_bt": 949.3,
+          "cogs_bt": 607.1,
+          "gp_bt": 342.2,
+          "margin": 36.0
+        },
+        "ملزومات/تجهیزات": {
+          "sales_bt": 670.6,
+          "cogs_bt": 531.3,
+          "gp_bt": 139.3,
+          "margin": 20.8
+        },
+        "خوراکی": {
+          "sales_bt": 20983.0,
+          "cogs_bt": 17089.9,
+          "gp_bt": 3893.1,
+          "margin": 18.6
+        },
+        "پوشاک": {
+          "sales_bt": 21.9,
+          "cogs_bt": 13.6,
+          "gp_bt": 8.3,
+          "margin": 37.9
+        },
+        "پروتئینی": {
+          "sales_bt": 18114.9,
+          "cogs_bt": 15704.5,
+          "gp_bt": 2410.3,
+          "margin": 13.3
+        },
+        "دخانیات": {
+          "sales_bt": 6.4,
+          "cogs_bt": 27.9,
+          "gp_bt": -21.5,
+          "margin": -335.9
+        },
+        "شوینده": {
+          "sales_bt": 7414.3,
+          "cogs_bt": 5981.6,
+          "gp_bt": 1432.7,
+          "margin": 19.3
+        },
+        "نوشیدنی": {
+          "sales_bt": 2369.6,
+          "cogs_bt": 2104.6,
+          "gp_bt": 265.0,
+          "margin": 11.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 44421.0,
+        "dom_use_bt": 44421.0,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1556222,
+      "pnl": {
+        "revenue": 77573.3,
+        "cogs": 62414.9,
+        "gross_profit": 15158.4,
+        "op_profit": 4952.9,
+        "net_income": 6889.8,
+        "sga": 10524.9,
+        "overhead": 0.0,
+        "fin_cost": 7.0,
+        "pbt": 8807.8,
+        "tax": 1917.9,
+        "other_op": 319.4,
+        "non_op": 3861.8,
+        "other_net": 4181.2,
+        "gpm": 19.5,
+        "npm": 8.9,
+        "ovh_sga_pct": 13.6,
+        "sga_rev_pct": 13.6,
+        "sga_cogs_pct": 16.9,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.1,
+        "tax_eff_pct": 21.8,
+        "tax_op_pct": 38.8,
+        "other_op_in": 44.3,
+        "other_op_ex": 275.1,
+        "inv_in": 0.0,
+        "other_non": 3861.8,
+        "tax_rev_pct": 2.5,
+        "net_income_mrial": 68898497.0
+      },
+      "bs": {
+        "ca": 47591.4,
+        "cl": 53058.1,
+        "current_ratio": 0.9,
+        "cash": 2283.4,
+        "receivables": 12101.1,
+        "inventory": 22316.3,
+        "prepayments": 2668.9,
+        "payables": 47152.1,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 37.4,
+        "tax_payable": 3807.6,
+        "short_inv": 8221.6,
+        "retained_earnings": 15434.1,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 17970.3
+      },
+      "cf": {
+        "cfo": 6105.4,
+        "cfi": -1059.1,
+        "cff": -3417.7,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 10.4,
+        "div_paid": 2847.3
+      },
+      "products": {
+        "لوازم منزل سبک": {
+          "sales_bt": 1067.8,
+          "cogs_bt": 515.3,
+          "gp_bt": 552.5,
+          "margin": 51.7
+        },
+        "ملزومات/تجهیزات": {
+          "sales_bt": 757.3,
+          "cogs_bt": 490.1,
+          "gp_bt": 267.2,
+          "margin": 35.3
+        },
+        "خوراکی": {
+          "sales_bt": 37746.8,
+          "cogs_bt": 30557.7,
+          "gp_bt": 7189.1,
+          "margin": 19.0
+        },
+        "پوشاک": {
+          "sales_bt": 21.1,
+          "cogs_bt": 10.7,
+          "gp_bt": 10.5,
+          "margin": 49.5
+        },
+        "پروتئینی": {
+          "sales_bt": 26244.4,
+          "cogs_bt": 23044.8,
+          "gp_bt": 3199.6,
+          "margin": 12.2
+        },
+        "دخانیات": {
+          "sales_bt": 0.5,
+          "cogs_bt": -21.7,
+          "gp_bt": 22.2,
+          "margin": 4614.3
+        },
+        "شوینده": {
+          "sales_bt": 9364.6,
+          "cogs_bt": 6899.0,
+          "gp_bt": 2465.5,
+          "margin": 26.3
+        },
+        "نوشیدنی": {
+          "sales_bt": 2370.8,
+          "cogs_bt": 919.1,
+          "gp_bt": 1451.7,
+          "margin": 61.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 74534.6,
+        "dom_use_bt": 74534.6,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1568341,
+      "pnl": {
+        "revenue": 87249.6,
+        "cogs": 72222.3,
+        "gross_profit": 15027.3,
+        "op_profit": 4690.1,
+        "net_income": 4017.6,
+        "sga": 12347.1,
+        "overhead": 0.0,
+        "fin_cost": 5.3,
+        "pbt": 5137.0,
+        "tax": 1119.4,
+        "other_op": 2009.9,
+        "non_op": 452.2,
+        "other_net": 2462.1,
+        "gpm": 17.2,
+        "npm": 4.6,
+        "ovh_sga_pct": 14.2,
+        "sga_rev_pct": 14.2,
+        "sga_cogs_pct": 17.1,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.1,
+        "tax_eff_pct": 21.8,
+        "tax_op_pct": 23.9,
+        "other_op_in": 2561.5,
+        "other_op_ex": -551.6,
+        "inv_in": 0.0,
+        "other_non": 452.2,
+        "tax_rev_pct": 1.3,
+        "net_income_mrial": 40175980.0
+      },
+      "bs": {
+        "ca": 68301.4,
+        "cl": 69824.8,
+        "current_ratio": 0.98,
+        "cash": 1667.7,
+        "receivables": 13362.3,
+        "inventory": 32337.5,
+        "prepayments": 8520.9,
+        "payables": 64319.1,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 37.3,
+        "tax_payable": 4197.8,
+        "short_inv": 12413.0,
+        "retained_earnings": 19451.7,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 21987.7
+      },
+      "cf": {
+        "cfo": 3771.3,
+        "cfi": -4386.8,
+        "cff": -0.2,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "لوازم منزل سبک": {
+          "sales_bt": 1309.5,
+          "cogs_bt": 798.8,
+          "gp_bt": 510.7,
+          "margin": 39.0
+        },
+        "ملزومات/تجهیزات": {
+          "sales_bt": 749.3,
+          "cogs_bt": 562.0,
+          "gp_bt": 187.4,
+          "margin": 25.0
+        },
+        "خوراکی": {
+          "sales_bt": 41298.2,
+          "cogs_bt": 34629.8,
+          "gp_bt": 6668.4,
+          "margin": 16.1
+        },
+        "پوشاک": {
+          "sales_bt": 24.1,
+          "cogs_bt": 10.4,
+          "gp_bt": 13.7,
+          "margin": 56.7
+        },
+        "پروتئینی": {
+          "sales_bt": 29041.9,
+          "cogs_bt": 24820.2,
+          "gp_bt": 4221.7,
+          "margin": 14.5
+        },
+        "دخانیات": {
+          "sales_bt": 0.3,
+          "cogs_bt": 0.3,
+          "gp_bt": 0.0,
+          "margin": 16.5
+        },
+        "شوینده": {
+          "sales_bt": 10672.0,
+          "cogs_bt": 8120.5,
+          "gp_bt": 2551.5,
+          "margin": 23.9
+        },
+        "نوشیدنی": {
+          "sales_bt": 4154.3,
+          "cogs_bt": 3280.3,
+          "gp_bt": 874.0,
+          "margin": 21.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 84550.3,
+        "dom_use_bt": 84550.3,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1641935,
+      "pnl": {
+        "revenue": 111352.3,
+        "cogs": 92809.6,
+        "gross_profit": 18542.6,
+        "op_profit": 6305.3,
+        "net_income": 7695.0,
+        "sga": 15751.3,
+        "overhead": 0.0,
+        "fin_cost": -5.3,
+        "pbt": 9192.8,
+        "tax": 1497.8,
+        "other_op": 3513.9,
+        "non_op": 2882.2,
+        "other_net": 6396.1,
+        "gpm": 16.7,
+        "npm": 6.9,
+        "ovh_sga_pct": 14.1,
+        "sga_rev_pct": 14.1,
+        "sga_cogs_pct": 17.0,
+        "fin_rev_pct": -0.0,
+        "fin_op_pct": -0.1,
+        "tax_eff_pct": 16.3,
+        "tax_op_pct": 23.7,
+        "other_op_in": 3785.9,
+        "other_op_ex": -272.0,
+        "inv_in": 0.0,
+        "other_non": 2882.2,
+        "tax_rev_pct": 1.3,
+        "net_income_mrial": 76950150.0
+      },
+      "bs": {
+        "ca": 73720.6,
+        "cl": 92913.1,
+        "current_ratio": 0.79,
+        "cash": 2101.0,
+        "receivables": 16770.2,
+        "inventory": 35113.0,
+        "prepayments": 4341.6,
+        "payables": 85539.4,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 2576.9,
+        "tax_payable": 3458.6,
+        "short_inv": 15394.8,
+        "retained_earnings": 16410.6,
+        "capital": 3000.0,
+        "capital_mrial": 30000000.0,
+        "equity": 18698.4
+      },
+      "cf": {
+        "cfo": 21935.0,
+        "cfi": -13057.0,
+        "cff": -8444.8,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 8196.6
+      },
+      "products": {
+        "لوازم منزل سبک": {
+          "sales_bt": 1597.0,
+          "cogs_bt": 979.5,
+          "gp_bt": 617.5,
+          "margin": 38.7
+        },
+        "ملزومات/تجهیزات": {
+          "sales_bt": 872.3,
+          "cogs_bt": 442.7,
+          "gp_bt": 429.6,
+          "margin": 49.3
+        },
+        "خوراکی": {
+          "sales_bt": 50034.2,
+          "cogs_bt": 42741.2,
+          "gp_bt": 7292.9,
+          "margin": 14.6
+        },
+        "پوشاک": {
+          "sales_bt": 27.9,
+          "cogs_bt": 12.4,
+          "gp_bt": 15.4,
+          "margin": 55.4
+        },
+        "پروتئینی": {
+          "sales_bt": 38894.5,
+          "cogs_bt": 34497.4,
+          "gp_bt": 4397.1,
+          "margin": 11.3
+        },
+        "دخانیات": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.0,
+          "gp_bt": 0.0,
+          "margin": 8.2
+        },
+        "شوینده": {
+          "sales_bt": 14362.5,
+          "cogs_bt": 10790.9,
+          "gp_bt": 3571.6,
+          "margin": 24.9
+        },
+        "نوشیدنی": {
+          "sales_bt": 5563.8,
+          "cogs_bt": 3345.4,
+          "gp_bt": 2218.4,
+          "margin": 39.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 99947.3,
+        "dom_use_bt": 99947.3,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "لوازم منزل سبک": {
+        "sales_bt": 1598.1,
+        "cogs_bt": null,
+        "gp_bt": 618.4,
+        "margin": 38.7,
+        "gp_is_projected": true
+      },
+      "ملزومات/تجهیزات": {
+        "sales_bt": 891.6,
+        "cogs_bt": null,
+        "gp_bt": 439.6,
+        "margin": 49.3,
+        "gp_is_projected": true
+      },
+      "خوراکی": {
+        "sales_bt": 50216.7,
+        "cogs_bt": null,
+        "gp_bt": 7331.6,
+        "margin": 14.6,
+        "gp_is_projected": true
+      },
+      "پوشاک": {
+        "sales_bt": 28.6,
+        "cogs_bt": null,
+        "gp_bt": 15.8,
+        "margin": 55.4,
+        "gp_is_projected": true
+      },
+      "پروتئینی": {
+        "sales_bt": 37353.0,
+        "cogs_bt": null,
+        "gp_bt": 4220.9,
+        "margin": 11.3,
+        "gp_is_projected": true
+      },
+      "دخانیات": {
+        "sales_bt": 0.2,
+        "cogs_bt": null,
+        "gp_bt": 0.0,
+        "margin": 8.2,
+        "gp_is_projected": true
+      },
+      "شوینده": {
+        "sales_bt": 13764.6,
+        "cogs_bt": null,
+        "gp_bt": 3427.4,
+        "margin": 24.9,
+        "gp_is_projected": true
+      },
+      "نوشیدنی": {
+        "sales_bt": 5343.3,
+        "cogs_bt": null,
+        "gp_bt": 2132.0,
+        "margin": 39.9,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 1569.0,
+      "dps": 800.0,
+      "pct": 51.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 1823.0,
+      "dps": 1200.0,
+      "pct": 65.8,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 1844.0,
+      "dps": 1160.0,
+      "pct": 62.9,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 4331.0,
+      "dps": 3650.0,
+      "pct": 84.3,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "گروه نوآوران تجارت الکترونیک هستی",
+      "ownership": 80.0,
+      "cost_bt": 5633.6,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "خدماتی"
+    },
+    {
+      "name": "توسعه کشت و صنعت کوروش",
+      "ownership": 80.0,
+      "cost_bt": 1170.8,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "دارویی آرایشی بهداشتی آریان کیمیا تک",
+      "ownership": 21.0,
+      "cost_bt": 872.4,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "کیمیاتک",
+      "listed": true,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "فن آوران انیاک رایانه",
+      "ownership": 30.0,
+      "cost_bt": 312.1,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "خدماتی"
+    },
+    {
+      "name": "فروشگاههای زنجیره ای فامیلی مدرن",
+      "ownership": 75.0,
+      "cost_bt": 225.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "بازرگانی افق کوروش",
+      "ownership": 100.0,
+      "cost_bt": 100.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "گروه صنایع غذایی پاکبان",
+      "ownership": 22.0,
+      "cost_bt": 68.7,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "گندم طلائی کوروش",
+      "ownership": 30.0,
+      "cost_bt": 60.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "شرکت سامان پویش تامین",
+      "ownership": 60.0,
+      "cost_bt": 24.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "گسترش گلرنگ ترابر",
+      "ownership": 20.0,
+      "cost_bt": 6.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "سرمایه گذاری"
+    },
+    {
+      "name": "گروه توسعه صنعت و فناوری آوید",
+      "ownership": 77.0,
+      "cost_bt": 0.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798847310,
+    "sym": "افق",
+    "p_last": 130300,
+    "p_close": 130300,
+    "mcap_bt": 390900.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "گروه نوآوران تجارت الکترونیک هستی",
+        "ownership": 80.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "توسعه کشت و صنعت کوروش",
+        "ownership": 80.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "دارویی آرایشی بهداشتی آریان کیمیا تک",
+        "ownership": 21.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "فن آوران انیاک رایانه",
+        "ownership": 30.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "فروشگاههای زنجیره ای فامیلی مدرن",
+        "ownership": 75.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "بازرگانی افق کوروش",
+        "ownership": 100.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "گروه صنایع غذایی پاکبان",
+        "ownership": 22.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "گندم طلائی کوروش",
+        "ownership": 30.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "شرکت سامان پویش تامین",
+        "ownership": 60.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "گسترش گلرنگ ترابر",
+        "ownership": 20.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "گروه توسعه صنعت و فناوری آوید",
+        "ownership": 77.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
