@@ -1,0 +1,1132 @@
+{
+  "symbol": "شیراز",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 139500.0,
+  "eps_old": 9681,
+  "eps_new": 10862,
+  "pe_old": 14.4,
+  "pe_new": 12.8,
+  "product_names": [
+    "اوره صادراتی فله",
+    "اوره کشاورزی",
+    "اوره صادراتی کیسه",
+    "اوره صنعتی",
+    "متانول",
+    "آمونیاک",
+    "آرگون",
+    "اوره کلوخه",
+    "کود مایع ازته UAN"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1441602,
+      "pnl": {
+        "revenue": 11028.0,
+        "cogs": 4717.3,
+        "gross_profit": 6310.8,
+        "op_profit": 4540.0,
+        "net_income": 2461.1,
+        "sga": 1695.1,
+        "overhead": 3096.0,
+        "fin_cost": 553.2,
+        "pbt": 3092.8,
+        "tax": 631.6,
+        "other_op": -75.7,
+        "non_op": -894.0,
+        "other_net": -969.7,
+        "gpm": 57.2,
+        "npm": 22.3,
+        "ovh_sga_pct": 43.4,
+        "sga_rev_pct": 15.4,
+        "sga_cogs_pct": 35.9,
+        "fin_rev_pct": 5.0,
+        "fin_op_pct": 12.2,
+        "tax_eff_pct": 20.4,
+        "tax_op_pct": 15.8,
+        "other_op_in": 81.3,
+        "other_op_ex": -157.0,
+        "inv_in": 0.0,
+        "other_non": -894.0,
+        "tax_rev_pct": 5.7,
+        "net_income_mrial": 24611176.0
+      },
+      "bs": {
+        "ca": 24585.3,
+        "cl": 22105.8,
+        "current_ratio": 1.11,
+        "cash": 2477.7,
+        "receivables": 14524.3,
+        "inventory": 6561.6,
+        "prepayments": 837.9,
+        "payables": 8491.5,
+        "loans": 2164.8,
+        "st_loans": 2164.8,
+        "lt_loans": 0.0,
+        "div_payable": 7610.2,
+        "tax_payable": 2094.8,
+        "short_inv": 183.8,
+        "retained_earnings": 16709.8,
+        "capital": 1530.0,
+        "capital_mrial": 15300000.0,
+        "equity": 18297.1
+      },
+      "cf": {
+        "cfo": 2943.7,
+        "cfi": -1955.6,
+        "cff": -330.4,
+        "loan_in": 300.0,
+        "loan_out": 382.7,
+        "loan_net": -82.7,
+        "loan_int": 236.1,
+        "div_paid": 0.3
+      },
+      "products": {
+        "نیترات کشاورزی": {
+          "sales_bt": 14.3,
+          "cogs_bt": 8.1,
+          "gp_bt": 6.1,
+          "margin": 43.1
+        },
+        "اوره کشاورزی": {
+          "sales_bt": 2276.6,
+          "cogs_bt": 923.2,
+          "gp_bt": 1353.4,
+          "margin": 59.4
+        },
+        "اوره کلوخه": {
+          "sales_bt": 0.8,
+          "cogs_bt": 0.8,
+          "gp_bt": -0.0,
+          "margin": -3.6
+        },
+        "متانول": {
+          "sales_bt": 360.3,
+          "cogs_bt": 268.1,
+          "gp_bt": 92.2,
+          "margin": 25.6
+        },
+        "اوره صنعتی": {
+          "sales_bt": 342.3,
+          "cogs_bt": 139.0,
+          "gp_bt": 203.3,
+          "margin": 59.4
+        },
+        "اسید نیتریک": {
+          "sales_bt": 274.4,
+          "cogs_bt": 39.3,
+          "gp_bt": 235.0,
+          "margin": 85.7
+        },
+        "آمونیاک": {
+          "sales_bt": 50.8,
+          "cogs_bt": 48.9,
+          "gp_bt": 1.9,
+          "margin": 3.8
+        },
+        "نیترات صنعتی": {
+          "sales_bt": 1170.6,
+          "cogs_bt": 637.8,
+          "gp_bt": 532.8,
+          "margin": 45.5
+        },
+        "کود مایع ازته UAN": {
+          "sales_bt": 12.4,
+          "cogs_bt": 8.2,
+          "gp_bt": 4.2,
+          "margin": 33.9
+        },
+        "آرگون": {
+          "sales_bt": 13.7,
+          "cogs_bt": 10.7,
+          "gp_bt": 3.1,
+          "margin": 22.3
+        },
+        "اوره صادراتی کیسه": {
+          "sales_bt": 0.0,
+          "cogs_bt": 8.3,
+          "gp_bt": -8.3,
+          "margin": 0.0
+        },
+        "اوره صادراتی فله": {
+          "sales_bt": 6511.9,
+          "cogs_bt": 2624.9,
+          "gp_bt": 3887.0,
+          "margin": 59.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2217.3,
+        "dom_use_bt": 2217.3,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 21.54,
+          "rial_bt": 1504.3,
+          "rate_kt": 69.9
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 111.95,
+          "rial_bt": 2127.2,
+          "rate_kt": 19.0
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 29.37,
+          "rial_bt": 2403.4,
+          "rate_kt": 81.8
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.37,
+          "rial_bt": 114.1,
+          "rate_kt": 83.1
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1473142,
+      "pnl": {
+        "revenue": 14205.7,
+        "cogs": 6469.7,
+        "gross_profit": 7736.0,
+        "op_profit": 7168.4,
+        "net_income": 6123.1,
+        "sga": 795.9,
+        "overhead": 2787.0,
+        "fin_cost": 250.4,
+        "pbt": 7026.8,
+        "tax": 903.7,
+        "other_op": 228.3,
+        "non_op": 108.8,
+        "other_net": 337.1,
+        "gpm": 54.5,
+        "npm": 43.1,
+        "ovh_sga_pct": 25.2,
+        "sga_rev_pct": 5.6,
+        "sga_cogs_pct": 12.3,
+        "fin_rev_pct": 1.8,
+        "fin_op_pct": 3.5,
+        "tax_eff_pct": 12.9,
+        "tax_op_pct": 13.1,
+        "other_op_in": 159.3,
+        "other_op_ex": 69.0,
+        "inv_in": 0.0,
+        "other_non": 108.8,
+        "tax_rev_pct": 6.4,
+        "net_income_mrial": 61230630.0
+      },
+      "bs": {
+        "ca": 28555.9,
+        "cl": 19500.1,
+        "current_ratio": 1.46,
+        "cash": 2349.5,
+        "receivables": 18180.6,
+        "inventory": 6163.6,
+        "prepayments": 944.6,
+        "payables": 5101.1,
+        "loans": 1750.5,
+        "st_loans": 1750.5,
+        "lt_loans": 0.0,
+        "div_payable": 6707.6,
+        "tax_payable": 2708.8,
+        "short_inv": 917.7,
+        "retained_earnings": 22832.8,
+        "capital": 1530.0,
+        "capital_mrial": 15300000.0,
+        "equity": 24400.4
+      },
+      "cf": {
+        "cfo": 2080.9,
+        "cfi": -855.9,
+        "cff": -1426.2,
+        "loan_in": 300.0,
+        "loan_out": 706.9,
+        "loan_net": -406.9,
+        "loan_int": 96.8,
+        "div_paid": 902.6
+      },
+      "products": {
+        "نیترات کشاورزی": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.2,
+          "gp_bt": 0.2,
+          "margin": 0.0
+        },
+        "اوره کشاورزی": {
+          "sales_bt": 3340.4,
+          "cogs_bt": 1560.6,
+          "gp_bt": 1779.8,
+          "margin": 53.3
+        },
+        "اوره کلوخه": {
+          "sales_bt": 2.5,
+          "cogs_bt": 2.0,
+          "gp_bt": 0.5,
+          "margin": 20.3
+        },
+        "متانول": {
+          "sales_bt": 395.6,
+          "cogs_bt": 387.7,
+          "gp_bt": 7.9,
+          "margin": 2.0
+        },
+        "اوره صنعتی": {
+          "sales_bt": 352.0,
+          "cogs_bt": 200.1,
+          "gp_bt": 151.9,
+          "margin": 43.2
+        },
+        "اسید نیتریک": {
+          "sales_bt": 317.2,
+          "cogs_bt": 35.1,
+          "gp_bt": 282.2,
+          "margin": 88.9
+        },
+        "آمونیاک": {
+          "sales_bt": 80.6,
+          "cogs_bt": 73.8,
+          "gp_bt": 6.8,
+          "margin": 8.5
+        },
+        "نیترات صنعتی": {
+          "sales_bt": 1371.4,
+          "cogs_bt": 639.6,
+          "gp_bt": 731.8,
+          "margin": 53.4
+        },
+        "کود مایع ازته UAN": {
+          "sales_bt": 19.4,
+          "cogs_bt": 21.0,
+          "gp_bt": -1.5,
+          "margin": -7.9
+        },
+        "آرگون": {
+          "sales_bt": 20.8,
+          "cogs_bt": 24.9,
+          "gp_bt": -4.0,
+          "margin": -19.3
+        },
+        "اوره صادراتی فله": {
+          "sales_bt": 8305.7,
+          "cogs_bt": 3525.2,
+          "gp_bt": 4780.5,
+          "margin": 57.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2985.1,
+        "dom_use_bt": 2985.1,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 134.7,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 134.7,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 88.01,
+          "rial_bt": 6272.5,
+          "rate_kt": 71.3
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 134.95,
+          "rial_bt": 2625.9,
+          "rate_kt": 19.5
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 4.35,
+          "rial_bt": 357.1,
+          "rate_kt": 82.0
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1534671,
+      "pnl": {
+        "revenue": 15684.8,
+        "cogs": 9481.5,
+        "gross_profit": 6203.3,
+        "op_profit": 4721.6,
+        "net_income": 3087.8,
+        "sga": 1183.3,
+        "overhead": 5322.2,
+        "fin_cost": 174.4,
+        "pbt": 4321.7,
+        "tax": 1233.9,
+        "other_op": -298.4,
+        "non_op": -225.5,
+        "other_net": -523.8,
+        "gpm": 39.5,
+        "npm": 19.7,
+        "ovh_sga_pct": 41.5,
+        "sga_rev_pct": 7.5,
+        "sga_cogs_pct": 12.5,
+        "fin_rev_pct": 1.1,
+        "fin_op_pct": 3.7,
+        "tax_eff_pct": 28.6,
+        "tax_op_pct": 27.1,
+        "other_op_in": -225.0,
+        "other_op_ex": -73.4,
+        "inv_in": 0.0,
+        "other_non": -225.5,
+        "tax_rev_pct": 7.9,
+        "net_income_mrial": 30877761.0
+      },
+      "bs": {
+        "ca": 30087.2,
+        "cl": 17627.8,
+        "current_ratio": 1.71,
+        "cash": 1018.8,
+        "receivables": 22471.8,
+        "inventory": 4999.3,
+        "prepayments": 1106.7,
+        "payables": 8143.1,
+        "loans": 1934.9,
+        "st_loans": 1934.9,
+        "lt_loans": 0.0,
+        "div_payable": 2198.4,
+        "tax_payable": 3800.8,
+        "short_inv": 490.6,
+        "retained_earnings": 25912.6,
+        "capital": 1530.0,
+        "capital_mrial": 15300000.0,
+        "equity": 27492.7
+      },
+      "cf": {
+        "cfo": -20.9,
+        "cfi": 2320.9,
+        "cff": -4421.8,
+        "loan_in": 1190.0,
+        "loan_out": 974.9,
+        "loan_net": 215.1,
+        "loan_int": 140.3,
+        "div_paid": 4509.1
+      },
+      "products": {
+        "نیترات کشاورزی": {
+          "sales_bt": 31.3,
+          "cogs_bt": 24.3,
+          "gp_bt": 7.0,
+          "margin": 22.4
+        },
+        "اوره کشاورزی": {
+          "sales_bt": 4561.3,
+          "cogs_bt": 2614.8,
+          "gp_bt": 1946.5,
+          "margin": 42.7
+        },
+        "اوره کلوخه": {
+          "sales_bt": 11.0,
+          "cogs_bt": 9.8,
+          "gp_bt": 1.3,
+          "margin": 11.5
+        },
+        "متانول": {
+          "sales_bt": 174.0,
+          "cogs_bt": 310.5,
+          "gp_bt": -136.5,
+          "margin": -78.4
+        },
+        "اوره صنعتی": {
+          "sales_bt": 140.5,
+          "cogs_bt": 157.7,
+          "gp_bt": -17.2,
+          "margin": -12.2
+        },
+        "اسید نیتریک": {
+          "sales_bt": 284.3,
+          "cogs_bt": 73.5,
+          "gp_bt": 210.8,
+          "margin": 74.2
+        },
+        "آمونیاک": {
+          "sales_bt": 57.5,
+          "cogs_bt": 81.8,
+          "gp_bt": -24.3,
+          "margin": -42.2
+        },
+        "نیترات صنعتی": {
+          "sales_bt": 1176.9,
+          "cogs_bt": 1177.7,
+          "gp_bt": -0.8,
+          "margin": -0.1
+        },
+        "کود مایع ازته UAN": {
+          "sales_bt": 8.5,
+          "cogs_bt": 4.5,
+          "gp_bt": 4.0,
+          "margin": 47.2
+        },
+        "آرگون": {
+          "sales_bt": 4.0,
+          "cogs_bt": 31.8,
+          "gp_bt": -27.7,
+          "margin": -688.6
+        },
+        "اوره صادراتی کیسه": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.6,
+          "gp_bt": -0.6,
+          "margin": 0.0
+        },
+        "اوره صادراتی فله": {
+          "sales_bt": 9235.4,
+          "cogs_bt": 4994.7,
+          "gp_bt": 4240.7,
+          "margin": 45.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2534.7,
+        "dom_use_bt": 2534.7,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 259.9,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 259.9,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 50.92,
+          "rial_bt": 6593.9,
+          "rate_kt": 129.5
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 61.47,
+          "rial_bt": 1995.7,
+          "rate_kt": 32.5
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 24.96,
+          "rial_bt": 1097.4,
+          "rate_kt": 44.0
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": -0.12,
+          "rial_bt": 48.0,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1564789,
+      "pnl": {
+        "revenue": 8406.8,
+        "cogs": 2959.4,
+        "gross_profit": 5447.3,
+        "op_profit": 4487.9,
+        "net_income": 3139.8,
+        "sga": 822.7,
+        "overhead": 4399.0,
+        "fin_cost": 143.8,
+        "pbt": 3701.0,
+        "tax": 561.2,
+        "other_op": -136.7,
+        "non_op": -643.0,
+        "other_net": -779.7,
+        "gpm": 64.8,
+        "npm": 37.3,
+        "ovh_sga_pct": 62.1,
+        "sga_rev_pct": 9.8,
+        "sga_cogs_pct": 27.8,
+        "fin_rev_pct": 1.7,
+        "fin_op_pct": 3.2,
+        "tax_eff_pct": 15.2,
+        "tax_op_pct": 12.9,
+        "other_op_in": 13.5,
+        "other_op_ex": -150.2,
+        "inv_in": 0.0,
+        "other_non": -643.0,
+        "tax_rev_pct": 6.7,
+        "net_income_mrial": 31397979.0
+      },
+      "bs": {
+        "ca": 38517.1,
+        "cl": 32924.3,
+        "current_ratio": 1.17,
+        "cash": 2824.9,
+        "receivables": 24021.0,
+        "inventory": 9800.7,
+        "prepayments": 1185.4,
+        "payables": 13592.4,
+        "loans": 2388.5,
+        "st_loans": 2388.5,
+        "lt_loans": 0.0,
+        "div_payable": 10744.1,
+        "tax_payable": 4139.6,
+        "short_inv": 685.2,
+        "retained_earnings": 18496.1,
+        "capital": 1530.0,
+        "capital_mrial": 15300000.0,
+        "equity": 20104.6
+      },
+      "cf": {
+        "cfo": 3617.3,
+        "cfi": -156.4,
+        "cff": -1669.1,
+        "loan_in": 1070.0,
+        "loan_out": 614.4,
+        "loan_net": 455.6,
+        "loan_int": 134.4,
+        "div_paid": 2018.6
+      },
+      "products": {
+        "اوره کشاورزی": {
+          "sales_bt": 4242.0,
+          "cogs_bt": 1460.8,
+          "gp_bt": 2781.2,
+          "margin": 65.6
+        },
+        "اوره کلوخه": {
+          "sales_bt": 3.3,
+          "cogs_bt": 2.9,
+          "gp_bt": 0.4,
+          "margin": 11.6
+        },
+        "متانول": {
+          "sales_bt": 956.4,
+          "cogs_bt": 453.4,
+          "gp_bt": 503.1,
+          "margin": 52.6
+        },
+        "اوره صنعتی": {
+          "sales_bt": 497.9,
+          "cogs_bt": 142.3,
+          "gp_bt": 355.6,
+          "margin": 71.4
+        },
+        "آمونیاک": {
+          "sales_bt": 188.7,
+          "cogs_bt": 90.4,
+          "gp_bt": 98.2,
+          "margin": 52.1
+        },
+        "کود مایع ازته UAN": {
+          "sales_bt": 14.1,
+          "cogs_bt": 7.3,
+          "gp_bt": 6.8,
+          "margin": 48.4
+        },
+        "آرگون": {
+          "sales_bt": 17.8,
+          "cogs_bt": 27.6,
+          "gp_bt": -9.8,
+          "margin": -55.1
+        },
+        "اوره صادراتی کیسه": {
+          "sales_bt": 384.5,
+          "cogs_bt": 3.2,
+          "gp_bt": 381.3,
+          "margin": 99.2
+        },
+        "اوره صادراتی فله": {
+          "sales_bt": 2102.2,
+          "cogs_bt": 771.7,
+          "gp_bt": 1330.5,
+          "margin": 63.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 3612.0,
+        "dom_use_bt": 3612.0,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 198.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 198.5,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 17.8,
+          "rial_bt": 2504.7,
+          "rate_kt": 140.7
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 9.6,
+          "rial_bt": 385.9,
+          "rate_kt": 40.2
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.06,
+          "rial_bt": 9.5,
+          "rate_kt": 167.3
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 10.71,
+          "rial_bt": 0.0,
+          "rate_kt": 0.0
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 42.42,
+          "rial_bt": 0.0,
+          "rate_kt": 0.0
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.81,
+          "rial_bt": 0.0,
+          "rate_kt": 0.0
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1628791,
+      "pnl": {
+        "revenue": 15430.2,
+        "cogs": 8631.0,
+        "gross_profit": 6799.2,
+        "op_profit": 4802.2,
+        "net_income": 4268.0,
+        "sga": 1824.9,
+        "overhead": 7018.0,
+        "fin_cost": 416.7,
+        "pbt": 4474.8,
+        "tax": 206.9,
+        "other_op": -172.1,
+        "non_op": 89.2,
+        "other_net": -82.9,
+        "gpm": 44.1,
+        "npm": 27.7,
+        "ovh_sga_pct": 57.3,
+        "sga_rev_pct": 11.8,
+        "sga_cogs_pct": 21.1,
+        "fin_rev_pct": 2.7,
+        "fin_op_pct": 8.7,
+        "tax_eff_pct": 4.6,
+        "tax_op_pct": 4.7,
+        "other_op_in": -13.5,
+        "other_op_ex": -158.6,
+        "inv_in": 0.0,
+        "other_non": 89.2,
+        "tax_rev_pct": 1.3,
+        "net_income_mrial": 42679505.0
+      },
+      "bs": {
+        "ca": 50322.7,
+        "cl": 40297.3,
+        "current_ratio": 1.25,
+        "cash": 3955.6,
+        "receivables": 28064.0,
+        "inventory": 15803.8,
+        "prepayments": 1861.0,
+        "payables": 19408.4,
+        "loans": 2489.9,
+        "st_loans": 2489.9,
+        "lt_loans": 0.0,
+        "div_payable": 10578.4,
+        "tax_payable": 3946.4,
+        "short_inv": 638.4,
+        "retained_earnings": 22764.1,
+        "capital": 1530.0,
+        "capital_mrial": 15300000.0,
+        "equity": 24365.0
+      },
+      "cf": {
+        "cfo": 1526.0,
+        "cfi": -659.1,
+        "cff": -194.3,
+        "loan_in": 100.0,
+        "loan_out": 107.5,
+        "loan_net": -7.5,
+        "loan_int": 13.5,
+        "div_paid": 165.7
+      },
+      "products": {
+        "اوره کلوخه": {
+          "sales_bt": 19.1,
+          "cogs_bt": 16.6,
+          "gp_bt": 2.5,
+          "margin": 13.3
+        },
+        "متانول": {
+          "sales_bt": 850.0,
+          "cogs_bt": 750.3,
+          "gp_bt": 99.7,
+          "margin": 11.7
+        },
+        "اوره صنعتی": {
+          "sales_bt": 1438.4,
+          "cogs_bt": 800.5,
+          "gp_bt": 638.0,
+          "margin": 44.4
+        },
+        "آمونیاک": {
+          "sales_bt": 240.3,
+          "cogs_bt": 213.0,
+          "gp_bt": 27.3,
+          "margin": 11.4
+        },
+        "اوره کشاورزی": {
+          "sales_bt": 4609.2,
+          "cogs_bt": 2963.1,
+          "gp_bt": 1646.2,
+          "margin": 35.7
+        },
+        "کود مایع ازته UAN": {
+          "sales_bt": 2.0,
+          "cogs_bt": 6.7,
+          "gp_bt": -4.7,
+          "margin": -233.7
+        },
+        "آرگون": {
+          "sales_bt": 26.5,
+          "cogs_bt": 8.3,
+          "gp_bt": 18.2,
+          "margin": 68.6
+        },
+        "اوره صادراتی فله": {
+          "sales_bt": 6662.8,
+          "cogs_bt": 2196.1,
+          "gp_bt": 4466.7,
+          "margin": 67.0
+        },
+        "اوره صادراتی کیسه": {
+          "sales_bt": 1581.8,
+          "cogs_bt": 1676.5,
+          "gp_bt": -94.7,
+          "margin": -6.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 6709.9,
+        "dom_use_bt": 6709.9,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 319.8,
+        "dom_buy_cov": 95.5,
+        "dom_buy_n": 1,
+        "dom_use_idx": 319.8,
+        "dom_use_cov": 95.5,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 55.81,
+          "rial_bt": 8532.4,
+          "rate_kt": 152.9
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 32.1,
+          "rial_bt": 1283.0,
+          "rate_kt": 40.0
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.34,
+          "rial_bt": 65.1,
+          "rate_kt": 193.8
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 8.57,
+          "rial_bt": 3246.5,
+          "rate_kt": 378.7
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": -9.27,
+          "rial_bt": 1519.7,
+          "rate_kt": null
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.19,
+          "rial_bt": 192.2,
+          "rate_kt": 1032.9
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 103.5,
+      "rial_bt": 20115.0,
+      "rate_kt": 194.3
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 22.78,
+      "rial_bt": 4427.6,
+      "rate_kt": 194.3
+    },
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 33.15,
+      "rial_bt": 0.0,
+      "rate_kt": 0.0
+    },
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 1.0,
+      "rial_bt": 0.0,
+      "rate_kt": 0.0
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "متانول": {
+        "sales_bt": 895.1,
+        "cogs_bt": null,
+        "gp_bt": 104.7,
+        "margin": 11.7,
+        "gp_is_projected": true
+      },
+      "اوره صنعتی": {
+        "sales_bt": 717.1,
+        "cogs_bt": null,
+        "gp_bt": 318.4,
+        "margin": 44.4,
+        "gp_is_projected": true
+      },
+      "آمونیاک": {
+        "sales_bt": 213.6,
+        "cogs_bt": null,
+        "gp_bt": 24.4,
+        "margin": 11.4,
+        "gp_is_projected": true
+      },
+      "اوره کشاورزی": {
+        "sales_bt": 8431.8,
+        "cogs_bt": null,
+        "gp_bt": 3010.1,
+        "margin": 35.7,
+        "gp_is_projected": true
+      },
+      "آرگون": {
+        "sales_bt": 18.2,
+        "cogs_bt": null,
+        "gp_bt": 12.5,
+        "margin": 68.6,
+        "gp_is_projected": true
+      },
+      "اوره صادراتی فله": {
+        "sales_bt": 10057.5,
+        "cogs_bt": null,
+        "gp_bt": 6738.5,
+        "margin": 67.0,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "",
+      "eps": 3651.0,
+      "dps": 3286.0,
+      "pct": 90.0,
+      "src": "tg"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 5247.0,
+      "dps": 4984.0,
+      "pct": 95.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "",
+      "eps": 8660.0,
+      "dps": 6928.0,
+      "pct": 80.0,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "شرکت خدمات فنی مهندسی گسترش پتروشیمی شیراز",
+      "ownership": 100.0,
+      "cost_bt": 0.2,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "خدماتی"
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798842337,
+    "sym": "شیراز",
+    "p_last": 134000,
+    "p_close": 139500,
+    "mcap_bt": 205020.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "شرکت خدمات فنی مهندسی گسترش پتروشیمی شیراز",
+        "ownership": 100.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
