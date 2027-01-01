@@ -1543,7 +1543,32 @@ function renderMatFlow(mode, chipBtn) {
       formatter: () => (d >= 0 ? `+${fa(Math.round(d))} دپو` : `−${fa(Math.round(Math.abs(d)))} تخلیه`)
     }
   }));
-  renderMatFlow('all');
+  makeChart('chMatFlow', {
+    tooltip: {
+      trigger: 'axis', confine: true, axisPointer: { type: 'shadow' },
+      backgroundColor: '#1F1D1B', borderColor: '#3A342F',
+      textStyle: { fontFamily: font, color: '#FAF8F5', fontSize: 12 },
+      formatter: ps => {
+        const i = ps[0].dataIndex;
+        const d = diffArr[i];
+        const tag = d >= 0 ? `<span style="color:#86EFAC">+${fa(d)} م.ت دپو</span>` : `<span style="color:#FCD34D">−${fa(Math.abs(d))} م.ت تخلیه</span>`;
+        const ttl = mode === 'dom' ? 'مواد داخلی' : (mode === 'imp' ? 'مواد وارداتی' : 'کل مواد');
+        return `<b>${labels[i]} (${ttl})</b><br/>` +
+          `مصرف مواد فصل: <b dir="ltr">${fa(useArr[i])} م.ت</b><br/>` +
+          `خرید مواد فصل: <b dir="ltr">${fa(buyArr[i])} م.ت</b><br/>` +
+          `تراز دپو/تخلیه: ${tag}`;
+      }
+    },
+    legend: { top: 4, textStyle: { fontFamily: font, fontSize: 12 }, data: ['مصرف مواد فصل', 'خرید مواد فصل'] },
+    grid: { left: 48, right: 20, top: 48, bottom: 38 },
+    xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
+    yAxis: { type: 'value', name: 'م.ت', max: Math.ceil((maxV * 1.28) / 50) * 50, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
+    series: [
+      { name: 'مصرف مواد فصل', type: 'bar', barMaxWidth: 30, itemStyle: { color: '#366899', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 11, color: '#274C77', formatter: p => p.value > 0 ? fa(Math.round(p.value)) : '' }, data: useArr },
+      { name: 'خرید مواد فصل', type: 'bar', barMaxWidth: 30, itemStyle: { color: '#D96B43', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 11, color: '#A84320', formatter: p => p.value > 0 ? fa(Math.round(p.value)) : '' }, data: buyArr },
+      { name: 'دپو/تخلیه', type: 'scatter', symbolSize: 0, silent: true, tooltip: { show: false }, data: badgeData }
+    ]
+  });
 }
 
 function renderMatRates(mode, chipBtn) {
@@ -2021,17 +2046,7 @@ async function init() {
 
   // 3) Materials, Inventory & Overhead (5Q)
   renderMatRates('dom');
-  makeChart('chMatFlow', {
-    tooltip: tip,
-    legend: { bottom: 0, textStyle: { fontFamily: font, fontSize: 12 } },
-    grid: { left: 52, right: 20, top: 30, bottom: 52 },
-    xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
-    yAxis: { type: 'value', name: 'م.ت', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
-    series: [
-      { name: 'مصرف مواد فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#366899', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontSize: 10.5, fontWeight: 700, color: '#244A70', formatter: p => fa(p.value) }, data: qs.map(q => round1(q.materials.dom_use_bt + q.materials.imp_use_bt)) },
-      { name: 'خرید مواد فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#D96B43', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontSize: 11, formatter: p => fa(p.value) }, data: qs.map(q => round1(q.materials.dom_buy_bt + q.materials.imp_buy_bt)) }
-    ]
-  });
+  renderMatFlow('all');
 
   (function renderInvStacked() {
   const rawEnds = qs.map(q => round1((q.materials?.dom_end_bt || 0) + (q.materials?.imp_end_bt || 0)));
