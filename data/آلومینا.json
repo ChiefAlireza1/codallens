@@ -1,0 +1,817 @@
+{
+  "symbol": "آلومینا",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 382500.0,
+  "eps_old": 16822,
+  "eps_new": 25958,
+  "pe_old": 22.7,
+  "pe_new": 14.7,
+  "product_names": [
+    "پودر آلومینا",
+    "شمش آلومینیوم",
+    "پودر هیدرات آلومینیوم",
+    "آهک صنعتی"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1442593,
+      "pnl": {
+        "revenue": 3615.7,
+        "cogs": 3008.1,
+        "gross_profit": 607.6,
+        "op_profit": 132.1,
+        "net_income": 92.0,
+        "sga": 159.4,
+        "overhead": 2277.4,
+        "fin_cost": 41.0,
+        "pbt": 250.9,
+        "tax": 159.0,
+        "other_op": -316.1,
+        "non_op": 159.8,
+        "other_net": -156.3,
+        "gpm": 16.8,
+        "npm": 2.5,
+        "ovh_sga_pct": 67.4,
+        "sga_rev_pct": 4.4,
+        "sga_cogs_pct": 5.3,
+        "fin_rev_pct": 1.1,
+        "fin_op_pct": 31.0,
+        "tax_eff_pct": 63.4,
+        "tax_op_pct": 174.5,
+        "other_op_in": -62.5,
+        "other_op_ex": -253.6,
+        "inv_in": 0.0,
+        "other_non": 159.8,
+        "tax_rev_pct": 4.4,
+        "net_income_mrial": 919733.0
+      },
+      "bs": {
+        "ca": 11783.7,
+        "cl": 9485.5,
+        "current_ratio": 1.24,
+        "cash": 966.7,
+        "receivables": 2674.0,
+        "inventory": 7193.3,
+        "prepayments": 949.8,
+        "payables": 4138.2,
+        "loans": 2107.0,
+        "st_loans": 1977.2,
+        "lt_loans": 129.8,
+        "div_payable": 2538.4,
+        "tax_payable": 646.0,
+        "short_inv": 0.0,
+        "retained_earnings": 4573.6,
+        "capital": 200.0,
+        "capital_mrial": 1999769.0,
+        "equity": 4808.3
+      },
+      "cf": {
+        "cfo": -269.4,
+        "cfi": -207.2,
+        "cff": 1223.3,
+        "loan_in": 2109.1,
+        "loan_out": 560.8,
+        "loan_net": 1548.3,
+        "loan_int": 24.9,
+        "div_paid": 300.1
+      },
+      "products": {
+        "شمش آلومینیوم": {
+          "sales_bt": 1793.3,
+          "cogs_bt": 1629.7,
+          "gp_bt": 163.5,
+          "margin": 9.1
+        },
+        "پودر هیدرات آلومینیوم": {
+          "sales_bt": 201.1,
+          "cogs_bt": 114.0,
+          "gp_bt": 87.1,
+          "margin": 43.3
+        },
+        "پودر آلومینا": {
+          "sales_bt": 1612.3,
+          "cogs_bt": 1258.3,
+          "gp_bt": 354.0,
+          "margin": 22.0
+        },
+        "هیدرات ویژه": {
+          "sales_bt": 9.0,
+          "cogs_bt": 6.1,
+          "gp_bt": 3.0,
+          "margin": 32.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 972.1,
+        "dom_use_bt": 1141.4,
+        "dom_end_bt": 1407.2,
+        "imp_buy_bt": 335.7,
+        "imp_use_bt": 83.8,
+        "imp_end_bt": 312.6,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 105.8,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": 218.2,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.02,
+          "rial_bt": 0.2,
+          "rate_kt": 9.9
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 66.7
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1474139,
+      "pnl": {
+        "revenue": 4463.3,
+        "cogs": 2939.7,
+        "gross_profit": 1523.6,
+        "op_profit": 806.5,
+        "net_income": 736.3,
+        "sga": 280.1,
+        "overhead": 1425.9,
+        "fin_cost": 106.6,
+        "pbt": 923.4,
+        "tax": 187.1,
+        "other_op": -437.0,
+        "non_op": 223.5,
+        "other_net": -213.5,
+        "gpm": 34.1,
+        "npm": 16.5,
+        "ovh_sga_pct": 38.2,
+        "sga_rev_pct": 6.3,
+        "sga_cogs_pct": 9.5,
+        "fin_rev_pct": 2.4,
+        "fin_op_pct": 13.2,
+        "tax_eff_pct": 20.3,
+        "tax_op_pct": 26.7,
+        "other_op_in": 51.5,
+        "other_op_ex": -488.5,
+        "inv_in": 0.0,
+        "other_non": 223.5,
+        "tax_rev_pct": 4.2,
+        "net_income_mrial": 7362843.0
+      },
+      "bs": {
+        "ca": 12907.1,
+        "cl": 10095.2,
+        "current_ratio": 1.28,
+        "cash": 907.3,
+        "receivables": 3334.5,
+        "inventory": 7813.5,
+        "prepayments": 851.7,
+        "payables": 4903.3,
+        "loans": 2451.4,
+        "st_loans": 2335.0,
+        "lt_loans": 116.4,
+        "div_payable": 1951.1,
+        "tax_payable": 633.2,
+        "short_inv": 0.0,
+        "retained_earnings": 5209.4,
+        "capital": 200.0,
+        "capital_mrial": 1999769.0,
+        "equity": 5444.1
+      },
+      "cf": {
+        "cfo": 556.3,
+        "cfi": -184.1,
+        "cff": -441.6,
+        "loan_in": 2153.9,
+        "loan_out": 1840.6,
+        "loan_net": 313.3,
+        "loan_int": 67.2,
+        "div_paid": 687.8
+      },
+      "products": {
+        "شمش آلومینیوم": {
+          "sales_bt": 2330.4,
+          "cogs_bt": 1425.2,
+          "gp_bt": 905.2,
+          "margin": 38.8
+        },
+        "پودر هیدرات آلومینیوم": {
+          "sales_bt": 268.0,
+          "cogs_bt": 169.4,
+          "gp_bt": 98.6,
+          "margin": 36.8
+        },
+        "پودر آلومینا": {
+          "sales_bt": 1860.2,
+          "cogs_bt": 1341.3,
+          "gp_bt": 518.9,
+          "margin": 27.9
+        },
+        "هیدرات ویژه": {
+          "sales_bt": 4.8,
+          "cogs_bt": 3.9,
+          "gp_bt": 0.9,
+          "margin": 18.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1249.6,
+        "dom_use_bt": 1375.0,
+        "dom_end_bt": 1281.8,
+        "imp_buy_bt": 28.5,
+        "imp_use_bt": 255.2,
+        "imp_end_bt": 85.9,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 123.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 112.3,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": 333.7,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 166.7
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.6,
+          "rate_kt": 117.7
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1551360,
+      "pnl": {
+        "revenue": 6252.1,
+        "cogs": 4918.1,
+        "gross_profit": 1334.0,
+        "op_profit": 796.2,
+        "net_income": 804.6,
+        "sga": 288.7,
+        "overhead": 1934.4,
+        "fin_cost": 169.1,
+        "pbt": 961.5,
+        "tax": 156.9,
+        "other_op": -249.1,
+        "non_op": 334.4,
+        "other_net": 85.3,
+        "gpm": 21.3,
+        "npm": 12.9,
+        "ovh_sga_pct": 35.6,
+        "sga_rev_pct": 4.6,
+        "sga_cogs_pct": 5.9,
+        "fin_rev_pct": 2.7,
+        "fin_op_pct": 21.2,
+        "tax_eff_pct": 16.3,
+        "tax_op_pct": 25.0,
+        "other_op_in": 45.5,
+        "other_op_ex": -294.6,
+        "inv_in": 0.0,
+        "other_non": 334.4,
+        "tax_rev_pct": 2.5,
+        "net_income_mrial": 8045876.0
+      },
+      "bs": {
+        "ca": 13359.4,
+        "cl": 9977.6,
+        "current_ratio": 1.34,
+        "cash": 792.2,
+        "receivables": 3215.6,
+        "inventory": 7415.5,
+        "prepayments": 1936.0,
+        "payables": 5405.6,
+        "loans": 1471.7,
+        "st_loans": 1368.9,
+        "lt_loans": 102.7,
+        "div_payable": 1817.7,
+        "tax_payable": 513.6,
+        "short_inv": 0.0,
+        "retained_earnings": 6058.6,
+        "capital": 200.0,
+        "capital_mrial": 1999769.0,
+        "equity": 6278.6
+      },
+      "cf": {
+        "cfo": 1164.6,
+        "cfi": -248.1,
+        "cff": -1064.6,
+        "loan_in": 2101.6,
+        "loan_out": 3026.9,
+        "loan_net": -925.3,
+        "loan_int": 139.1,
+        "div_paid": 0.3
+      },
+      "products": {
+        "هیدرات ویژه": {
+          "sales_bt": 12.4,
+          "cogs_bt": 17.0,
+          "gp_bt": -4.6,
+          "margin": -37.1
+        },
+        "پودر آلومینا": {
+          "sales_bt": 2985.5,
+          "cogs_bt": 2606.7,
+          "gp_bt": 378.8,
+          "margin": 12.7
+        },
+        "پودر هیدرات آلومینیوم": {
+          "sales_bt": 324.0,
+          "cogs_bt": 186.3,
+          "gp_bt": 137.8,
+          "margin": 42.5
+        },
+        "شمش آلومینیوم": {
+          "sales_bt": 2565.0,
+          "cogs_bt": 1711.5,
+          "gp_bt": 853.6,
+          "margin": 33.3
+        },
+        "شمش آلومینیوم - بازرگانی": {
+          "sales_bt": 365.1,
+          "cogs_bt": 396.7,
+          "gp_bt": -31.6,
+          "margin": -8.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1652.9,
+        "dom_use_bt": 1610.5,
+        "dom_end_bt": 1324.2,
+        "imp_buy_bt": 484.4,
+        "imp_use_bt": 343.5,
+        "imp_end_bt": 226.8,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 160.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 141.9,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": 461.4,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 436.2,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 1.16,
+          "rial_bt": 159.0,
+          "rate_kt": 137.6
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 57.1
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 2.57,
+          "rial_bt": 51.4,
+          "rate_kt": 20.0
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1569311,
+      "pnl": {
+        "revenue": 6310.5,
+        "cogs": 4155.8,
+        "gross_profit": 2154.7,
+        "op_profit": 1927.1,
+        "net_income": 1731.2,
+        "sga": 268.1,
+        "overhead": 2367.1,
+        "fin_cost": 88.3,
+        "pbt": 2164.0,
+        "tax": 432.8,
+        "other_op": 40.5,
+        "non_op": 325.1,
+        "other_net": 365.6,
+        "gpm": 34.1,
+        "npm": 27.4,
+        "ovh_sga_pct": 41.8,
+        "sga_rev_pct": 4.2,
+        "sga_cogs_pct": 6.5,
+        "fin_rev_pct": 1.4,
+        "fin_op_pct": 4.6,
+        "tax_eff_pct": 20.0,
+        "tax_op_pct": 23.5,
+        "other_op_in": 184.0,
+        "other_op_ex": -143.6,
+        "inv_in": 0.0,
+        "other_non": 325.1,
+        "tax_rev_pct": 6.9,
+        "net_income_mrial": 17312044.0
+      },
+      "bs": {
+        "ca": 15897.9,
+        "cl": 10753.6,
+        "current_ratio": 1.48,
+        "cash": 717.5,
+        "receivables": 5734.3,
+        "inventory": 8380.8,
+        "prepayments": 1065.3,
+        "payables": 6471.4,
+        "loans": 1961.7,
+        "st_loans": 1872.6,
+        "lt_loans": 89.1,
+        "div_payable": 1349.8,
+        "tax_payable": 899.2,
+        "short_inv": 0.0,
+        "retained_earnings": 7789.8,
+        "capital": 200.0,
+        "capital_mrial": 1999769.0,
+        "equity": 8009.8
+      },
+      "cf": {
+        "cfo": 121.3,
+        "cfi": -142.9,
+        "cff": -63.1,
+        "loan_in": 2199.3,
+        "loan_out": 1709.2,
+        "loan_net": 490.1,
+        "loan_int": 85.3,
+        "div_paid": 467.8
+      },
+      "products": {
+        "هیدرات ویژه": {
+          "sales_bt": 35.6,
+          "cogs_bt": 21.8,
+          "gp_bt": 13.8,
+          "margin": 38.7
+        },
+        "شمش آلومینیوم": {
+          "sales_bt": 3212.1,
+          "cogs_bt": 1664.3,
+          "gp_bt": 1547.8,
+          "margin": 48.2
+        },
+        "پودر هیدرات آلومینیوم": {
+          "sales_bt": 243.9,
+          "cogs_bt": 174.0,
+          "gp_bt": 69.8,
+          "margin": 28.6
+        },
+        "پودر آلومینا": {
+          "sales_bt": 2244.0,
+          "cogs_bt": 1664.9,
+          "gp_bt": 579.1,
+          "margin": 25.8
+        },
+        "شمش آلومینیوم - بازرگانی": {
+          "sales_bt": 575.0,
+          "cogs_bt": 630.7,
+          "gp_bt": -55.8,
+          "margin": -9.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1479.0,
+        "dom_use_bt": 1301.5,
+        "dom_end_bt": 1501.6,
+        "imp_buy_bt": 462.8,
+        "imp_use_bt": 424.2,
+        "imp_end_bt": 265.4,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 157.1,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 139.9,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": 619.0,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 560.7,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": 139.2
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 125.0
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 3.31,
+          "rial_bt": 56.9,
+          "rate_kt": 17.2
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 3.11,
+          "rial_bt": 181.4,
+          "rate_kt": 58.4
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1640349,
+      "pnl": {
+        "revenue": 7640.9,
+        "cogs": 4989.2,
+        "gross_profit": 2651.7,
+        "op_profit": 2079.1,
+        "net_income": 1918.9,
+        "sga": 288.8,
+        "overhead": 2909.7,
+        "fin_cost": 258.3,
+        "pbt": 2342.6,
+        "tax": 423.7,
+        "other_op": -283.8,
+        "non_op": 521.8,
+        "other_net": 238.0,
+        "gpm": 34.7,
+        "npm": 25.1,
+        "ovh_sga_pct": 41.9,
+        "sga_rev_pct": 3.8,
+        "sga_cogs_pct": 5.8,
+        "fin_rev_pct": 3.4,
+        "fin_op_pct": 12.4,
+        "tax_eff_pct": 18.1,
+        "tax_op_pct": 23.3,
+        "other_op_in": -53.2,
+        "other_op_ex": -230.7,
+        "inv_in": 0.0,
+        "other_non": 521.8,
+        "tax_rev_pct": 5.5,
+        "net_income_mrial": 19188737.0
+      },
+      "bs": {
+        "ca": 18632.5,
+        "cl": 11656.2,
+        "current_ratio": 1.6,
+        "cash": 1542.6,
+        "receivables": 4984.4,
+        "inventory": 8880.8,
+        "prepayments": 1224.7,
+        "payables": 6291.0,
+        "loans": 2734.6,
+        "st_loans": 2658.7,
+        "lt_loans": 75.9,
+        "div_payable": 829.5,
+        "tax_payable": 1627.2,
+        "short_inv": 2000.0,
+        "retained_earnings": 9597.2,
+        "capital": 200.0,
+        "capital_mrial": 1999769.0,
+        "equity": 9817.2
+      },
+      "cf": {
+        "cfo": 2455.6,
+        "cfi": -2189.4,
+        "cff": 529.9,
+        "loan_in": 2886.1,
+        "loan_out": 2113.3,
+        "loan_net": 772.9,
+        "loan_int": 93.0,
+        "div_paid": 150.0
+      },
+      "products": {
+        "شمش آلومینیوم": {
+          "sales_bt": 2528.9,
+          "cogs_bt": 1504.8,
+          "gp_bt": 1024.1,
+          "margin": 40.5
+        },
+        "آهک صنعتی": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.0,
+          "gp_bt": 0.0,
+          "margin": 11.7
+        },
+        "پودر هیدرات آلومینیوم": {
+          "sales_bt": 348.2,
+          "cogs_bt": 202.0,
+          "gp_bt": 146.2,
+          "margin": 42.0
+        },
+        "پودر آلومینا": {
+          "sales_bt": 4799.4,
+          "cogs_bt": 3304.2,
+          "gp_bt": 1495.2,
+          "margin": 31.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1756.0,
+        "dom_use_bt": 1810.0,
+        "dom_end_bt": 1447.6,
+        "imp_buy_bt": 284.2,
+        "imp_use_bt": 338.1,
+        "imp_end_bt": 211.5,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 192.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 174.3,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": 503.2,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 514.1,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": -0.22,
+          "rial_bt": 3.7,
+          "rate_kt": null
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 0.94,
+      "rial_bt": 3.3,
+      "rate_kt": 3.5
+    },
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 0.0,
+      "rial_bt": 0.0,
+      "rate_kt": 288.9
+    },
+    "out_یوان": {
+      "curr": "یوان",
+      "type": "out",
+      "fx_m": 0.74,
+      "rial_bt": 1.5,
+      "rate_kt": 2.1
+    },
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 1.03,
+      "rial_bt": 308.6,
+      "rate_kt": 300.0
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "شمش آلومینیوم": {
+        "sales_bt": 3922.5,
+        "cogs_bt": null,
+        "gp_bt": 1588.6,
+        "margin": 40.5,
+        "gp_is_projected": true
+      },
+      "پودر هیدرات آلومینیوم": {
+        "sales_bt": 565.5,
+        "cogs_bt": null,
+        "gp_bt": 237.5,
+        "margin": 42.0,
+        "gp_is_projected": true
+      },
+      "پودر آلومینا": {
+        "sales_bt": 4643.4,
+        "cogs_bt": null,
+        "gp_bt": 1448.7,
+        "margin": 31.2,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1399,
+      "pub_y": 1402,
+      "fy_end": "1399/12/30",
+      "eps": 4202.0,
+      "dps": 0.0,
+      "pct": 0.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 1413.0,
+      "dps": 150.0,
+      "pct": 10.6,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 15592.0,
+      "dps": 7000.0,
+      "pct": 44.9,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 0.0,
+      "dps": 0.0,
+      "pct": 0.0,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": []
+}
