@@ -1551,15 +1551,16 @@ let _MFS_ZOOM = 100, _MFS_ROT = 0;
 function _applyMfsStyle() {
   const img = document.getElementById('monthlyFsImg');
   if (!img) return;
-  if (_MFS_ROT % 180 !== 0) {
-    img.style.width = 'auto'; img.style.maxWidth = 'none';
-    img.style.height = Math.round(window.innerWidth * (_MFS_ZOOM / 100) * 0.94) + 'px';
-    img.style.transform = `rotate(${_MFS_ROT}deg)`;
-  } else {
-    img.style.height = 'auto'; img.style.transform = 'none';
-    img.style.maxWidth = _MFS_ZOOM > 100 ? 'none' : '1280px';
-    img.style.width = _MFS_ZOOM + '%';
-  }
+  const rot90 = (_MFS_ROT % 180 !== 0);
+  const availW = Math.max(240, window.innerWidth - 20);
+  const availH = Math.max(240, window.innerHeight - 72);
+  const nw = img.naturalWidth || 1200, nh = img.naturalHeight || 950;
+  const scale = (rot90 ? Math.min(availH / nw, availW / nh) : Math.min(availW / nw, availH / nh)) * (_MFS_ZOOM / 100);
+  img.style.maxWidth = 'none';
+  img.style.maxHeight = 'none';
+  img.style.width = Math.max(180, Math.round(nw * scale)) + 'px';
+  img.style.height = 'auto';
+  img.style.transform = rot90 ? `rotate(${_MFS_ROT}deg)` : 'none';
 }
 function zoomMonthlyFs(d) { _MFS_ZOOM = Math.max(80, Math.min(260, _MFS_ZOOM + d)); _applyMfsStyle(); }
 function rotMonthlyFs() { _MFS_ROT = (_MFS_ROT + 90) % 360; _applyMfsStyle(); }
@@ -1570,6 +1571,7 @@ function openMonthlyFs() {
   if (!modal || !img || !MONTHLY_IMG_URL) return;
   if (modal.parentElement !== document.body) document.body.appendChild(modal);
   _MFS_ZOOM = 100; _MFS_ROT = 0;
+  img.onload = () => _applyMfsStyle();
   img.src = MONTHLY_IMG_URL;
   if (raw) raw.href = MONTHLY_IMG_URL;
   _applyMfsStyle();
@@ -1581,6 +1583,7 @@ function closeMonthlyFs() {
   if (modal) modal.classList.remove('open');
   document.body.style.overflow = '';
 }
+window.addEventListener('resize', () => { if(document.getElementById('monthlyFsModal')?.classList.contains('open')) _applyMfsStyle(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMonthlyFs(); });
 
 async function loadMonthlyReport(sym) {
