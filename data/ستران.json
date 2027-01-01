@@ -6,10 +6,11 @@
   "price": 27260.0,
   "eps_old": 1902,
   "eps_new": 1941,
-  "pe_old": 14.3,
-  "pe_new": 14.0,
+  "pe_old": 14.33,
+  "pe_new": 14.04,
   "product_names": [
-    "سیمان پاکتی"
+    "سیمان پاکتی",
+    "سیمان فله"
   ],
   "quarters": [
     {
@@ -531,6 +532,12 @@
           "cogs_bt": 1124.0,
           "gp_bt": 327.4,
           "margin": 22.6
+        },
+        "سیمان فله": {
+          "sales_bt": 1313.5,
+          "cogs_bt": 671.7,
+          "gp_bt": 641.7,
+          "margin": 48.9
         }
       },
       "materials": {
@@ -564,15 +571,22 @@
   ],
   "est_next_q_fx": {},
   "est_next_q_products": {
-    "label": "برآورد زمستان 1405",
-    "end_date": "1405/12/29",
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
     "has_gp": false,
     "items": {
       "سیمان پاکتی": {
-        "sales_bt": 2791.8,
+        "sales_bt": 1395.9,
         "cogs_bt": null,
-        "gp_bt": 630.9,
+        "gp_bt": 315.5,
         "margin": 22.6,
+        "gp_is_projected": true
+      },
+      "سیمان فله": {
+        "sales_bt": 924.0,
+        "cogs_bt": null,
+        "gp_bt": 451.8,
+        "margin": 48.9,
         "gp_is_projected": true
       }
     }
@@ -709,7 +723,7 @@
     }
   ],
   "live_valuation": {
-    "ts": 1798782831,
+    "ts": 1798815910,
     "sym": "ستران",
     "p_last": 27260,
     "p_close": 27260,
