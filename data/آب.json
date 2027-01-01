@@ -1,0 +1,287 @@
+{
+  "symbol": "آب",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 12850.0,
+  "eps_old": null,
+  "eps_new": null,
+  "pe_old": null,
+  "pe_new": null,
+  "product_names": [
+    "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف صنعتی و معدنی",
+    "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف صنعتی و معدنی(آمادگی برای تولید)",
+    "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف شرب"
+  ],
+  "quarters": [
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1599073,
+      "pnl": {
+        "revenue": 4116.1,
+        "cogs": 2075.0,
+        "gross_profit": 2041.0,
+        "op_profit": 2450.4,
+        "net_income": 1193.8,
+        "sga": 69.8,
+        "overhead": 630.4,
+        "fin_cost": 267.2,
+        "pbt": 1193.8,
+        "tax": -0.0,
+        "other_op": 479.1,
+        "non_op": -989.4,
+        "other_net": -510.3,
+        "gpm": 49.6,
+        "npm": 29.0,
+        "ovh_sga_pct": 17.0,
+        "sga_rev_pct": 1.7,
+        "sga_cogs_pct": 3.4,
+        "fin_rev_pct": 6.5,
+        "fin_op_pct": 10.9,
+        "tax_eff_pct": -0.0,
+        "tax_op_pct": -0.0,
+        "other_op_in": 994.9,
+        "other_op_ex": -515.8,
+        "inv_in": 0.0,
+        "other_non": -989.4,
+        "tax_rev_pct": -0.0,
+        "net_income_mrial": 11937708.0
+      },
+      "bs": {
+        "ca": 10614.6,
+        "cl": 14493.2,
+        "current_ratio": 0.73,
+        "cash": 494.7,
+        "receivables": 9881.3,
+        "inventory": 143.5,
+        "prepayments": 95.2,
+        "payables": 8544.6,
+        "loans": 17370.2,
+        "st_loans": 3791.2,
+        "lt_loans": 13578.9,
+        "div_payable": 0.0,
+        "tax_payable": 327.5,
+        "short_inv": 0.0,
+        "retained_earnings": 4614.4,
+        "capital": 7500.0,
+        "capital_mrial": 75000000.0,
+        "equity": 12319.9
+      },
+      "cf": {
+        "cfo": 1273.9,
+        "cfi": -586.3,
+        "cff": -284.5,
+        "loan_in": 0.0,
+        "loan_out": 260.6,
+        "loan_net": -260.6,
+        "loan_int": 23.9,
+        "div_paid": 0.0
+      },
+      "products": {
+        "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف صنعتی و معدنی": {
+          "sales_bt": 2899.0,
+          "cogs_bt": 1046.4,
+          "gp_bt": 1852.6,
+          "margin": 63.9
+        },
+        "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف شرب": {
+          "sales_bt": 164.3,
+          "cogs_bt": 164.3,
+          "gp_bt": 0.0,
+          "margin": 0.0
+        },
+        "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف صنعتی و معدنی(آمادگی برای تولید)": {
+          "sales_bt": 1052.8,
+          "cogs_bt": 864.3,
+          "gp_bt": 188.4,
+          "margin": 17.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1341.4,
+        "dom_use_bt": 1341.4,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 2,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 2,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1642829,
+      "pnl": {
+        "revenue": 5047.3,
+        "cogs": 2753.5,
+        "gross_profit": 2293.8,
+        "op_profit": 1616.0,
+        "net_income": 1389.1,
+        "sga": 104.0,
+        "overhead": 571.9,
+        "fin_cost": 266.6,
+        "pbt": 1459.2,
+        "tax": 70.1,
+        "other_op": -573.9,
+        "non_op": 109.9,
+        "other_net": -464.0,
+        "gpm": 45.4,
+        "npm": 27.5,
+        "ovh_sga_pct": 13.4,
+        "sga_rev_pct": 2.1,
+        "sga_cogs_pct": 3.8,
+        "fin_rev_pct": 5.3,
+        "fin_op_pct": 16.5,
+        "tax_eff_pct": 4.8,
+        "tax_op_pct": 5.2,
+        "other_op_in": 850.9,
+        "other_op_ex": -1424.8,
+        "inv_in": 0.0,
+        "other_non": 109.9,
+        "tax_rev_pct": 1.4,
+        "net_income_mrial": 13890969.0
+      },
+      "bs": {
+        "ca": 13784.9,
+        "cl": 20726.7,
+        "current_ratio": 0.67,
+        "cash": 73.8,
+        "receivables": 13165.3,
+        "inventory": 416.2,
+        "prepayments": 129.5,
+        "payables": 11761.4,
+        "loans": 19679.1,
+        "st_loans": 7786.1,
+        "lt_loans": 11893.0,
+        "div_payable": 0.0,
+        "tax_payable": 391.5,
+        "short_inv": 0.0,
+        "retained_earnings": 6003.9,
+        "capital": 7500.0,
+        "capital_mrial": 75000000.0,
+        "equity": 13709.4
+      },
+      "cf": {
+        "cfo": -125.9,
+        "cfi": 293.5,
+        "cff": -587.6,
+        "loan_in": 0.0,
+        "loan_out": 468.9,
+        "loan_net": -468.9,
+        "loan_int": 118.7,
+        "div_paid": 0.0
+      },
+      "products": {
+        "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف صنعتی و معدنی": {
+          "sales_bt": 3702.8,
+          "cogs_bt": 2155.8,
+          "gp_bt": 1547.0,
+          "margin": 41.8
+        },
+        "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف صنعتی و معدنی(آمادگی برای تولید)": {
+          "sales_bt": 949.1,
+          "cogs_bt": 212.7,
+          "gp_bt": 736.4,
+          "margin": 77.6
+        },
+        "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف شرب": {
+          "sales_bt": 395.4,
+          "cogs_bt": 385.0,
+          "gp_bt": 10.4,
+          "margin": 2.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2274.2,
+        "dom_use_bt": 2274.2,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 67.7,
+        "dom_buy_cov": 36.1,
+        "dom_buy_n": 1,
+        "dom_use_idx": 67.7,
+        "dom_use_cov": 36.1,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف صنعتی و معدنی": {
+        "sales_bt": 3693.0,
+        "cogs_bt": null,
+        "gp_bt": 1543.7,
+        "margin": 41.8,
+        "gp_is_projected": true
+      },
+      "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف صنعتی و معدنی(آمادگی برای تولید)": {
+        "sales_bt": 1591.3,
+        "cogs_bt": null,
+        "gp_bt": 1234.8,
+        "margin": 77.6,
+        "gp_is_projected": true
+      },
+      "آب سبک تولیدی نمک زادیی شده دریا جهت مصارف شرب": {
+        "sales_bt": 283.7,
+        "cogs_bt": null,
+        "gp_bt": 7.4,
+        "margin": 2.6,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 402.0,
+      "dps": 40.0,
+      "pct": 10.0,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": []
+}
