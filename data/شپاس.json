@@ -1,0 +1,1073 @@
+{
+  "symbol": "شپاس",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 107000.0,
+  "eps_old": 6293,
+  "eps_new": 8247,
+  "pe_old": 17.0,
+  "pe_new": 13.0,
+  "product_names": [
+    "قیرهای نفوذی",
+    "قیر ویسکوزیته",
+    "قیرهای عملکردی",
+    "قیر جامبوبگ",
+    "قیر مظروف",
+    "تولید کارمزدی قیر",
+    "قیر پلیمری"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1437456,
+      "pnl": {
+        "revenue": 6478.5,
+        "cogs": 6102.2,
+        "gross_profit": 376.3,
+        "op_profit": 887.0,
+        "net_income": 644.1,
+        "sga": 110.3,
+        "overhead": 552.5,
+        "fin_cost": 340.5,
+        "pbt": 819.2,
+        "tax": 175.1,
+        "other_op": 621.0,
+        "non_op": 272.7,
+        "other_net": 893.7,
+        "gpm": 5.8,
+        "npm": 9.9,
+        "ovh_sga_pct": 10.2,
+        "sga_rev_pct": 1.7,
+        "sga_cogs_pct": 1.8,
+        "fin_rev_pct": 5.3,
+        "fin_op_pct": 38.4,
+        "tax_eff_pct": 21.4,
+        "tax_op_pct": 32.0,
+        "other_op_in": 8.0,
+        "other_op_ex": 612.9,
+        "inv_in": 0.0,
+        "other_non": 272.7,
+        "tax_rev_pct": 2.7,
+        "net_income_mrial": 6441210.0
+      },
+      "bs": {
+        "ca": 12909.5,
+        "cl": 11422.9,
+        "current_ratio": 1.13,
+        "cash": 428.1,
+        "receivables": 10084.0,
+        "inventory": 1809.7,
+        "prepayments": 531.2,
+        "payables": 4661.2,
+        "loans": 1958.4,
+        "st_loans": 1958.4,
+        "lt_loans": 0.0,
+        "div_payable": 1209.0,
+        "tax_payable": 528.4,
+        "short_inv": 30.0,
+        "retained_earnings": 1333.4,
+        "capital": 240.0,
+        "capital_mrial": 2400000.0,
+        "equity": 1592.9
+      },
+      "cf": {
+        "cfo": -1195.1,
+        "cfi": -21.2,
+        "cff": 324.0,
+        "loan_in": 1650.7,
+        "loan_out": 1234.1,
+        "loan_net": 416.6,
+        "loan_int": 55.7,
+        "div_paid": 33.9
+      },
+      "products": {
+        "MC": {
+          "sales_bt": 17.2,
+          "cogs_bt": 16.3,
+          "gp_bt": 0.9,
+          "margin": 5.4
+        },
+        "قیرهای عملکردی": {
+          "sales_bt": 918.9,
+          "cogs_bt": 856.8,
+          "gp_bt": 62.1,
+          "margin": 6.8
+        },
+        "قیرهای نفوذی": {
+          "sales_bt": 4973.8,
+          "cogs_bt": 4543.0,
+          "gp_bt": 430.8,
+          "margin": 8.7
+        },
+        "قیر ویسکوزیته": {
+          "sales_bt": 352.8,
+          "cogs_bt": 482.7,
+          "gp_bt": -129.8,
+          "margin": -36.8
+        },
+        "قیر مظروف": {
+          "sales_bt": 153.8,
+          "cogs_bt": 148.3,
+          "gp_bt": 5.5,
+          "margin": 3.5
+        },
+        "قیر جامبوبگ": {
+          "sales_bt": 62.0,
+          "cogs_bt": 55.1,
+          "gp_bt": 6.9,
+          "margin": 11.1
+        },
+        "تولید کارمزدی قیر": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.0,
+          "gp_bt": 0.0,
+          "margin": 100.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 5323.4,
+        "dom_use_bt": 5281.4,
+        "dom_end_bt": 142.2,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.9,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 0.21,
+          "rial_bt": 4.1,
+          "rate_kt": 19.7
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1471931,
+      "pnl": {
+        "revenue": 8354.3,
+        "cogs": 7847.7,
+        "gross_profit": 506.6,
+        "op_profit": 376.3,
+        "net_income": 138.0,
+        "sga": 127.5,
+        "overhead": 412.0,
+        "fin_cost": 555.4,
+        "pbt": 215.4,
+        "tax": 77.4,
+        "other_op": -2.8,
+        "non_op": 394.5,
+        "other_net": 391.7,
+        "gpm": 6.1,
+        "npm": 1.7,
+        "ovh_sga_pct": 6.5,
+        "sga_rev_pct": 1.5,
+        "sga_cogs_pct": 1.6,
+        "fin_rev_pct": 6.6,
+        "fin_op_pct": 147.6,
+        "tax_eff_pct": 35.9,
+        "tax_op_pct": 0.0,
+        "other_op_in": -2.8,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 394.5,
+        "tax_rev_pct": 0.9,
+        "net_income_mrial": 1379728.0
+      },
+      "bs": {
+        "ca": 16492.9,
+        "cl": 14878.2,
+        "current_ratio": 1.11,
+        "cash": 1015.9,
+        "receivables": 12621.7,
+        "inventory": 2138.2,
+        "prepayments": 660.5,
+        "payables": 7044.6,
+        "loans": 3671.2,
+        "st_loans": 3671.2,
+        "lt_loans": 0.0,
+        "div_payable": 964.8,
+        "tax_payable": 524.1,
+        "short_inv": 30.0,
+        "retained_earnings": 1471.4,
+        "capital": 240.0,
+        "capital_mrial": 2400000.0,
+        "equity": 1734.6
+      },
+      "cf": {
+        "cfo": -112.8,
+        "cfi": -21.5,
+        "cff": 527.2,
+        "loan_in": 2833.8,
+        "loan_out": 1121.1,
+        "loan_net": 1712.8,
+        "loan_int": 944.2,
+        "div_paid": 244.2
+      },
+      "products": {
+        "MC": {
+          "sales_bt": 17.2,
+          "cogs_bt": 15.3,
+          "gp_bt": 1.9,
+          "margin": 10.9
+        },
+        "قیر مظروف": {
+          "sales_bt": 493.3,
+          "cogs_bt": 457.7,
+          "gp_bt": 35.6,
+          "margin": 7.2
+        },
+        "قیر امولسیونی": {
+          "sales_bt": 0.6,
+          "cogs_bt": 0.5,
+          "gp_bt": 0.1,
+          "margin": 12.0
+        },
+        "قیرهای عملکردی": {
+          "sales_bt": 1012.3,
+          "cogs_bt": 928.4,
+          "gp_bt": 83.9,
+          "margin": 8.3
+        },
+        "قیرهای نفوذی": {
+          "sales_bt": 5320.4,
+          "cogs_bt": 4858.5,
+          "gp_bt": 461.9,
+          "margin": 8.7
+        },
+        "قیر ویسکوزیته": {
+          "sales_bt": 1313.8,
+          "cogs_bt": 1194.6,
+          "gp_bt": 119.3,
+          "margin": 9.1
+        },
+        "قیر جامبوبگ": {
+          "sales_bt": 160.9,
+          "cogs_bt": 143.9,
+          "gp_bt": 17.0,
+          "margin": 10.6
+        },
+        "تولید کارمزدی قیر": {
+          "sales_bt": 35.7,
+          "cogs_bt": 248.7,
+          "gp_bt": -213.0,
+          "margin": -595.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 7719.7,
+        "dom_use_bt": 7724.9,
+        "dom_end_bt": 137.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 108.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 5,
+        "dom_use_idx": 108.4,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.16,
+          "rial_bt": 1357.3,
+          "rate_kt": 8448.2
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 0.79,
+          "rial_bt": 25.8,
+          "rate_kt": 32.8
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1560305,
+      "pnl": {
+        "revenue": 8105.1,
+        "cogs": 7637.8,
+        "gross_profit": 467.2,
+        "op_profit": 1141.7,
+        "net_income": 617.8,
+        "sga": 244.1,
+        "overhead": 619.7,
+        "fin_cost": 768.0,
+        "pbt": 619.5,
+        "tax": 1.7,
+        "other_op": 918.6,
+        "non_op": 245.7,
+        "other_net": 1164.4,
+        "gpm": 5.8,
+        "npm": 7.6,
+        "ovh_sga_pct": 10.7,
+        "sga_rev_pct": 3.0,
+        "sga_cogs_pct": 3.2,
+        "fin_rev_pct": 9.5,
+        "fin_op_pct": 67.3,
+        "tax_eff_pct": 0.3,
+        "tax_op_pct": 0.5,
+        "other_op_in": 918.6,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 245.7,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": 6177926.0
+      },
+      "bs": {
+        "ca": 18956.6,
+        "cl": 16724.1,
+        "current_ratio": 1.13,
+        "cash": 2315.4,
+        "receivables": 13629.6,
+        "inventory": 2606.7,
+        "prepayments": 348.3,
+        "payables": 6040.4,
+        "loans": 3695.8,
+        "st_loans": 3695.8,
+        "lt_loans": 0.0,
+        "div_payable": 76.5,
+        "tax_payable": 498.6,
+        "short_inv": 30.0,
+        "retained_earnings": 2089.2,
+        "capital": 240.0,
+        "capital_mrial": 2400000.0,
+        "equity": 2350.0
+      },
+      "cf": {
+        "cfo": 2195.4,
+        "cfi": -11.1,
+        "cff": -694.9,
+        "loan_in": 1533.5,
+        "loan_out": 1600.0,
+        "loan_net": -66.5,
+        "loan_int": 260.6,
+        "div_paid": 888.3
+      },
+      "products": {
+        "MC": {
+          "sales_bt": 5.8,
+          "cogs_bt": 5.7,
+          "gp_bt": 0.2,
+          "margin": 3.1
+        },
+        "قیر مظروف": {
+          "sales_bt": 199.1,
+          "cogs_bt": 168.0,
+          "gp_bt": 31.1,
+          "margin": 15.6
+        },
+        "قیر امولسیونی": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.0,
+          "gp_bt": -0.0,
+          "margin": 0.0
+        },
+        "قیرهای عملکردی": {
+          "sales_bt": 854.5,
+          "cogs_bt": 828.4,
+          "gp_bt": 26.1,
+          "margin": 3.1
+        },
+        "قیرهای نفوذی": {
+          "sales_bt": 4482.2,
+          "cogs_bt": 4640.2,
+          "gp_bt": -158.1,
+          "margin": -3.5
+        },
+        "قیر ویسکوزیته": {
+          "sales_bt": 2288.1,
+          "cogs_bt": 2224.2,
+          "gp_bt": 63.9,
+          "margin": 2.8
+        },
+        "قیر جامبوبگ": {
+          "sales_bt": -0.0,
+          "cogs_bt": -2.6,
+          "gp_bt": 2.6,
+          "margin": 0.0
+        },
+        "سود سرمایه گذاریها": {
+          "sales_bt": 266.1,
+          "cogs_bt": 0.0,
+          "gp_bt": 266.1,
+          "margin": 100.0
+        },
+        "تولید کارمزدی قیر": {
+          "sales_bt": 9.3,
+          "cogs_bt": -226.1,
+          "gp_bt": 235.4,
+          "margin": 2534.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 7340.5,
+        "dom_use_bt": 7380.7,
+        "dom_end_bt": 96.8,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 111.4,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 2,
+        "dom_use_idx": 111.4,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 6,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 10.59,
+          "rial_bt": 108.5,
+          "rate_kt": 10.2
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.06,
+          "rial_bt": 8.8,
+          "rate_kt": 158.0
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 3.66,
+          "rial_bt": 146.4,
+          "rate_kt": 39.9
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1568329,
+      "pnl": {
+        "revenue": 5597.3,
+        "cogs": 4977.3,
+        "gross_profit": 620.0,
+        "op_profit": 617.4,
+        "net_income": 110.4,
+        "sga": 254.2,
+        "overhead": 557.5,
+        "fin_cost": 588.8,
+        "pbt": 150.0,
+        "tax": 39.6,
+        "other_op": 251.6,
+        "non_op": 121.4,
+        "other_net": 373.0,
+        "gpm": 11.1,
+        "npm": 2.0,
+        "ovh_sga_pct": 14.5,
+        "sga_rev_pct": 4.5,
+        "sga_cogs_pct": 5.1,
+        "fin_rev_pct": 10.5,
+        "fin_op_pct": 95.4,
+        "tax_eff_pct": 26.4,
+        "tax_op_pct": 138.5,
+        "other_op_in": 251.6,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 121.4,
+        "tax_rev_pct": 0.7,
+        "net_income_mrial": 1103882.0
+      },
+      "bs": {
+        "ca": 16491.1,
+        "cl": 13973.7,
+        "current_ratio": 1.18,
+        "cash": 3310.0,
+        "receivables": 9282.8,
+        "inventory": 3161.0,
+        "prepayments": 680.8,
+        "payables": 6166.8,
+        "loans": 2787.8,
+        "st_loans": 2787.8,
+        "lt_loans": 0.0,
+        "div_payable": 62.9,
+        "tax_payable": 503.0,
+        "short_inv": 30.0,
+        "retained_earnings": 2199.6,
+        "capital": 240.0,
+        "capital_mrial": 2400000.0,
+        "equity": 2460.3
+      },
+      "cf": {
+        "cfo": 2514.2,
+        "cfi": -9.1,
+        "cff": -1510.4,
+        "loan_in": 808.0,
+        "loan_out": 1657.9,
+        "loan_net": -849.9,
+        "loan_int": 646.9,
+        "div_paid": 13.6
+      },
+      "products": {
+        "قیرهای نفوذی": {
+          "sales_bt": 1395.2,
+          "cogs_bt": 1237.8,
+          "gp_bt": 157.5,
+          "margin": 11.3
+        },
+        "قیرهای عملکردی": {
+          "sales_bt": 1211.1,
+          "cogs_bt": 1046.7,
+          "gp_bt": 164.5,
+          "margin": 13.6
+        },
+        "قیر پلیمری": {
+          "sales_bt": 9.4,
+          "cogs_bt": 7.9,
+          "gp_bt": 1.5,
+          "margin": 15.8
+        },
+        "قیر ویسکوزیته": {
+          "sales_bt": 2713.2,
+          "cogs_bt": 2438.6,
+          "gp_bt": 274.6,
+          "margin": 10.1
+        },
+        "قیر مظروف": {
+          "sales_bt": 264.6,
+          "cogs_bt": 242.7,
+          "gp_bt": 21.8,
+          "margin": 8.2
+        },
+        "تولید کارمزدی قیر": {
+          "sales_bt": 3.8,
+          "cogs_bt": 3.6,
+          "gp_bt": 0.2,
+          "margin": 5.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 4865.2,
+        "dom_use_bt": 4846.7,
+        "dom_end_bt": 115.2,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 126.2,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 125.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 12.66,
+          "rial_bt": 1829.5,
+          "rate_kt": 144.5
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.06,
+          "rial_bt": 9.3,
+          "rate_kt": 165.7
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 5.72,
+          "rial_bt": 225.1,
+          "rate_kt": 39.3
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1620349,
+      "pnl": {
+        "revenue": 12374.8,
+        "cogs": 10635.1,
+        "gross_profit": 1739.7,
+        "op_profit": 2113.9,
+        "net_income": 1113.2,
+        "sga": 335.2,
+        "overhead": 704.5,
+        "fin_cost": 1000.5,
+        "pbt": 1257.2,
+        "tax": 144.1,
+        "other_op": 709.3,
+        "non_op": 143.9,
+        "other_net": 853.2,
+        "gpm": 14.1,
+        "npm": 9.0,
+        "ovh_sga_pct": 8.4,
+        "sga_rev_pct": 2.7,
+        "sga_cogs_pct": 3.2,
+        "fin_rev_pct": 8.1,
+        "fin_op_pct": 47.3,
+        "tax_eff_pct": 11.5,
+        "tax_op_pct": 12.9,
+        "other_op_in": 710.8,
+        "other_op_ex": -1.4,
+        "inv_in": 0.0,
+        "other_non": 143.9,
+        "tax_rev_pct": 1.2,
+        "net_income_mrial": 11131701.0
+      },
+      "bs": {
+        "ca": 24316.8,
+        "cl": 22177.3,
+        "current_ratio": 1.1,
+        "cash": 5698.6,
+        "receivables": 14738.3,
+        "inventory": 2725.9,
+        "prepayments": 1097.6,
+        "payables": 10181.8,
+        "loans": 4047.8,
+        "st_loans": 4047.8,
+        "lt_loans": 0.0,
+        "div_payable": 1272.4,
+        "tax_payable": 450.2,
+        "short_inv": 30.0,
+        "retained_earnings": 1812.7,
+        "capital": 240.0,
+        "capital_mrial": 2400000.0,
+        "equity": 2065.0
+      },
+      "cf": {
+        "cfo": 1612.0,
+        "cfi": -4.6,
+        "cff": 778.8,
+        "loan_in": 4076.0,
+        "loan_out": 2807.5,
+        "loan_net": 1268.5,
+        "loan_int": 190.6,
+        "div_paid": 290.5
+      },
+      "products": {
+        "قیرهای عملکردی": {
+          "sales_bt": 1725.3,
+          "cogs_bt": 1518.1,
+          "gp_bt": 207.2,
+          "margin": 12.0
+        },
+        "قیرهای نفوذی": {
+          "sales_bt": 7265.6,
+          "cogs_bt": 6248.2,
+          "gp_bt": 1017.4,
+          "margin": 14.0
+        },
+        "قیر پلیمری": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.1,
+          "gp_bt": -0.1,
+          "margin": 0.0
+        },
+        "قیر مظروف": {
+          "sales_bt": 100.3,
+          "cogs_bt": 70.1,
+          "gp_bt": 30.1,
+          "margin": 30.1
+        },
+        "قیر جامبوبگ": {
+          "sales_bt": 177.2,
+          "cogs_bt": 151.0,
+          "gp_bt": 26.1,
+          "margin": 14.7
+        },
+        "قیر ویسکوزیته": {
+          "sales_bt": 3106.1,
+          "cogs_bt": 2648.2,
+          "gp_bt": 457.9,
+          "margin": 14.7
+        },
+        "تولید کارمزدی قیر": {
+          "sales_bt": 0.4,
+          "cogs_bt": -0.6,
+          "gp_bt": 1.0,
+          "margin": 248.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 9312.9,
+        "dom_use_bt": 9210.0,
+        "dom_end_bt": 218.1,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 159.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 158.5,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 4,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 7.49,
+          "rial_bt": 1536.8,
+          "rate_kt": 205.3
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 1.4,
+          "rate_kt": 1443100.0
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 20.12,
+          "rial_bt": 949.0,
+          "rate_kt": 47.2
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "قیرهای عملکردی": {
+        "sales_bt": 1338.6,
+        "cogs_bt": null,
+        "gp_bt": 160.6,
+        "margin": 12.0,
+        "gp_is_projected": true
+      },
+      "قیرهای نفوذی": {
+        "sales_bt": 6243.7,
+        "cogs_bt": null,
+        "gp_bt": 874.1,
+        "margin": 14.0,
+        "gp_is_projected": true
+      },
+      "قیر پلیمری": {
+        "sales_bt": 46.4,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "قیر امولسیونی": {
+        "sales_bt": 5.7,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "MC": {
+        "sales_bt": 12.3,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "قیر مظروف": {
+        "sales_bt": 952.1,
+        "cogs_bt": null,
+        "gp_bt": 286.6,
+        "margin": 30.1,
+        "gp_is_projected": true
+      },
+      "قیر جامبوبگ": {
+        "sales_bt": 483.6,
+        "cogs_bt": null,
+        "gp_bt": 71.1,
+        "margin": 14.7,
+        "gp_is_projected": true
+      },
+      "قیر ویسکوزیته": {
+        "sales_bt": 3838.3,
+        "cogs_bt": null,
+        "gp_bt": 564.2,
+        "margin": 14.7,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 5206.0,
+      "dps": 5000.0,
+      "pct": 96.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 3084.0,
+      "dps": 3350.0,
+      "pct": 108.6,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "",
+      "eps": 5012.0,
+      "dps": 5000.0,
+      "pct": 99.8,
+      "src": "tg"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 7868.0,
+      "dps": 6250.0,
+      "pct": 79.4,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "فرآوری تیری بلوچ پاسارگاد",
+      "ownership": 49.0,
+      "cost_bt": 0.6,
+      "income_bt": 5.9,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 5.9,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "توسعه صنایع قیر سروش پاسارگاد",
+      "ownership": 100.0,
+      "cost_bt": 1.0,
+      "income_bt": 84.5,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "تولید و فرآوری محصولات قیری دانا پاسارگاد خاوران",
+      "ownership": 49.0,
+      "cost_bt": 0.6,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "گروه صنعتی قیر آذر پاسارگاد",
+      "ownership": 49.0,
+      "cost_bt": 0.3,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "فرآورده های قیری هرمز پاسارگاد",
+      "ownership": 100.0,
+      "cost_bt": 0.1,
+      "income_bt": 262.9,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "فرآوری قیر خزر پاسارگاد",
+      "ownership": 49.0,
+      "cost_bt": 0.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798828891,
+    "sym": "شپاس",
+    "p_last": 109210,
+    "p_close": 107000,
+    "mcap_bt": 26210.4,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "فرآوری تیری بلوچ پاسارگاد",
+        "ownership": 49.0,
+        "income_bt": 5.9,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "توسعه صنایع قیر سروش پاسارگاد",
+        "ownership": 100.0,
+        "income_bt": 84.5,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "تولید و فرآوری محصولات قیری دانا پاسارگاد خاوران",
+        "ownership": 49.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "گروه صنعتی قیر آذر پاسارگاد",
+        "ownership": 49.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "فرآورده های قیری هرمز پاسارگاد",
+        "ownership": 100.0,
+        "income_bt": 262.9,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "فرآوری قیر خزر پاسارگاد",
+        "ownership": 49.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
