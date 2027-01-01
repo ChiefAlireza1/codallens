@@ -1,0 +1,751 @@
+{
+  "symbol": "آبادا",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 26280.0,
+  "eps_old": 272,
+  "eps_new": 714,
+  "pe_old": 96.6,
+  "pe_new": 36.8,
+  "product_names": [
+    "انرژی برق",
+    "انرژی - بورس انرژی",
+    "آمادگی",
+    "انرژی - قراردادهای دوجانبه"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1440280,
+      "pnl": {
+        "revenue": 343.7,
+        "cogs": 251.3,
+        "gross_profit": 92.5,
+        "op_profit": 81.0,
+        "net_income": 71.0,
+        "sga": 11.4,
+        "overhead": 183.8,
+        "fin_cost": 0.0,
+        "pbt": 89.8,
+        "tax": 18.8,
+        "other_op": 0.0,
+        "non_op": 8.8,
+        "other_net": 8.8,
+        "gpm": 26.9,
+        "npm": 20.6,
+        "ovh_sga_pct": 56.8,
+        "sga_rev_pct": 3.3,
+        "sga_cogs_pct": 4.5,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 20.9,
+        "tax_op_pct": 23.2,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 8.8,
+        "tax_rev_pct": 5.5,
+        "net_income_mrial": 709699.0
+      },
+      "bs": {
+        "ca": 1410.4,
+        "cl": 402.1,
+        "current_ratio": 3.51,
+        "cash": 5.9,
+        "receivables": 1353.0,
+        "inventory": 50.8,
+        "prepayments": 0.7,
+        "payables": 282.1,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.4,
+        "tax_payable": 118.7,
+        "short_inv": 0.0,
+        "retained_earnings": 119.1,
+        "capital": 250.0,
+        "capital_mrial": 2500000.0,
+        "equity": 308.6
+      },
+      "cf": {
+        "cfo": -69.4,
+        "cfi": -107.3,
+        "cff": 49.2,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "انرژی برق": {
+          "sales_bt": 313.4,
+          "cogs_bt": 229.0,
+          "gp_bt": 84.4,
+          "margin": 26.9
+        },
+        "آمادگی": {
+          "sales_bt": 21.1,
+          "cogs_bt": 15.6,
+          "gp_bt": 5.4,
+          "margin": 25.8
+        },
+        "انرژی - قراردادهای دوجانبه": {
+          "sales_bt": 9.2,
+          "cogs_bt": 6.6,
+          "gp_bt": 2.6,
+          "margin": 27.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 67.5,
+        "dom_use_bt": 67.5,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1469472,
+      "pnl": {
+        "revenue": 306.5,
+        "cogs": 281.1,
+        "gross_profit": 25.4,
+        "op_profit": 18.7,
+        "net_income": 11.9,
+        "sga": 6.6,
+        "overhead": 214.7,
+        "fin_cost": 0.0,
+        "pbt": 17.2,
+        "tax": 5.2,
+        "other_op": 0.0,
+        "non_op": -1.6,
+        "other_net": -1.6,
+        "gpm": 8.3,
+        "npm": 3.9,
+        "ovh_sga_pct": 72.2,
+        "sga_rev_pct": 2.2,
+        "sga_cogs_pct": 2.3,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 30.2,
+        "tax_op_pct": 27.7,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": -1.6,
+        "tax_rev_pct": 1.7,
+        "net_income_mrial": 119290.0
+      },
+      "bs": {
+        "ca": 1597.3,
+        "cl": 614.9,
+        "current_ratio": 2.6,
+        "cash": 20.8,
+        "receivables": 1504.1,
+        "inventory": 56.5,
+        "prepayments": 16.0,
+        "payables": 489.6,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.4,
+        "tax_payable": 123.9,
+        "short_inv": 0.0,
+        "retained_earnings": 131.0,
+        "capital": 250.0,
+        "capital_mrial": 2500000.0,
+        "equity": 320.5
+      },
+      "cf": {
+        "cfo": -56.2,
+        "cfi": -70.1,
+        "cff": 141.1,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "انرژی - قراردادهای دوجانبه": {
+          "sales_bt": 8.7,
+          "cogs_bt": 8.0,
+          "gp_bt": 0.7,
+          "margin": 8.2
+        },
+        "آمادگی": {
+          "sales_bt": 12.1,
+          "cogs_bt": 11.6,
+          "gp_bt": 0.6,
+          "margin": 4.7
+        },
+        "انرژی برق": {
+          "sales_bt": 285.7,
+          "cogs_bt": 261.6,
+          "gp_bt": 24.1,
+          "margin": 8.4
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 66.4,
+        "dom_use_bt": 66.4,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1549547,
+      "pnl": {
+        "revenue": 198.8,
+        "cogs": 191.7,
+        "gross_profit": 7.1,
+        "op_profit": -22.2,
+        "net_income": -26.9,
+        "sga": 10.9,
+        "overhead": 162.8,
+        "fin_cost": 0.0,
+        "pbt": -32.0,
+        "tax": -5.0,
+        "other_op": -18.4,
+        "non_op": -9.8,
+        "other_net": -28.2,
+        "gpm": 3.6,
+        "npm": -13.6,
+        "ovh_sga_pct": 87.4,
+        "sga_rev_pct": 5.5,
+        "sga_cogs_pct": 5.7,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 0.0,
+        "other_op_ex": -18.4,
+        "inv_in": 0.0,
+        "other_non": -9.8,
+        "tax_rev_pct": -2.5,
+        "net_income_mrial": -269490.0
+      },
+      "bs": {
+        "ca": 1155.1,
+        "cl": 452.6,
+        "current_ratio": 2.55,
+        "cash": 1.4,
+        "receivables": 1101.1,
+        "inventory": 44.2,
+        "prepayments": 8.5,
+        "payables": 332.3,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.4,
+        "tax_payable": 119.9,
+        "short_inv": 0.0,
+        "retained_earnings": 101.9,
+        "capital": 250.0,
+        "capital_mrial": 2500000.0,
+        "equity": 295.0
+      },
+      "cf": {
+        "cfo": 38.2,
+        "cfi": -143.7,
+        "cff": 88.7,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "انرژی - بورس انرژی": {
+          "sales_bt": 23.5,
+          "cogs_bt": 20.2,
+          "gp_bt": 3.3,
+          "margin": 14.0
+        },
+        "انرژی برق": {
+          "sales_bt": 164.2,
+          "cogs_bt": 160.3,
+          "gp_bt": 3.9,
+          "margin": 2.4
+        },
+        "آمادگی": {
+          "sales_bt": 4.0,
+          "cogs_bt": 4.5,
+          "gp_bt": -0.5,
+          "margin": -12.5
+        },
+        "انرژی - قراردادهای دوجانبه": {
+          "sales_bt": 7.1,
+          "cogs_bt": 6.7,
+          "gp_bt": 0.4,
+          "margin": 5.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 47.3,
+        "dom_use_bt": 47.3,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 106.1,
+        "dom_buy_cov": 99.9,
+        "dom_buy_n": 1,
+        "dom_use_idx": 106.1,
+        "dom_use_cov": 99.9,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.94,
+          "rial_bt": 130.8,
+          "rate_kt": 139.4
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1568076,
+      "pnl": {
+        "revenue": 309.7,
+        "cogs": 284.8,
+        "gross_profit": 24.9,
+        "op_profit": 14.1,
+        "net_income": 12.0,
+        "sga": 10.9,
+        "overhead": 231.2,
+        "fin_cost": 0.0,
+        "pbt": 15.5,
+        "tax": 3.5,
+        "other_op": 0.0,
+        "non_op": 1.4,
+        "other_net": 1.4,
+        "gpm": 8.0,
+        "npm": 3.9,
+        "ovh_sga_pct": 78.2,
+        "sga_rev_pct": 3.5,
+        "sga_cogs_pct": 3.8,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 22.6,
+        "tax_op_pct": 24.8,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 1.4,
+        "tax_rev_pct": 1.1,
+        "net_income_mrial": 119864.0
+      },
+      "bs": {
+        "ca": 1412.2,
+        "cl": 764.1,
+        "current_ratio": 1.85,
+        "cash": 18.0,
+        "receivables": 1284.9,
+        "inventory": 51.5,
+        "prepayments": 11.4,
+        "payables": 544.5,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 63.4,
+        "tax_payable": 123.3,
+        "short_inv": 46.4,
+        "retained_earnings": 50.6,
+        "capital": 250.0,
+        "capital_mrial": 2500000.0,
+        "equity": 244.0
+      },
+      "cf": {
+        "cfo": 67.5,
+        "cfi": -92.0,
+        "cff": 41.1,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "انرژی - بورس انرژی": {
+          "sales_bt": 121.2,
+          "cogs_bt": 111.5,
+          "gp_bt": 9.8,
+          "margin": 8.0
+        },
+        "انرژی برق": {
+          "sales_bt": 173.4,
+          "cogs_bt": 159.4,
+          "gp_bt": 13.9,
+          "margin": 8.0
+        },
+        "آمادگی": {
+          "sales_bt": 7.7,
+          "cogs_bt": 7.1,
+          "gp_bt": 0.6,
+          "margin": 8.0
+        },
+        "انرژی - قراردادهای دوجانبه": {
+          "sales_bt": 7.4,
+          "cogs_bt": 6.8,
+          "gp_bt": 0.6,
+          "margin": 8.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 53.6,
+        "dom_use_bt": 53.6,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 101.2,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 101.2,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.12,
+          "rial_bt": 184.8,
+          "rate_kt": 165.7
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.4,
+          "rate_kt": 165.0
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1641602,
+      "pnl": {
+        "revenue": 532.7,
+        "cogs": 320.5,
+        "gross_profit": 212.2,
+        "op_profit": 196.3,
+        "net_income": 181.5,
+        "sga": 16.0,
+        "overhead": 248.6,
+        "fin_cost": 0.0,
+        "pbt": 234.0,
+        "tax": 52.5,
+        "other_op": 0.0,
+        "non_op": 37.7,
+        "other_net": 37.7,
+        "gpm": 39.8,
+        "npm": 34.1,
+        "ovh_sga_pct": 49.7,
+        "sga_rev_pct": 3.0,
+        "sga_cogs_pct": 5.0,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 22.4,
+        "tax_op_pct": 26.7,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 37.7,
+        "tax_rev_pct": 9.9,
+        "net_income_mrial": 1814752.0
+      },
+      "bs": {
+        "ca": 1592.9,
+        "cl": 740.8,
+        "current_ratio": 2.15,
+        "cash": 27.7,
+        "receivables": 1449.7,
+        "inventory": 63.2,
+        "prepayments": 1.5,
+        "payables": 553.2,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.5,
+        "tax_payable": 133.9,
+        "short_inv": 50.7,
+        "retained_earnings": 227.8,
+        "capital": 250.0,
+        "capital_mrial": 2500000.0,
+        "equity": 427.0
+      },
+      "cf": {
+        "cfo": 88.0,
+        "cfi": -155.2,
+        "cff": 76.9,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 9.3
+      },
+      "products": {
+        "انرژی - بورس انرژی": {
+          "sales_bt": 175.6,
+          "cogs_bt": 101.8,
+          "gp_bt": 73.8,
+          "margin": 42.0
+        },
+        "انرژی برق": {
+          "sales_bt": 318.7,
+          "cogs_bt": 194.1,
+          "gp_bt": 124.6,
+          "margin": 39.1
+        },
+        "آمادگی": {
+          "sales_bt": 27.0,
+          "cogs_bt": 17.8,
+          "gp_bt": 9.1,
+          "margin": 33.9
+        },
+        "انرژی - قراردادهای دوجانبه": {
+          "sales_bt": 11.4,
+          "cogs_bt": 6.7,
+          "gp_bt": 4.7,
+          "margin": 41.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 71.8,
+        "dom_use_bt": 71.8,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 101.3,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 101.3,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    }
+  ],
+  "est_next_q_fx": {
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 0.5,
+      "rial_bt": 95.0,
+      "rate_kt": 190.0
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 0.4,
+      "rate_kt": 180.0
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "انرژی - بورس انرژی": {
+        "sales_bt": 88.6,
+        "cogs_bt": null,
+        "gp_bt": 37.2,
+        "margin": 42.0,
+        "gp_is_projected": true
+      },
+      "انرژی برق": {
+        "sales_bt": 462.7,
+        "cogs_bt": null,
+        "gp_bt": 180.9,
+        "margin": 39.1,
+        "gp_is_projected": true
+      },
+      "آمادگی": {
+        "sales_bt": 24.8,
+        "cogs_bt": null,
+        "gp_bt": 8.4,
+        "margin": 33.9,
+        "gp_is_projected": true
+      },
+      "انرژی - قراردادهای دوجانبه": {
+        "sales_bt": 15.1,
+        "cogs_bt": null,
+        "gp_bt": 6.2,
+        "margin": 41.2,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1400,
+      "pub_y": 1401,
+      "fy_end": "",
+      "eps": 571.0,
+      "dps": 513.0,
+      "pct": 89.8,
+      "src": "tg"
+    },
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 8.0,
+      "dps": 0.0,
+      "pct": 0.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 211.0,
+      "dps": 30.0,
+      "pct": 14.2,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": -183.0,
+      "dps": 0.0,
+      "pct": 0.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 281.0,
+      "dps": 252.0,
+      "pct": 89.7,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": []
+}
