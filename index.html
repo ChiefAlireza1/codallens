@@ -589,6 +589,9 @@
   #chBs5 { height: 460px !important; min-height: 460px !important; }
 }
 
+
+/* tc-admin-gate-v1 */
+body:not(.is-admin) .admin-only { display: none !important; }
 </style>
 <style>
 /* __CODALLENS_MOB_CSS__ */
@@ -620,7 +623,7 @@
     <button class="tab-btn" onclick="openTab('bs', this)">🏦 ترازنامه، وام و نقد</button>
     <button class="tab-btn" onclick="openTab('fx', this)">💱 ارز و زیرمجموعه</button>
     <button class="tab-btn" onclick="openTab('ai', this)">🧠 تحلیل جامع AI</button>
-    <button class="tab-btn" onclick="openTab('myai', this)">📝 گزارش اختصاصی من</button>
+    <button class="admin-only tab-btn" onclick="openTab('myai', this)">📝 گزارش اختصاصی من</button>
   </div>
 
   <!-- TAB 1: P&L -->
@@ -918,7 +921,7 @@
         </div>
       </div>
       <div class="ai-actions">
-        <button class="ai-btn-neon" id="btnCopyNeon" onclick="copyNeonPrompt()">📋 کپی اَبَرپرونده کامل برای AI</button>
+        <button class="admin-only ai-btn-neon" id="btnCopyNeon" onclick="copyNeonPrompt()">📋 کپی اَبَرپرونده کامل برای AI</button>
         <button class="ai-btn-sec" onclick="toggleRawPrompt()">👁️ مشاهده پرونده خام</button>
       </div>
     </div>
@@ -937,14 +940,14 @@
         <p class="ai-hero-sub">هر گزارشی که با هوش مصنوعی خودت می‌گیری، اینجا بارگذاری و برای مراجعات بعدی ذخیره می‌شود.</p>
       </div>
       <div class="ai-actions">
-        <button class="ai-btn-neon" onclick="toggleMyAiEditor()">➕ بارگذاری / ویرایش گزارش</button>
+        <button class="admin-only ai-btn-neon" onclick="toggleMyAiEditor()">➕ بارگذاری / ویرایش گزارش</button>
       </div>
     </div>
-    <div id="myAiEditor" style="display:none;margin-bottom:14px;">
+    <div id="myAiEditor" class="admin-only" style="display:none;margin-bottom:14px;">
       <textarea id="myAiInput" rows="10" style="width:100%;padding:12px;border-radius:12px;border:1px solid #D8CBB8;font-family:Vazirmatn,Tahoma,sans-serif;font-size:13px;direction:rtl;background:#FFFDF9;" placeholder="متن کامل گزارش تحلیلی (Markdown یا متن ساده) را اینجا پیست کن..."></textarea>
       <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
-        <button class="ai-btn-neon" onclick="saveMyAiReport()">💾 ذخیره دائمی در مرورگر</button>
-        <button class="ai-btn-sec" onclick="clearMyAiReport()">🗑 پاک کردن</button>
+        <button class="admin-only ai-btn-neon" onclick="saveMyAiReport()">💾 ذخیره دائمی در مرورگر</button>
+        <button class="admin-only ai-btn-sec" onclick="clearMyAiReport()">🗑 پاک کردن</button>
       </div>
     </div>
     <div id="myAiBody"><div class="ai-empty">هنوز گزارش اختصاصی برای این نماد بارگذاری نشده است.</div></div>
@@ -2905,6 +2908,49 @@ function _enhanceChartOptV76(cid, opt) {
   return opt;
 }
 
+</script>
+
+<script>
+// tc-admin-gate-v1
+window.__IS_ADMIN__ = false;
+(async function _initAdminGate() {
+  let admins = [101327880, 1012666850];
+  let keyHash = '';
+  try {
+    const r = await fetch('data/admins.json?t=' + Date.now());
+    if (r.ok) {
+      const j = await r.json();
+      if (Array.isArray(j.admins)) admins = j.admins.map(Number);
+      if (j.key_hash) keyHash = String(j.key_hash);
+    }
+  } catch (e) {}
+
+  let ok = false;
+  try {
+    const tgUid = Number(window.Telegram && Telegram.WebApp && Telegram.WebApp.initDataUnsafe && Telegram.WebApp.initDataUnsafe.user && Telegram.WebApp.initDataUnsafe.user.id);
+    if (tgUid && admins.includes(tgUid)) ok = true;
+  } catch (e) {}
+
+  try {
+    const sp = new URLSearchParams(location.search);
+    const urlKey = sp.get('adm');
+    if (urlKey) {
+      localStorage.setItem('tc_adm_key', urlKey);
+      sp.delete('adm');
+      const cleanUrl = location.pathname + (sp.toString() ? '?' + sp.toString() : '') + location.hash;
+      history.replaceState(null, '', cleanUrl);
+    }
+    const savedKey = localStorage.getItem('tc_adm_key') || '';
+    if (!ok && savedKey && keyHash && window.crypto && crypto.subtle) {
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(savedKey));
+      const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 24);
+      if (hex === keyHash) ok = true;
+    }
+  } catch (e) {}
+
+  window.__IS_ADMIN__ = ok;
+  if (ok) document.body.classList.add('is-admin');
+})();
 </script>
 </body>
 </html>
