@@ -573,7 +573,7 @@
 #chPnl { height: auto !important; min-height: 0 !important; overflow: visible !important; padding-bottom: 6px !important; }
 .pnl-legend { position: relative; z-index: 5; margin-top: 16px !important; clear: both; }
 
-#chBs5 { height: 475px !important; min-height: 475px !important; }
+#chBs5 { height: 560px !important; min-height: 560px !important; }
 #tab-monthly .card { padding: 10px; }
 .monthly-full-wrap { width:100%; background:#fff; border-radius:12px; overflow:hidden; text-align:center; }
 .monthly-full-wrap img { width:100%; height:auto; display:block; cursor:zoom-in; }
@@ -586,7 +586,7 @@
 .mat-note { font-size:12px; color:#7A6F64; background:#FAF7F2; border-right:3px solid #D99B26; padding:6px 10px; border-radius:8px; margin:0 0 8px; }
 @media (max-width: 860px) {
   .monthly-grid { grid-template-columns: 1fr; }
-  #chBs5 { height: 395px !important; min-height: 395px !important; }
+  #chBs5 { height: 460px !important; min-height: 460px !important; }
 }
 
 </style>
@@ -602,7 +602,7 @@
 <div class="wrap">
   <div class="top-bar">
     <div>
-      <div class="brand">@TrueCortex · دیتای واقعی فصل‌به‌فصل استخراج‌شده از کدال</div>
+      <div class="brand"><span dir="ltr" style="unicode-bidi:isolate">@TrueCortex</span> · دیتای واقعی فصل‌به‌فصل استخراج‌شده از کدال</div>
       <div class="sym-row">
         <h1 class="sym-title" id="symTitle">#دجابر</h1>
         <span class="pill" id="periodBadge">در حال بارگذاری...</span>
@@ -793,8 +793,12 @@
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">هزینه سربار و اداری-فروش فصل‌به‌فصل</h2>
-            <div class="card-sub">ستون: مبلغ هزینه فصلی (م.ت) · خط: درصد از فروش همان فصل</div>
+            <h2 class="card-title" id="ovhCardTitle">هزینه سربار و اداری-فروش فصل‌به‌فصل</h2>
+            <div class="card-sub" id="ovhCardSub">ستون: مبلغ هزینه فصلی (م.ت) · خط: درصد از فروش همان فصل</div>
+          </div>
+          <div class="chips" id="ovhChips">
+            <button class="chip active" onclick="renderOvhChart('rev', this)">٪ از فروش</button>
+            <button class="chip" onclick="renderOvhChart('cogs', this)">سربار ٪ از بهای تمام‌شده</button>
           </div>
         </div>
         <div id="chOvh5" class="chart"></div>
@@ -833,7 +837,7 @@
         <div class="card-head">
           <div>
             <h2 class="card-title">۳ ستون جریان نقد فصل‌به‌فصل (عملیاتی، سرمایه‌گذاری، وام)</h2>
-            <div class="card-sub">ورود و خروج واقعی نقد در هر فصل به تفکیک منبع</div>
+            <div class="card-sub">عملیاتی: پول نقد کارخانه · سرمایه‌گذاری (منفی = خرید دارایی/طرح توسعه) · تأمین مالی (منفی = پرداخت سود سهامداران یا تسویه وام)</div>
           </div>
         </div>
         <div id="chCf3" class="chart"></div>
@@ -1651,7 +1655,21 @@ function renderMatRates(mode, chipBtn) {
 }
 
 async function init() {
-  const sym = new URLSearchParams(location.search).get('sym') || 'دجابر';
+  const _sp = new URLSearchParams(location.search);
+  let _rawSym = _sp.get('sym') || '';
+  if (!_rawSym) {
+    const _st = (window.Telegram && Telegram.WebApp && Telegram.WebApp.initDataUnsafe && Telegram.WebApp.initDataUnsafe.start_param) || _sp.get('tgWebAppStartParam') || '';
+    if (_st) {
+      try {
+        let _b = _st.startsWith('s_') ? _st.slice(2) : _st;
+        _b = _b.replace(/-/g, '+').replace(/_/g, '/');
+        while (_b.length % 4) _b += '=';
+        const _bytes = Uint8Array.from(atob(_b), c => c.charCodeAt(0));
+        _rawSym = new TextDecoder('utf-8').decode(_bytes).trim();
+      } catch (e) { _rawSym = _st; }
+    }
+  }
+  const sym = _rawSym || 'دجابر';
   const res = await fetch('data/' + encodeURIComponent(sym) + '.json?v=' + Date.now());
   DATA = await res.json();
   const qs = DATA.quarters;
@@ -2063,21 +2081,41 @@ async function init() {
   });
 })();
 
-  makeChart('chOvh5', {
-    tooltip: tip,
-    legend: { bottom: 0, textStyle: { fontFamily: font, fontSize: 12 } },
-    grid: { left: 50, right: 50, top: 28, bottom: 52 },
-    xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
-    yAxis: [
-      { type: 'value', name: 'م.ت', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
-      { type: 'value', name: '٪ فروش', axisLabel: { fontFamily: font, formatter: v => fa(v) + '٪' }, splitLine: { show: false } }
-    ],
-    series: [
+  window.renderOvhChart = function(mode, btn) {
+    if (btn) {
+      document.querySelectorAll('#ovhChips .chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+    }
+    const isCogs = (mode === 'cogs');
+    const tEl = document.getElementById('ovhCardTitle');
+    const sEl = document.getElementById('ovhCardSub');
+    if (tEl) tEl.textContent = isCogs ? 'سهم سربار تولید از بهای تمام‌شده (فصل‌به‌فصل)' : 'هزینه سربار و اداری-فروش فصل‌به‌فصل';
+    if (sEl) sEl.textContent = isCogs ? 'ستون: مبلغ سربار تولید (م.ت) · خط: درصد سربار از کل بهای تمام‌شده همان فصل' : 'ستون: مبلغ هزینه فصلی (م.ت) · خط: درصد از فروش همان فصل';
+    const ovhCogsPct = qs.map(q => {
+      const cogs = (q.pnl.cogs && q.pnl.cogs > 0) ? q.pnl.cogs : Math.max(0, (q.pnl.rev || 0) - (q.pnl.gp || 0));
+      return cogs > 0 ? round1(((q.pnl.overhead || 0) / cogs) * 100) : 0;
+    });
+    const series = isCogs ? [
+      { name: 'سربار تولید فصل', type: 'bar', barMaxWidth: 36, itemStyle: { color: '#366899', borderRadius: [6,6,0,0] }, label: { show: true, position: 'insideTop', distance: 6, fontFamily: font, fontWeight: 700, fontSize: 10.5, color: '#FFFFFF', formatter: p => p.value > 0 ? fa(Math.round(p.value)) : '' }, data: qs.map(q => q.pnl.overhead) },
+      { name: 'سربار ٪ از بهای تمام‌شده', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 8, lineStyle: { width: 3, color: '#C0395B' }, itemStyle: { color: '#C0395B' }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 800, color: '#C0395B', backgroundColor: '#FFFDF8', borderColor: '#C0395B', borderWidth: 1, borderRadius: 8, padding: [2, 5], formatter: p => fa(p.value) + '٪' }, data: ovhCogsPct }
+    ] : [
       { name: 'سربار تولید فصل', type: 'bar', stack: 'o', barMaxWidth: 34, itemStyle: { color: '#366899' }, data: qs.map(q => q.pnl.overhead) },
       { name: 'اداری و فروش فصل', type: 'bar', stack: 'o', barMaxWidth: 34, itemStyle: { color: '#6FA68F', borderRadius: [6,6,0,0] }, data: qs.map(q => q.pnl.sga) },
       { name: 'نسبت به فروش ٪', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 8, lineStyle: { width: 3, color: '#C0395B' }, itemStyle: { color: '#C0395B' }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, color: '#C0395B', formatter: p => fa(p.value) + '٪' }, data: qs.map(q => q.pnl.ovh_sga_pct) }
-    ]
-  });
+    ];
+    makeChart('chOvh5', {
+      tooltip: tip,
+      legend: { bottom: 0, textStyle: { fontFamily: font, fontSize: 12 } },
+      grid: { left: 50, right: 54, top: 34, bottom: 52 },
+      xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
+      yAxis: [
+        { type: 'value', name: 'م.ت', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
+        { type: 'value', name: isCogs ? '٪ بهای تمام‌شده' : '٪ فروش', axisLabel: { fontFamily: font, formatter: v => fa(v) + '٪' }, splitLine: { show: false } }
+      ],
+      series
+    });
+  };
+  renderOvhChart('rev');
 
   // 4) Balance Sheet, Cash Flow & Loans (5Q)
   (function renderBsDetailed() {
@@ -2092,7 +2130,62 @@ async function init() {
   const othCl = qs.map((q, i) => round1(Math.max(0, (q.bs?.cl || 0) - pay[i] - stl[i] - divp[i])));
   const clTot = qs.map((q, i) => round1(q.bs?.cl || (pay[i] + stl[i] + divp[i] + othCl[i])));
   const cr = qs.map(q => q.bs?.current_ratio || 0);
-  const maxBar = Math.max(100, ...caTot, ...clTot);
+
+  const caDefs = [
+    { name: 'طلب نسیه', color: '#366899', data: rec },
+    { name: 'موجودی انبار', color: '#D99B26', data: inv },
+    { name: 'پیش‌پرداخت', color: '#E67E22', data: prep },
+    { name: 'پول نقد', color: '#2D6A4F', data: cash }
+  ];
+  const clDefs = [
+    { name: 'پرداختنی تجاری', color: '#C0395B', data: pay },
+    { name: 'وام کوتاه‌مدت', color: '#7B1E3C', data: stl },
+    { name: 'سود سهام پرداختنی', color: '#D96B43', data: divp },
+    { name: 'مالیات و سایر بدهی', color: '#7F8C8D', data: othCl }
+  ];
+
+  let curSel = {};
+  [...caDefs, ...clDefs].forEach(d => { curSel[d.name] = true; });
+  curSel['نسبت جاری'] = true;
+
+  function buildBsOpt(sel) {
+    const caVisIdx = caDefs.map((d, idx) => sel[d.name] !== false ? idx : -1).filter(x => x >= 0);
+    const clVisIdx = clDefs.map((d, idx) => sel[d.name] !== false ? idx : -1).filter(x => x >= 0);
+    const caTopIdx = caVisIdx.length ? caVisIdx[caVisIdx.length - 1] : -1;
+    const clTopIdx = clVisIdx.length ? clVisIdx[clVisIdx.length - 1] : -1;
+    const caVis = labels.map((_, i) => round1(caVisIdx.reduce((a, idx) => a + (caDefs[idx].data[i] || 0), 0)));
+    const clVis = labels.map((_, i) => round1(clVisIdx.reduce((a, idx) => a + (clDefs[idx].data[i] || 0), 0)));
+    const maxV = Math.max(50, ...caVis, ...clVis);
+    const step = maxV > 3000 ? 500 : (maxV > 800 ? 200 : 50);
+    const yMax = Math.ceil((maxV * 1.18) / step) * step;
+
+    const caSeries = caDefs.map((d, idx) => ({
+      name: d.name, type: 'bar', stack: 'ca', barMaxWidth: 42,
+      itemStyle: { color: d.color, borderRadius: idx === caTopIdx ? [6,6,0,0] : [0,0,0,0] },
+      label: idx === caTopIdx
+        ? { show: true, keepFmt: true, position: 'top', distance: 6, fontFamily: font, fontWeight: 800, fontSize: 11.5, color: '#1F3A56', formatter: p => caVis[p.dataIndex] > 0 ? fa(Math.round(caVis[p.dataIndex])) : '' }
+        : { show: false },
+      data: d.data
+    }));
+    const clSeries = clDefs.map((d, idx) => ({
+      name: d.name, type: 'bar', stack: 'cl', barMaxWidth: 42,
+      itemStyle: { color: d.color, borderRadius: idx === clTopIdx ? [6,6,0,0] : [0,0,0,0] },
+      label: idx === clTopIdx
+        ? { show: true, keepFmt: true, position: 'top', distance: 6, fontFamily: font, fontWeight: 800, fontSize: 11.5, color: '#8E1D3B', formatter: p => clVis[p.dataIndex] > 0 ? fa(Math.round(clVis[p.dataIndex])) : '' }
+        : { show: false },
+      data: d.data
+    }));
+    return {
+      yMax,
+      series: [
+        ...caSeries,
+        ...clSeries,
+        { name: 'نسبت جاری', type: 'line', yAxisIndex: 1, smooth: 0.25, symbolSize: 8, lineStyle: { width: 2.5, type: 'dashed', color: '#1F1D1B' }, itemStyle: { color: '#1F1D1B' }, label: { show: true, position: 'top', distance: 8, fontFamily: font, fontWeight: 800, fontSize: 11, backgroundColor: '#FFFDF8', borderColor: '#1F1D1B', borderWidth: 1, borderRadius: 10, padding: [2, 6], formatter: p => fa(p.value) }, data: cr }
+      ]
+    };
+  }
+
+  const initBs = buildBsOpt(curSel);
   makeChart('chBs5', {
     tooltip: {
       trigger: 'axis', confine: true, axisPointer: { type: 'shadow' },
@@ -2100,13 +2193,17 @@ async function init() {
       textStyle: { fontFamily: font, color: '#FAF8F5', fontSize: 12 },
       formatter: params => {
         const i = params[0].dataIndex;
-        return `<b>${labels[i]}</b> — نسبت جاری: <b dir="ltr" style="color:#FDE047">${fa(cr[i])}</b><br/>` +
-          `<span style="color:#93C5FD">● دارایی جاری: <b dir="ltr">${fa(caTot[i])} م.ت</b></span><br/>` +
+        const caVisSum = round1(caDefs.reduce((a, d) => a + (curSel[d.name] !== false ? (d.data[i] || 0) : 0), 0));
+        const clVisSum = round1(clDefs.reduce((a, d) => a + (curSel[d.name] !== false ? (d.data[i] || 0) : 0), 0));
+        const filtered = [...caDefs, ...clDefs].some(d => curSel[d.name] === false);
+        const filtHdr = filtered ? `<div style="color:#FDE047;margin:3px 0">مجموع فیلترشده ← دارایی: <b dir="ltr">${fa(caVisSum)}</b> | بدهی: <b dir="ltr">${fa(clVisSum)}</b> م.ت</div>` : '';
+        return `<b>${labels[i]}</b> — نسبت جاری: <b dir="ltr" style="color:#FDE047">${fa(cr[i])}</b>${filtHdr}<br/>` +
+          `<span style="color:#93C5FD">● دارایی جاری کل: <b dir="ltr">${fa(caTot[i])} م.ت</b></span><br/>` +
           `├ طلب نسیه (دریافتنی): <b dir="ltr">${fa(rec[i])}</b><br/>` +
           `├ موجودی مواد و کالا: <b dir="ltr">${fa(inv[i])}</b><br/>` +
           `├ سفارشات و پیش‌پرداخت: <b dir="ltr">${fa(prep[i])}</b><br/>` +
           `└ پول نقد و کوتاه‌مدت: <b dir="ltr">${fa(cash[i])}</b><br/>` +
-          `<span style="color:#FDA4AF">● بدهی جاری: <b dir="ltr">${fa(clTot[i])} م.ت</b></span><br/>` +
+          `<span style="color:#FDA4AF">● بدهی جاری کل: <b dir="ltr">${fa(clTot[i])} م.ت</b></span><br/>` +
           `├ پرداختنی تجاری: <b dir="ltr">${fa(pay[i])}</b><br/>` +
           `├ وام بانکی کوتاه‌مدت: <b dir="ltr">${fa(stl[i])}</b><br/>` +
           `├ سود سهام پرداختنی: <b dir="ltr">${fa(divp[i])}</b><br/>` +
@@ -2114,24 +2211,24 @@ async function init() {
       }
     },
     legend: { top: 2, itemGap: 12, textStyle: { fontFamily: font, fontSize: 11.5 } },
-    grid: { left: 46, right: 58, top: 68, bottom: 38 },
+    grid: { left: 48, right: 62, top: 72, bottom: 38 },
     xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 12 } },
     yAxis: [
-      { type: 'value', position: 'right', name: 'م.ت', max: Math.ceil((maxBar * 1.18) / 500) * 500, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE7DF' } } },
+      { type: 'value', position: 'right', name: 'م.ت', max: initBs.yMax, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE7DF' } } },
       { type: 'value', position: 'left', name: 'نسبت جاری', min: 0, max: v => Math.ceil((Math.max(2.5, v.max * 1.25)) * 2) / 2, axisLabel: { fontFamily: font, formatter: fa }, splitLine: { show: false } }
     ],
-    series: [
-      { name: 'طلب نسیه', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#366899' }, data: rec },
-      { name: 'موجودی انبار', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#D99B26' }, data: inv },
-      { name: 'پیش‌پرداخت', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#E67E22' }, data: prep },
-      { name: 'پول نقد', type: 'bar', stack: 'ca', barMaxWidth: 36, itemStyle: { color: '#2D6A4F', borderRadius: [5,5,0,0] }, label: { show: true, keepFmt: true, position: 'top', fontFamily: font, fontWeight: 800, fontSize: 11, color: '#1F3A56', formatter: p => fa(Math.round(caTot[p.dataIndex])) }, data: cash },
-      { name: 'پرداختنی تجاری', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#C0395B' }, data: pay },
-      { name: 'وام کوتاه‌مدت', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#7B1E3C' }, data: stl },
-      { name: 'سود سهام پرداختنی', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#D96B43' }, data: divp },
-      { name: 'مالیات و سایر بدهی', type: 'bar', stack: 'cl', barMaxWidth: 36, itemStyle: { color: '#7F8C8D', borderRadius: [5,5,0,0] }, label: { show: true, keepFmt: true, position: 'top', fontFamily: font, fontWeight: 800, fontSize: 11, color: '#8E1D3B', formatter: p => fa(Math.round(clTot[p.dataIndex])) }, data: othCl },
-      { name: 'نسبت جاری', type: 'line', yAxisIndex: 1, smooth: 0.25, symbolSize: 8, lineStyle: { width: 2.5, type: 'dashed', color: '#1F1D1B' }, itemStyle: { color: '#1F1D1B' }, label: { show: true, position: 'top', distance: 8, fontFamily: font, fontWeight: 800, fontSize: 11, backgroundColor: '#FFFDF8', borderColor: '#1F1D1B', borderWidth: 1, borderRadius: 10, padding: [2, 6], formatter: p => fa(p.value) }, data: cr }
-    ]
+    series: initBs.series
   });
+  const _bsEl = document.getElementById('chBs5');
+  const _bsInst = _bsEl ? echarts.getInstanceByDom(_bsEl) : null;
+  if (_bsInst) {
+    _bsInst.off('legendselectchanged');
+    _bsInst.on('legendselectchanged', ev => {
+      curSel = Object.assign({}, curSel, ev.selected || {});
+      const u = buildBsOpt(curSel);
+      _bsInst.setOption({ yAxis: [{ max: u.yMax }, {}], series: u.series });
+    });
+  }
 })();
 
   makeChart('chCfoNi', {
