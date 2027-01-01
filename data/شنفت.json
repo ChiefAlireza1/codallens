@@ -1,0 +1,1070 @@
+{
+  "symbol": "شنفت",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 32760.0,
+  "eps_old": 2291,
+  "eps_new": 3153,
+  "pe_old": 14.3,
+  "pe_new": 10.4,
+  "product_names": [
+    "روغن پایه",
+    "روغن موتور دیزلی",
+    "روغن موتور بنزینی",
+    "روغن های صنعتی",
+    "اکسترکت",
+    "ضدیخ",
+    "روغن دنده",
+    "گریس",
+    "اسلاک وکس",
+    "پارافین"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1467801,
+      "pnl": {
+        "revenue": 6826.5,
+        "cogs": 4676.1,
+        "gross_profit": 2150.4,
+        "op_profit": 1845.9,
+        "net_income": 1209.8,
+        "sga": 353.1,
+        "overhead": 386.4,
+        "fin_cost": 356.1,
+        "pbt": 1598.4,
+        "tax": 388.6,
+        "other_op": 48.6,
+        "non_op": 108.6,
+        "other_net": 157.2,
+        "gpm": 31.5,
+        "npm": 17.7,
+        "ovh_sga_pct": 10.8,
+        "sga_rev_pct": 5.2,
+        "sga_cogs_pct": 7.6,
+        "fin_rev_pct": 5.2,
+        "fin_op_pct": 19.3,
+        "tax_eff_pct": 24.3,
+        "tax_op_pct": 26.1,
+        "other_op_in": 48.6,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 108.6,
+        "tax_rev_pct": 5.7,
+        "net_income_mrial": 12098338.0
+      },
+      "bs": {
+        "ca": 8665.9,
+        "cl": 8107.6,
+        "current_ratio": 1.07,
+        "cash": 2137.9,
+        "receivables": 2418.2,
+        "inventory": 3655.4,
+        "prepayments": 451.8,
+        "payables": 3639.1,
+        "loans": 2815.8,
+        "st_loans": 2815.8,
+        "lt_loans": 0.0,
+        "div_payable": 617.3,
+        "tax_payable": 659.2,
+        "short_inv": 2.5,
+        "retained_earnings": 2591.6,
+        "capital": 2600.0,
+        "capital_mrial": 26000000.0,
+        "equity": 5452.6
+      },
+      "cf": {
+        "cfo": 3034.5,
+        "cfi": -481.2,
+        "cff": -1354.6,
+        "loan_in": 2443.5,
+        "loan_out": 2108.2,
+        "loan_net": 335.3,
+        "loan_int": 191.4,
+        "div_paid": 1498.4
+      },
+      "products": {
+        "اکسترکت": {
+          "sales_bt": 697.5,
+          "cogs_bt": 320.8,
+          "gp_bt": 376.7,
+          "margin": 54.0
+        },
+        "روغن موتور بنزینی": {
+          "sales_bt": 1499.4,
+          "cogs_bt": 1276.5,
+          "gp_bt": 222.9,
+          "margin": 14.9
+        },
+        "روغن دنده": {
+          "sales_bt": 212.9,
+          "cogs_bt": 169.1,
+          "gp_bt": 43.8,
+          "margin": 20.6
+        },
+        "ضدیخ": {
+          "sales_bt": 235.6,
+          "cogs_bt": 108.8,
+          "gp_bt": 126.8,
+          "margin": 53.8
+        },
+        "روغن موتور دیزلی": {
+          "sales_bt": 1216.6,
+          "cogs_bt": 1111.2,
+          "gp_bt": 105.4,
+          "margin": 8.7
+        },
+        "گریس": {
+          "sales_bt": 238.3,
+          "cogs_bt": 137.0,
+          "gp_bt": 101.3,
+          "margin": 42.5
+        },
+        "پارافین": {
+          "sales_bt": 117.3,
+          "cogs_bt": 74.5,
+          "gp_bt": 42.8,
+          "margin": 36.5
+        },
+        "اسلاک وکس": {
+          "sales_bt": 295.6,
+          "cogs_bt": 178.4,
+          "gp_bt": 117.2,
+          "margin": 39.6
+        },
+        "روغن پایه": {
+          "sales_bt": 1637.6,
+          "cogs_bt": 784.8,
+          "gp_bt": 852.8,
+          "margin": 52.1
+        },
+        "روغن های صنعتی": {
+          "sales_bt": 675.7,
+          "cogs_bt": 514.8,
+          "gp_bt": 160.8,
+          "margin": 23.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 3912.7,
+        "dom_use_bt": 3515.8,
+        "dom_end_bt": 1182.0,
+        "imp_buy_bt": 968.4,
+        "imp_use_bt": 578.2,
+        "imp_end_bt": 992.2,
+        "dom_buy_rate": 0.7,
+        "dom_use_rate": 0.42,
+        "imp_buy_rate": 1.6,
+        "imp_use_rate": 1.21,
+        "dom_kg_share": 12.8,
+        "imp_kg_share": 100.0,
+        "dom_buy_idx": 99.9,
+        "dom_buy_cov": 87.2,
+        "dom_buy_n": 2,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 93.2,
+        "dom_use_n": 2,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 31.64,
+          "rial_bt": 2187.0,
+          "rate_kt": 69.1
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 19.93,
+          "rial_bt": 1430.7,
+          "rate_kt": 71.8
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1473597,
+      "pnl": {
+        "revenue": 6780.3,
+        "cogs": 5078.6,
+        "gross_profit": 1701.7,
+        "op_profit": 1285.3,
+        "net_income": 865.9,
+        "sga": 428.2,
+        "overhead": 388.2,
+        "fin_cost": 242.0,
+        "pbt": 1062.9,
+        "tax": 196.9,
+        "other_op": 11.9,
+        "non_op": 19.6,
+        "other_net": 31.4,
+        "gpm": 25.1,
+        "npm": 12.8,
+        "ovh_sga_pct": 12.0,
+        "sga_rev_pct": 6.3,
+        "sga_cogs_pct": 8.4,
+        "fin_rev_pct": 3.6,
+        "fin_op_pct": 18.8,
+        "tax_eff_pct": 18.5,
+        "tax_op_pct": 18.9,
+        "other_op_in": 11.9,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 19.6,
+        "tax_rev_pct": 2.9,
+        "net_income_mrial": 8659353.0
+      },
+      "bs": {
+        "ca": 9397.9,
+        "cl": 8101.2,
+        "current_ratio": 1.16,
+        "cash": 1372.0,
+        "receivables": 2775.2,
+        "inventory": 3812.9,
+        "prepayments": 1435.3,
+        "payables": 4144.4,
+        "loans": 2798.8,
+        "st_loans": 2798.8,
+        "lt_loans": 0.0,
+        "div_payable": 119.9,
+        "tax_payable": 696.5,
+        "short_inv": 2.5,
+        "retained_earnings": 3457.5,
+        "capital": 2600.0,
+        "capital_mrial": 26000000.0,
+        "equity": 6318.6
+      },
+      "cf": {
+        "cfo": 886.8,
+        "cfi": -225.6,
+        "cff": -1427.2,
+        "loan_in": 1831.4,
+        "loan_out": 1876.6,
+        "loan_net": -45.2,
+        "loan_int": 162.8,
+        "div_paid": 1219.1
+      },
+      "products": {
+        "اکسترکت": {
+          "sales_bt": 728.2,
+          "cogs_bt": 430.1,
+          "gp_bt": 298.1,
+          "margin": 40.9
+        },
+        "روغن موتور بنزینی": {
+          "sales_bt": 2078.2,
+          "cogs_bt": 1913.9,
+          "gp_bt": 164.3,
+          "margin": 7.9
+        },
+        "روغن دنده": {
+          "sales_bt": 166.0,
+          "cogs_bt": 84.3,
+          "gp_bt": 81.8,
+          "margin": 49.3
+        },
+        "ضدیخ": {
+          "sales_bt": 252.8,
+          "cogs_bt": 117.5,
+          "gp_bt": 135.3,
+          "margin": 53.5
+        },
+        "روغن موتور دیزلی": {
+          "sales_bt": 1122.6,
+          "cogs_bt": 962.1,
+          "gp_bt": 160.5,
+          "margin": 14.3
+        },
+        "گریس": {
+          "sales_bt": 241.1,
+          "cogs_bt": 155.2,
+          "gp_bt": 85.8,
+          "margin": 35.6
+        },
+        "پارافین": {
+          "sales_bt": 64.2,
+          "cogs_bt": 17.7,
+          "gp_bt": 46.5,
+          "margin": 72.4
+        },
+        "اسلاک وکس": {
+          "sales_bt": 332.3,
+          "cogs_bt": 153.7,
+          "gp_bt": 178.6,
+          "margin": 53.7
+        },
+        "روغن پایه": {
+          "sales_bt": 817.3,
+          "cogs_bt": 580.1,
+          "gp_bt": 237.2,
+          "margin": 29.0
+        },
+        "روغن های صنعتی": {
+          "sales_bt": 660.1,
+          "cogs_bt": 457.7,
+          "gp_bt": 202.4,
+          "margin": 30.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 4135.5,
+        "dom_use_bt": 4210.2,
+        "dom_end_bt": 1107.2,
+        "imp_buy_bt": 1002.3,
+        "imp_use_bt": 321.7,
+        "imp_end_bt": 1672.9,
+        "dom_buy_rate": 0.49,
+        "dom_use_rate": 0.65,
+        "imp_buy_rate": 2.11,
+        "imp_use_rate": 0.9,
+        "dom_kg_share": 8.4,
+        "imp_kg_share": 100.0,
+        "dom_buy_idx": 97.3,
+        "dom_buy_cov": 91.6,
+        "dom_buy_n": 2,
+        "dom_use_idx": 96.7,
+        "dom_use_cov": 89.5,
+        "dom_use_n": 2,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 21.27,
+          "rial_bt": 1503.0,
+          "rate_kt": 70.7
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 11.03,
+          "rial_bt": 773.8,
+          "rate_kt": 70.1
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1548914,
+      "pnl": {
+        "revenue": 7168.8,
+        "cogs": 4053.5,
+        "gross_profit": 3115.3,
+        "op_profit": 3485.2,
+        "net_income": 4076.0,
+        "sga": 686.9,
+        "overhead": 641.4,
+        "fin_cost": 440.8,
+        "pbt": 5167.0,
+        "tax": 1091.0,
+        "other_op": 1056.8,
+        "non_op": 2122.6,
+        "other_net": 3179.4,
+        "gpm": 43.5,
+        "npm": 56.9,
+        "ovh_sga_pct": 18.5,
+        "sga_rev_pct": 9.6,
+        "sga_cogs_pct": 16.9,
+        "fin_rev_pct": 6.1,
+        "fin_op_pct": 12.6,
+        "tax_eff_pct": 21.1,
+        "tax_op_pct": 35.8,
+        "other_op_in": 1056.8,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 2122.6,
+        "tax_rev_pct": 15.2,
+        "net_income_mrial": 40760106.0
+      },
+      "bs": {
+        "ca": 13347.3,
+        "cl": 8610.7,
+        "current_ratio": 1.55,
+        "cash": 1835.7,
+        "receivables": 5665.1,
+        "inventory": 4831.1,
+        "prepayments": 1012.9,
+        "payables": 3383.1,
+        "loans": 2499.6,
+        "st_loans": 2499.6,
+        "lt_loans": 0.0,
+        "div_payable": 91.4,
+        "tax_payable": 1816.4,
+        "short_inv": 2.5,
+        "retained_earnings": 7533.5,
+        "capital": 2600.0,
+        "capital_mrial": 26000000.0,
+        "equity": 13653.1
+      },
+      "cf": {
+        "cfo": 1844.0,
+        "cfi": -763.7,
+        "cff": -616.6,
+        "loan_in": 1644.6,
+        "loan_out": 1922.5,
+        "loan_net": -277.9,
+        "loan_int": 371.5,
+        "div_paid": 32.8
+      },
+      "products": {
+        "اکسترکت": {
+          "sales_bt": 746.2,
+          "cogs_bt": 279.9,
+          "gp_bt": 466.4,
+          "margin": 62.5
+        },
+        "روغن موتور بنزینی": {
+          "sales_bt": 1793.7,
+          "cogs_bt": 872.2,
+          "gp_bt": 921.5,
+          "margin": 51.4
+        },
+        "روغن دنده": {
+          "sales_bt": 214.1,
+          "cogs_bt": 108.0,
+          "gp_bt": 106.1,
+          "margin": 49.6
+        },
+        "ضدیخ": {
+          "sales_bt": 37.5,
+          "cogs_bt": 47.8,
+          "gp_bt": -10.4,
+          "margin": -27.7
+        },
+        "روغن موتور دیزلی": {
+          "sales_bt": 1284.2,
+          "cogs_bt": 658.5,
+          "gp_bt": 625.7,
+          "margin": 48.7
+        },
+        "گریس": {
+          "sales_bt": 211.9,
+          "cogs_bt": 153.6,
+          "gp_bt": 58.3,
+          "margin": 27.5
+        },
+        "پارافین": {
+          "sales_bt": 46.2,
+          "cogs_bt": 40.1,
+          "gp_bt": 6.1,
+          "margin": 13.3
+        },
+        "اسلاک وکس": {
+          "sales_bt": 417.9,
+          "cogs_bt": 332.4,
+          "gp_bt": 85.5,
+          "margin": 20.5
+        },
+        "روغن پایه": {
+          "sales_bt": 1585.1,
+          "cogs_bt": 1212.0,
+          "gp_bt": 373.1,
+          "margin": 23.5
+        },
+        "روغن های صنعتی": {
+          "sales_bt": 613.5,
+          "cogs_bt": 241.0,
+          "gp_bt": 372.5,
+          "margin": 60.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1247.2,
+        "dom_use_bt": 1808.5,
+        "dom_end_bt": 546.0,
+        "imp_buy_bt": 2363.7,
+        "imp_use_bt": 1630.2,
+        "imp_end_bt": 2406.4,
+        "dom_buy_rate": null,
+        "dom_use_rate": 0.47,
+        "imp_buy_rate": 5.13,
+        "imp_use_rate": 2.94,
+        "dom_kg_share": -10.8,
+        "imp_kg_share": 97.0,
+        "dom_buy_idx": 90.6,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 89.6,
+        "dom_use_cov": 99.7,
+        "dom_use_n": 1,
+        "imp_buy_idx": 224.2,
+        "imp_buy_cov": 3.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 17.96,
+          "rial_bt": 2230.7,
+          "rate_kt": 124.2
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 13.86,
+          "rial_bt": 1621.6,
+          "rate_kt": 117.0
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1570253,
+      "pnl": {
+        "revenue": 9600.3,
+        "cogs": 6588.1,
+        "gross_profit": 3012.2,
+        "op_profit": 2456.9,
+        "net_income": 1590.3,
+        "sga": 559.9,
+        "overhead": 664.5,
+        "fin_cost": 347.8,
+        "pbt": 2120.4,
+        "tax": 530.1,
+        "other_op": 4.6,
+        "non_op": 11.3,
+        "other_net": 15.9,
+        "gpm": 31.4,
+        "npm": 16.6,
+        "ovh_sga_pct": 12.8,
+        "sga_rev_pct": 5.8,
+        "sga_cogs_pct": 8.5,
+        "fin_rev_pct": 3.6,
+        "fin_op_pct": 14.2,
+        "tax_eff_pct": 25.0,
+        "tax_op_pct": 25.1,
+        "other_op_in": 4.6,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 11.3,
+        "tax_rev_pct": 5.5,
+        "net_income_mrial": 15902923.0
+      },
+      "bs": {
+        "ca": 15831.3,
+        "cl": 14886.1,
+        "current_ratio": 1.06,
+        "cash": 3220.0,
+        "receivables": 6646.6,
+        "inventory": 4356.5,
+        "prepayments": 1605.7,
+        "payables": 3245.7,
+        "loans": 3177.8,
+        "st_loans": 3177.8,
+        "lt_loans": 0.0,
+        "div_payable": 5550.8,
+        "tax_payable": 2375.2,
+        "short_inv": 2.5,
+        "retained_earnings": 3663.8,
+        "capital": 2600.0,
+        "capital_mrial": 26000000.0,
+        "equity": 9783.4
+      },
+      "cf": {
+        "cfo": 1506.8,
+        "cfi": -275.8,
+        "cff": 153.4,
+        "loan_in": 2714.0,
+        "loan_out": 2398.0,
+        "loan_net": 316.0,
+        "loan_int": 162.0,
+        "div_paid": 0.6
+      },
+      "products": {
+        "اکسترکت": {
+          "sales_bt": 1573.3,
+          "cogs_bt": 895.4,
+          "gp_bt": 677.9,
+          "margin": 43.1
+        },
+        "روغن موتور بنزینی": {
+          "sales_bt": 1552.0,
+          "cogs_bt": 1170.2,
+          "gp_bt": 381.8,
+          "margin": 24.6
+        },
+        "ضدیخ": {
+          "sales_bt": 18.6,
+          "cogs_bt": 10.0,
+          "gp_bt": 8.6,
+          "margin": 46.2
+        },
+        "روغن موتور دیزلی": {
+          "sales_bt": 1185.6,
+          "cogs_bt": 897.4,
+          "gp_bt": 288.1,
+          "margin": 24.3
+        },
+        "روغن دنده": {
+          "sales_bt": 213.4,
+          "cogs_bt": 153.3,
+          "gp_bt": 60.1,
+          "margin": 28.2
+        },
+        "روغن های صنعتی": {
+          "sales_bt": 1181.1,
+          "cogs_bt": 838.1,
+          "gp_bt": 343.1,
+          "margin": 29.0
+        },
+        "روغن پایه": {
+          "sales_bt": 2560.9,
+          "cogs_bt": 1739.9,
+          "gp_bt": 821.0,
+          "margin": 32.1
+        },
+        "اسلاک وکس": {
+          "sales_bt": 233.9,
+          "cogs_bt": 164.3,
+          "gp_bt": 69.5,
+          "margin": 29.7
+        },
+        "گریس": {
+          "sales_bt": 352.4,
+          "cogs_bt": 204.2,
+          "gp_bt": 148.2,
+          "margin": 42.0
+        },
+        "پارافین": {
+          "sales_bt": 148.6,
+          "cogs_bt": 89.0,
+          "gp_bt": 59.6,
+          "margin": 40.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 5266.2,
+        "dom_use_bt": 5284.7,
+        "dom_end_bt": 527.5,
+        "imp_buy_bt": 459.7,
+        "imp_use_bt": 463.4,
+        "imp_end_bt": 2402.7,
+        "dom_buy_rate": 1.08,
+        "dom_use_rate": 1.09,
+        "imp_buy_rate": 2.65,
+        "imp_use_rate": 2.55,
+        "dom_kg_share": 13.1,
+        "imp_kg_share": 99.3,
+        "dom_buy_idx": 183.8,
+        "dom_buy_cov": 86.9,
+        "dom_buy_n": 2,
+        "dom_use_idx": 178.5,
+        "dom_use_cov": 86.9,
+        "dom_use_n": 2,
+        "imp_buy_idx": 103.3,
+        "imp_buy_cov": 0.7,
+        "imp_buy_n": 1,
+        "imp_use_idx": 118.6,
+        "imp_use_cov": 0.7,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 3.23,
+          "rial_bt": 459.7,
+          "rate_kt": 142.2
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 23.04,
+          "rial_bt": 3310.6,
+          "rate_kt": 143.7
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1651572,
+      "pnl": {
+        "revenue": 13763.5,
+        "cogs": 8330.3,
+        "gross_profit": 5433.2,
+        "op_profit": 5587.2,
+        "net_income": 4126.0,
+        "sga": 1108.5,
+        "overhead": 1003.9,
+        "fin_cost": 237.1,
+        "pbt": 5425.2,
+        "tax": 1299.1,
+        "other_op": 1262.5,
+        "non_op": 75.1,
+        "other_net": 1337.6,
+        "gpm": 39.5,
+        "npm": 30.0,
+        "ovh_sga_pct": 15.3,
+        "sga_rev_pct": 8.1,
+        "sga_cogs_pct": 13.3,
+        "fin_rev_pct": 1.7,
+        "fin_op_pct": 4.2,
+        "tax_eff_pct": 23.9,
+        "tax_op_pct": 24.3,
+        "other_op_in": 1262.5,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 75.1,
+        "tax_rev_pct": 9.4,
+        "net_income_mrial": 41260462.0
+      },
+      "bs": {
+        "ca": 21214.8,
+        "cl": 16151.9,
+        "current_ratio": 1.31,
+        "cash": 4956.4,
+        "receivables": 6460.2,
+        "inventory": 7019.5,
+        "prepayments": 2777.2,
+        "payables": 5364.5,
+        "loans": 3733.8,
+        "st_loans": 3733.8,
+        "lt_loans": 0.0,
+        "div_payable": 2760.2,
+        "tax_payable": 3089.5,
+        "short_inv": 1.4,
+        "retained_earnings": 6931.9,
+        "capital": 3380.0,
+        "capital_mrial": 33800000.0,
+        "equity": 13911.2
+      },
+      "cf": {
+        "cfo": 3809.3,
+        "cfi": -306.6,
+        "cff": -1766.4,
+        "loan_in": 2720.2,
+        "loan_out": 1883.6,
+        "loan_net": 836.6,
+        "loan_int": 341.3,
+        "div_paid": 2261.7
+      },
+      "products": {
+        "اکسترکت": {
+          "sales_bt": 1474.9,
+          "cogs_bt": 732.3,
+          "gp_bt": 742.6,
+          "margin": 50.3
+        },
+        "روغن موتور بنزینی": {
+          "sales_bt": 1830.2,
+          "cogs_bt": 1426.1,
+          "gp_bt": 404.0,
+          "margin": 22.1
+        },
+        "ضدیخ": {
+          "sales_bt": 631.1,
+          "cogs_bt": 255.1,
+          "gp_bt": 376.0,
+          "margin": 59.6
+        },
+        "روغن موتور دیزلی": {
+          "sales_bt": 1884.9,
+          "cogs_bt": 1683.3,
+          "gp_bt": 201.5,
+          "margin": 10.7
+        },
+        "روغن دنده": {
+          "sales_bt": 467.1,
+          "cogs_bt": 300.3,
+          "gp_bt": 166.9,
+          "margin": 35.7
+        },
+        "روغن های صنعتی": {
+          "sales_bt": 1768.5,
+          "cogs_bt": 623.7,
+          "gp_bt": 1144.8,
+          "margin": 64.7
+        },
+        "روغن پایه": {
+          "sales_bt": 4688.0,
+          "cogs_bt": 2948.6,
+          "gp_bt": 1739.4,
+          "margin": 37.1
+        },
+        "اسلاک وکس": {
+          "sales_bt": 282.7,
+          "cogs_bt": 21.9,
+          "gp_bt": 260.8,
+          "margin": 92.3
+        },
+        "گریس": {
+          "sales_bt": 400.8,
+          "cogs_bt": 235.7,
+          "gp_bt": 165.0,
+          "margin": 41.2
+        },
+        "پارافین": {
+          "sales_bt": 105.2,
+          "cogs_bt": -0.7,
+          "gp_bt": 105.8,
+          "margin": 100.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 7254.5,
+        "dom_use_bt": 7131.7,
+        "dom_end_bt": 650.4,
+        "imp_buy_bt": 1421.5,
+        "imp_use_bt": 1107.8,
+        "imp_end_bt": 2716.4,
+        "dom_buy_rate": 1.26,
+        "dom_use_rate": 1.22,
+        "imp_buy_rate": 4.98,
+        "imp_use_rate": 3.19,
+        "dom_kg_share": 15.1,
+        "imp_kg_share": 100.2,
+        "dom_buy_idx": 213.9,
+        "dom_buy_cov": 84.9,
+        "dom_buy_n": 2,
+        "dom_use_idx": 210.5,
+        "dom_use_cov": 84.3,
+        "dom_use_n": 2,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 10.75,
+          "rial_bt": 958.9,
+          "rate_kt": 89.2
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 32.4,
+          "rial_bt": 5365.3,
+          "rate_kt": 165.6
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 60.0,
+      "rial_bt": 10200.0,
+      "rate_kt": 170.0
+    },
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 60.0,
+      "rial_bt": 10200.0,
+      "rate_kt": 170.0
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "اکسترکت": {
+        "sales_bt": 2100.0,
+        "cogs_bt": null,
+        "gp_bt": 1056.3,
+        "margin": 50.3,
+        "gp_is_projected": true
+      },
+      "روغن موتور بنزینی": {
+        "sales_bt": 2400.0,
+        "cogs_bt": null,
+        "gp_bt": 530.4,
+        "margin": 22.1,
+        "gp_is_projected": true
+      },
+      "ضدیخ": {
+        "sales_bt": 150.0,
+        "cogs_bt": null,
+        "gp_bt": 89.4,
+        "margin": 59.6,
+        "gp_is_projected": true
+      },
+      "روغن موتور دیزلی": {
+        "sales_bt": 2400.0,
+        "cogs_bt": null,
+        "gp_bt": 256.8,
+        "margin": 10.7,
+        "gp_is_projected": true
+      },
+      "روغن دنده": {
+        "sales_bt": 500.0,
+        "cogs_bt": null,
+        "gp_bt": 178.5,
+        "margin": 35.7,
+        "gp_is_projected": true
+      },
+      "روغن های صنعتی": {
+        "sales_bt": 2250.0,
+        "cogs_bt": null,
+        "gp_bt": 1455.8,
+        "margin": 64.7,
+        "gp_is_projected": true
+      },
+      "روغن پایه": {
+        "sales_bt": 6000.0,
+        "cogs_bt": null,
+        "gp_bt": 2226.0,
+        "margin": 37.1,
+        "gp_is_projected": true
+      },
+      "اسلاک وکس": {
+        "sales_bt": 500.0,
+        "cogs_bt": null,
+        "gp_bt": 461.5,
+        "margin": 92.3,
+        "gp_is_projected": true
+      },
+      "گریس": {
+        "sales_bt": 600.0,
+        "cogs_bt": null,
+        "gp_bt": 247.2,
+        "margin": 41.2,
+        "gp_is_projected": true
+      },
+      "پارافین": {
+        "sales_bt": 187.5,
+        "cogs_bt": null,
+        "gp_bt": 188.6,
+        "margin": 100.6,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 1076.0,
+      "dps": 850.0,
+      "pct": 79.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 970.0,
+      "dps": 830.0,
+      "pct": 85.6,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "",
+      "eps": 1447.0,
+      "dps": 1080.0,
+      "pct": 74.6,
+      "src": "tg"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 2517.0,
+      "dps": 2100.0,
+      "pct": 83.4,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "پالایش پارسیان سپهر",
+      "ownership": 20.0,
+      "cost_bt": 832.5,
+      "income_bt": 2096.1,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 2096.1,
+      "sub_fy_end": "1405/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "پارس بازرگان",
+      "ownership": 100.0,
+      "cost_bt": 10.0,
+      "income_bt": 27.4,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 27.4,
+      "sub_fy_end": "1405/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": "خدماتی"
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798837275,
+    "sym": "شنفت",
+    "p_last": 32800,
+    "p_close": 32760,
+    "mcap_bt": 110864.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "پالایش پارسیان سپهر",
+        "ownership": 20.0,
+        "income_bt": 2096.1,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "پارس بازرگان",
+        "ownership": 100.0,
+        "income_bt": 27.4,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
