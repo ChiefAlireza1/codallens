@@ -1,0 +1,788 @@
+{
+  "symbol": "اروند",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 113260.0,
+  "eps_old": null,
+  "eps_new": 5491,
+  "pe_old": null,
+  "pe_new": 20.6,
+  "product_names": [
+    "پلی وینیل کلراید-سوسپانسیون",
+    "کاستیک",
+    "اتیلن دی کلراید",
+    "پلی وینیل کلراید-امولاسیون",
+    "کلر",
+    "وینیل کلراید مونومر",
+    "آب ژاول",
+    "HCL L"
+  ],
+  "quarters": [
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1466480,
+      "pnl": {
+        "revenue": 10413.7,
+        "cogs": 7166.3,
+        "gross_profit": 3247.4,
+        "op_profit": 2960.6,
+        "net_income": 2354.2,
+        "sga": 787.8,
+        "overhead": 4581.3,
+        "fin_cost": 0.0,
+        "pbt": 3018.3,
+        "tax": 664.1,
+        "other_op": 501.0,
+        "non_op": 57.7,
+        "other_net": 558.7,
+        "gpm": 31.2,
+        "npm": 22.6,
+        "ovh_sga_pct": 51.6,
+        "sga_rev_pct": 7.6,
+        "sga_cogs_pct": 11.0,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 22.0,
+        "tax_op_pct": 22.4,
+        "other_op_in": 418.4,
+        "other_op_ex": 82.6,
+        "inv_in": 0.0,
+        "other_non": 57.7,
+        "tax_rev_pct": 6.4,
+        "net_income_mrial": 23541901.0
+      },
+      "bs": {
+        "ca": 18231.9,
+        "cl": 17569.2,
+        "current_ratio": 1.04,
+        "cash": 1023.1,
+        "receivables": 9113.4,
+        "inventory": 5613.8,
+        "prepayments": 1754.3,
+        "payables": 14536.3,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 2325.9,
+        "short_inv": 727.3,
+        "retained_earnings": 9682.2,
+        "capital": 1200.0,
+        "capital_mrial": 12000000.0,
+        "equity": 11002.2
+      },
+      "cf": {
+        "cfo": -1004.4,
+        "cfi": 1042.3,
+        "cff": -563.2,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 563.2
+      },
+      "products": {
+        "کلر": {
+          "sales_bt": 631.4,
+          "cogs_bt": 582.8,
+          "gp_bt": 48.6,
+          "margin": 7.7
+        },
+        "کاستیک": {
+          "sales_bt": 3991.5,
+          "cogs_bt": 1257.9,
+          "gp_bt": 2733.6,
+          "margin": 68.5
+        },
+        "آب ژاول": {
+          "sales_bt": 1.1,
+          "cogs_bt": 1.3,
+          "gp_bt": -0.2,
+          "margin": -18.1
+        },
+        "اتیلن دی کلراید": {
+          "sales_bt": 504.1,
+          "cogs_bt": 653.7,
+          "gp_bt": -149.5,
+          "margin": -29.7
+        },
+        "وینیل کلراید مونومر": {
+          "sales_bt": 16.1,
+          "cogs_bt": 19.1,
+          "gp_bt": -3.0,
+          "margin": -18.7
+        },
+        "پلی وینیل کلراید-سوسپانسیون": {
+          "sales_bt": 4687.9,
+          "cogs_bt": 3808.4,
+          "gp_bt": 879.5,
+          "margin": 18.8
+        },
+        "پلی وینیل کلراید-امولاسیون": {
+          "sales_bt": 581.6,
+          "cogs_bt": 843.4,
+          "gp_bt": -261.8,
+          "margin": -45.0
+        },
+        "HCL L": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.2,
+          "gp_bt": 0.2,
+          "margin": 0.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2187.3,
+        "dom_use_bt": 1993.3,
+        "dom_end_bt": 1106.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 104.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 6,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 24.34,
+          "rial_bt": -1779.6,
+          "rate_kt": -73.1
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 102.94,
+          "rial_bt": 1968.2,
+          "rate_kt": 19.1
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1553450,
+      "pnl": {
+        "revenue": 8554.9,
+        "cogs": 7463.1,
+        "gross_profit": 1091.7,
+        "op_profit": 30.7,
+        "net_income": -554.8,
+        "sga": 1517.3,
+        "overhead": 5647.1,
+        "fin_cost": 235.6,
+        "pbt": -148.8,
+        "tax": 406.0,
+        "other_op": 456.3,
+        "non_op": 56.1,
+        "other_net": 512.5,
+        "gpm": 12.8,
+        "npm": -6.5,
+        "ovh_sga_pct": 83.7,
+        "sga_rev_pct": 17.7,
+        "sga_cogs_pct": 20.3,
+        "fin_rev_pct": 2.8,
+        "fin_op_pct": 767.4,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 773.3,
+        "other_op_ex": -317.0,
+        "inv_in": 0.0,
+        "other_non": 56.1,
+        "tax_rev_pct": 4.7,
+        "net_income_mrial": -5547502.0
+      },
+      "bs": {
+        "ca": 19515.7,
+        "cl": 20084.7,
+        "current_ratio": 0.97,
+        "cash": 2097.2,
+        "receivables": 8906.1,
+        "inventory": 5623.5,
+        "prepayments": 1739.9,
+        "payables": 15695.9,
+        "loans": 901.9,
+        "st_loans": 901.9,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 2511.7,
+        "short_inv": 1113.3,
+        "retained_earnings": 9127.5,
+        "capital": 1200.0,
+        "capital_mrial": 12000000.0,
+        "equity": 10447.5
+      },
+      "cf": {
+        "cfo": 3450.8,
+        "cfi": -2015.7,
+        "cff": -400.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 400.0
+      },
+      "products": {
+        "کلر": {
+          "sales_bt": 698.6,
+          "cogs_bt": 677.2,
+          "gp_bt": 21.3,
+          "margin": 3.1
+        },
+        "کاستیک": {
+          "sales_bt": 3456.0,
+          "cogs_bt": 1563.9,
+          "gp_bt": 1892.1,
+          "margin": 54.7
+        },
+        "آب ژاول": {
+          "sales_bt": 1.1,
+          "cogs_bt": 1.9,
+          "gp_bt": -0.8,
+          "margin": -73.0
+        },
+        "اتیلن دی کلراید": {
+          "sales_bt": 359.3,
+          "cogs_bt": 733.7,
+          "gp_bt": -374.4,
+          "margin": -104.2
+        },
+        "وینیل کلراید مونومر": {
+          "sales_bt": 39.6,
+          "cogs_bt": 56.0,
+          "gp_bt": -16.5,
+          "margin": -41.5
+        },
+        "پلی وینیل کلراید-سوسپانسیون": {
+          "sales_bt": 3520.4,
+          "cogs_bt": 3813.0,
+          "gp_bt": -292.6,
+          "margin": -8.3
+        },
+        "پلی وینیل کلراید-امولاسیون": {
+          "sales_bt": 479.6,
+          "cogs_bt": 615.0,
+          "gp_bt": -135.5,
+          "margin": -28.2
+        },
+        "HCL L": {
+          "sales_bt": 0.3,
+          "cogs_bt": 2.3,
+          "gp_bt": -2.0,
+          "margin": -633.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1651.9,
+        "dom_use_bt": 1822.7,
+        "dom_end_bt": 935.7,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 148.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 142.9,
+        "dom_use_cov": 99.9,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 16.71,
+          "rial_bt": 2711.7,
+          "rate_kt": 162.3
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 29.18,
+          "rial_bt": 537.4,
+          "rate_kt": 18.4
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1562500,
+      "pnl": {
+        "revenue": 4399.9,
+        "cogs": 1971.6,
+        "gross_profit": 2428.3,
+        "op_profit": 227.5,
+        "net_income": 606.4,
+        "sga": 766.3,
+        "overhead": 2672.9,
+        "fin_cost": 84.8,
+        "pbt": 611.8,
+        "tax": 5.4,
+        "other_op": -1434.4,
+        "non_op": 469.1,
+        "other_net": -965.3,
+        "gpm": 55.2,
+        "npm": 13.8,
+        "ovh_sga_pct": 78.2,
+        "sga_rev_pct": 17.4,
+        "sga_cogs_pct": 38.9,
+        "fin_rev_pct": 1.9,
+        "fin_op_pct": 37.3,
+        "tax_eff_pct": 0.9,
+        "tax_op_pct": 3.8,
+        "other_op_in": 125.3,
+        "other_op_ex": -1559.7,
+        "inv_in": 0.0,
+        "other_non": 469.1,
+        "tax_rev_pct": 0.1,
+        "net_income_mrial": 6063966.0
+      },
+      "bs": {
+        "ca": 21003.8,
+        "cl": 21301.6,
+        "current_ratio": 0.99,
+        "cash": 2997.9,
+        "receivables": 6015.4,
+        "inventory": 6099.8,
+        "prepayments": 2194.3,
+        "payables": 15957.8,
+        "loans": 800.0,
+        "st_loans": 800.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 2517.1,
+        "short_inv": 3660.8,
+        "retained_earnings": 9733.9,
+        "capital": 1200.0,
+        "capital_mrial": 12000000.0,
+        "equity": 11053.9
+      },
+      "cf": {
+        "cfo": 3804.6,
+        "cfi": -2758.6,
+        "cff": -150.0,
+        "loan_in": 0.0,
+        "loan_out": 150.0,
+        "loan_net": -150.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "وینیل کلراید مونومر": {
+          "sales_bt": 3.7,
+          "cogs_bt": 4.4,
+          "gp_bt": -0.8,
+          "margin": -20.9
+        },
+        "پلی وینیل کلراید-سوسپانسیون": {
+          "sales_bt": 1503.5,
+          "cogs_bt": 688.9,
+          "gp_bt": 814.5,
+          "margin": 54.2
+        },
+        "پلی وینیل کلراید-امولاسیون": {
+          "sales_bt": 540.2,
+          "cogs_bt": 427.3,
+          "gp_bt": 112.9,
+          "margin": 20.9
+        },
+        "کاستیک": {
+          "sales_bt": 1988.3,
+          "cogs_bt": 399.5,
+          "gp_bt": 1588.8,
+          "margin": 79.9
+        },
+        "آب ژاول": {
+          "sales_bt": 0.3,
+          "cogs_bt": 0.2,
+          "gp_bt": 0.0,
+          "margin": 2.6
+        },
+        "اتیلن دی کلراید": {
+          "sales_bt": 364.0,
+          "cogs_bt": 451.2,
+          "gp_bt": -87.2,
+          "margin": -24.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 934.6,
+        "dom_use_bt": 946.1,
+        "dom_end_bt": 924.2,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 154.6,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 5,
+        "dom_use_idx": 153.3,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 6,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.32,
+          "rial_bt": 10.0,
+          "rate_kt": 31.0
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1645065,
+      "pnl": {
+        "revenue": 11241.5,
+        "cogs": 6496.5,
+        "gross_profit": 4745.0,
+        "op_profit": 4164.9,
+        "net_income": 4183.2,
+        "sga": 664.7,
+        "overhead": 4527.7,
+        "fin_cost": 126.0,
+        "pbt": 5076.8,
+        "tax": 893.5,
+        "other_op": 84.6,
+        "non_op": 1037.9,
+        "other_net": 1122.5,
+        "gpm": 42.2,
+        "npm": 37.2,
+        "ovh_sga_pct": 46.2,
+        "sga_rev_pct": 5.9,
+        "sga_cogs_pct": 10.2,
+        "fin_rev_pct": 1.1,
+        "fin_op_pct": 3.0,
+        "tax_eff_pct": 17.6,
+        "tax_op_pct": 22.1,
+        "other_op_in": 190.4,
+        "other_op_ex": -105.8,
+        "inv_in": 0.0,
+        "other_non": 1037.9,
+        "tax_rev_pct": 7.9,
+        "net_income_mrial": 41832425.0
+      },
+      "bs": {
+        "ca": 21836.3,
+        "cl": 25663.3,
+        "current_ratio": 0.85,
+        "cash": 1861.6,
+        "receivables": 6183.3,
+        "inventory": 6680.6,
+        "prepayments": 2184.8,
+        "payables": 14065.5,
+        "loans": 1706.1,
+        "st_loans": 1706.1,
+        "lt_loans": 0.0,
+        "div_payable": 5727.2,
+        "tax_payable": 2410.6,
+        "short_inv": 4920.9,
+        "retained_earnings": 6739.8,
+        "capital": 1200.0,
+        "capital_mrial": 12000000.0,
+        "equity": 7789.5
+      },
+      "cf": {
+        "cfo": -452.4,
+        "cfi": -1093.9,
+        "cff": 393.3,
+        "loan_in": 2600.0,
+        "loan_out": 1661.1,
+        "loan_net": 938.9,
+        "loan_int": 195.5,
+        "div_paid": 0.0
+      },
+      "products": {
+        "اتیلن دی کلراید": {
+          "sales_bt": 766.7,
+          "cogs_bt": 1049.6,
+          "gp_bt": -282.9,
+          "margin": -36.9
+        },
+        "کلر": {
+          "sales_bt": 306.3,
+          "cogs_bt": 137.3,
+          "gp_bt": 169.0,
+          "margin": 55.2
+        },
+        "HCL L": {
+          "sales_bt": 2.3,
+          "cogs_bt": 2.3,
+          "gp_bt": -0.1,
+          "margin": -3.1
+        },
+        "پلی وینیل کلراید-امولاسیون": {
+          "sales_bt": 316.8,
+          "cogs_bt": 206.9,
+          "gp_bt": 109.9,
+          "margin": 34.7
+        },
+        "کاستیک": {
+          "sales_bt": 3093.5,
+          "cogs_bt": 1179.0,
+          "gp_bt": 1914.5,
+          "margin": 61.9
+        },
+        "پلی وینیل کلراید-سوسپانسیون": {
+          "sales_bt": 6682.4,
+          "cogs_bt": 3827.9,
+          "gp_bt": 2854.4,
+          "margin": 42.7
+        },
+        "آب ژاول": {
+          "sales_bt": 4.2,
+          "cogs_bt": 2.1,
+          "gp_bt": 2.1,
+          "margin": 49.9
+        },
+        "وینیل کلراید مونومر": {
+          "sales_bt": 69.4,
+          "cogs_bt": 91.3,
+          "gp_bt": -21.9,
+          "margin": -31.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2325.8,
+        "dom_use_bt": 2407.7,
+        "dom_end_bt": 842.3,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 275.6,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 3,
+        "dom_use_idx": 260.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 4,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 4.26,
+          "rial_bt": 200.1,
+          "rate_kt": 47.0
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 17.75,
+      "rial_bt": 773.3,
+      "rate_kt": 43.6
+    },
+    "in_درهم": {
+      "curr": "درهم",
+      "type": "in",
+      "fx_m": 15.71,
+      "rial_bt": 684.4,
+      "rate_kt": 43.6
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "اتیلن دی کلراید": {
+        "sales_bt": 384.8,
+        "cogs_bt": null,
+        "gp_bt": -142.0,
+        "margin": -36.9,
+        "gp_is_projected": true
+      },
+      "کلر": {
+        "sales_bt": 1008.1,
+        "cogs_bt": null,
+        "gp_bt": 556.5,
+        "margin": 55.2,
+        "gp_is_projected": true
+      },
+      "پلی وینیل کلراید-امولاسیون": {
+        "sales_bt": 351.1,
+        "cogs_bt": null,
+        "gp_bt": 121.8,
+        "margin": 34.7,
+        "gp_is_projected": true
+      },
+      "کاستیک": {
+        "sales_bt": 3001.7,
+        "cogs_bt": null,
+        "gp_bt": 1858.0,
+        "margin": 61.9,
+        "gp_is_projected": true
+      },
+      "پلی وینیل کلراید-سوسپانسیون": {
+        "sales_bt": 9962.4,
+        "cogs_bt": null,
+        "gp_bt": 4253.9,
+        "margin": 42.7,
+        "gp_is_projected": true
+      },
+      "آب ژاول": {
+        "sales_bt": 2.2,
+        "cogs_bt": null,
+        "gp_bt": 1.1,
+        "margin": 49.9,
+        "gp_is_projected": true
+      },
+      "وینیل کلراید مونومر": {
+        "sales_bt": 174.6,
+        "cogs_bt": null,
+        "gp_bt": -55.0,
+        "margin": -31.5,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1399,
+      "pub_y": 1400,
+      "fy_end": "",
+      "eps": 2854.0,
+      "dps": 3300.0,
+      "pct": 115.6,
+      "src": "tg"
+    },
+    {
+      "jy": 1400,
+      "pub_y": 1401,
+      "fy_end": "",
+      "eps": 5586.0,
+      "dps": 5500.0,
+      "pct": 98.5,
+      "src": "tg"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 5120.0,
+      "dps": 6000.0,
+      "pct": 117.2,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "پترو پرک پویا",
+      "ownership": 100.0,
+      "cost_bt": 676.3,
+      "income_bt": 41.6,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "صندوق پژوهش و فناوری غیر دولتی سرمایه گذاری خطر پذیر شرکتی صنایع پتروشیمی خلیج فارس",
+      "ownership": 50.0,
+      "cost_bt": 500.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "سرمایه گذاری"
+    },
+    {
+      "name": "پتروشیمی الماس ماهشهر",
+      "ownership": 17.0,
+      "cost_bt": 340.0,
+      "income_bt": 7.1,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "پارک های پتروشیمی افق خلیج فارس",
+      "ownership": 10.0,
+      "cost_bt": 100.0,
+      "income_bt": 8.3,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    }
+  ]
+}
