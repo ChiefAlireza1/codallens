@@ -1,0 +1,953 @@
+{
+  "symbol": "شتران",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 8460.0,
+  "eps_old": 1414,
+  "eps_new": 2377,
+  "pe_old": 6.0,
+  "pe_new": 3.6,
+  "product_names": [
+    "نفت گاز نهایی",
+    "انواع بنزین موتور",
+    "نفت کوره و مالچ",
+    "سوخت جت سنگین(ATK)",
+    "روغن خام و آیزوریسایکل",
+    "وکیوم باتوم",
+    "گاز مایع",
+    "نفت سفید",
+    "گوگرد",
+    "نفتای سبک و سنگین",
+    "حلال"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1447783,
+      "pnl": {
+        "revenue": 106481.9,
+        "cogs": 92867.5,
+        "gross_profit": 13614.4,
+        "op_profit": 13700.7,
+        "net_income": 12417.9,
+        "sga": 528.2,
+        "overhead": 2432.3,
+        "fin_cost": 0.0,
+        "pbt": 15150.2,
+        "tax": 2732.3,
+        "other_op": 614.4,
+        "non_op": 1449.5,
+        "other_net": 2064.0,
+        "gpm": 12.8,
+        "npm": 11.7,
+        "ovh_sga_pct": 2.8,
+        "sga_rev_pct": 0.5,
+        "sga_cogs_pct": 0.6,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 18.0,
+        "tax_op_pct": 19.9,
+        "other_op_in": 742.9,
+        "other_op_ex": -128.5,
+        "inv_in": 0.0,
+        "other_non": 1449.5,
+        "tax_rev_pct": 2.6,
+        "net_income_mrial": 124178599.0
+      },
+      "bs": {
+        "ca": 53329.8,
+        "cl": 25022.7,
+        "current_ratio": 2.13,
+        "cash": 635.6,
+        "receivables": 34070.2,
+        "inventory": 13376.9,
+        "prepayments": 393.1,
+        "payables": 7669.9,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 10036.9,
+        "tax_payable": 7198.4,
+        "short_inv": 4853.9,
+        "retained_earnings": 35252.1,
+        "capital": 53950.0,
+        "capital_mrial": 539500000.0,
+        "equity": 94026.5
+      },
+      "cf": {
+        "cfo": 3927.9,
+        "cfi": -2503.5,
+        "cff": -1188.2,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 1188.2
+      },
+      "products": {
+        "انواع بنزین موتور": {
+          "sales_bt": 18817.7,
+          "cogs_bt": 17566.4,
+          "gp_bt": 1251.3,
+          "margin": 6.6
+        },
+        "حلال": {
+          "sales_bt": 2.1,
+          "cogs_bt": 1.9,
+          "gp_bt": 0.2,
+          "margin": 8.6
+        },
+        "سوخت جت سنگین(ATK)": {
+          "sales_bt": 6050.8,
+          "cogs_bt": 5251.1,
+          "gp_bt": 799.8,
+          "margin": 13.2
+        },
+        "نفتای سبک و سنگین": {
+          "sales_bt": 295.7,
+          "cogs_bt": 268.5,
+          "gp_bt": 27.2,
+          "margin": 9.2
+        },
+        "روغن خام و آیزوریسایکل": {
+          "sales_bt": 4780.4,
+          "cogs_bt": 4114.5,
+          "gp_bt": 665.8,
+          "margin": 13.9
+        },
+        "وکیوم باتوم": {
+          "sales_bt": 4608.1,
+          "cogs_bt": 4500.9,
+          "gp_bt": 107.2,
+          "margin": 2.3
+        },
+        "گاز مایع": {
+          "sales_bt": 1825.2,
+          "cogs_bt": 1618.7,
+          "gp_bt": 206.5,
+          "margin": 11.3
+        },
+        "نفت گاز نهایی": {
+          "sales_bt": 50619.4,
+          "cogs_bt": 44189.0,
+          "gp_bt": 6430.4,
+          "margin": 12.7
+        },
+        "نفت کوره و مالچ": {
+          "sales_bt": 19233.1,
+          "cogs_bt": 15153.8,
+          "gp_bt": 4079.3,
+          "margin": 21.2
+        },
+        "سوخت جت سبک( JP4)": {
+          "sales_bt": 0.0,
+          "cogs_bt": 2.1,
+          "gp_bt": -2.1,
+          "margin": 0.0
+        },
+        "گوگرد": {
+          "sales_bt": 249.5,
+          "cogs_bt": 200.7,
+          "gp_bt": 48.8,
+          "margin": 19.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 92297.8,
+        "dom_use_bt": 90920.6,
+        "dom_end_bt": 6294.8,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.0,
+        "dom_buy_cov": 99.3,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 99.3,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1473395,
+      "pnl": {
+        "revenue": 93679.1,
+        "cogs": 77467.5,
+        "gross_profit": 16211.6,
+        "op_profit": 26276.7,
+        "net_income": 22219.4,
+        "sga": 333.7,
+        "overhead": 4025.7,
+        "fin_cost": 0.0,
+        "pbt": 27484.2,
+        "tax": 5264.8,
+        "other_op": 10398.8,
+        "non_op": 1207.5,
+        "other_net": 11606.3,
+        "gpm": 17.3,
+        "npm": 23.7,
+        "ovh_sga_pct": 4.7,
+        "sga_rev_pct": 0.4,
+        "sga_cogs_pct": 0.4,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 19.2,
+        "tax_op_pct": 20.0,
+        "other_op_in": 10270.3,
+        "other_op_ex": 128.5,
+        "inv_in": 0.0,
+        "other_non": 1207.5,
+        "tax_rev_pct": 5.6,
+        "net_income_mrial": 222194478.0
+      },
+      "bs": {
+        "ca": 74052.4,
+        "cl": 31300.9,
+        "current_ratio": 2.37,
+        "cash": 189.8,
+        "receivables": 55907.0,
+        "inventory": 12663.9,
+        "prepayments": 437.8,
+        "payables": 9230.6,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 8475.1,
+        "tax_payable": 12457.2,
+        "short_inv": 4853.9,
+        "retained_earnings": 57471.5,
+        "capital": 53950.0,
+        "capital_mrial": 539500000.0,
+        "equity": 116280.3
+      },
+      "cf": {
+        "cfo": 7316.1,
+        "cfi": -6232.7,
+        "cff": -1530.8,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 1561.9
+      },
+      "products": {
+        "انواع بنزین موتور": {
+          "sales_bt": 19199.9,
+          "cogs_bt": 16191.4,
+          "gp_bt": 3008.4,
+          "margin": 15.7
+        },
+        "حلال": {
+          "sales_bt": 10.2,
+          "cogs_bt": 8.6,
+          "gp_bt": 1.6,
+          "margin": 15.7
+        },
+        "سوخت جت سنگین(ATK)": {
+          "sales_bt": 7344.1,
+          "cogs_bt": 6003.7,
+          "gp_bt": 1340.4,
+          "margin": 18.3
+        },
+        "نفتای سبک و سنگین": {
+          "sales_bt": 196.3,
+          "cogs_bt": 158.6,
+          "gp_bt": 37.7,
+          "margin": 19.2
+        },
+        "روغن خام و آیزوریسایکل": {
+          "sales_bt": 4164.9,
+          "cogs_bt": 3322.4,
+          "gp_bt": 842.5,
+          "margin": 20.2
+        },
+        "وکیوم باتوم": {
+          "sales_bt": 4931.2,
+          "cogs_bt": 4201.6,
+          "gp_bt": 729.6,
+          "margin": 14.8
+        },
+        "گاز مایع": {
+          "sales_bt": 1747.1,
+          "cogs_bt": 1427.6,
+          "gp_bt": 319.6,
+          "margin": 18.3
+        },
+        "نفت گاز نهایی": {
+          "sales_bt": 43757.7,
+          "cogs_bt": 36184.0,
+          "gp_bt": 7573.7,
+          "margin": 17.3
+        },
+        "نفت کوره و مالچ": {
+          "sales_bt": 12029.1,
+          "cogs_bt": 9723.8,
+          "gp_bt": 2305.4,
+          "margin": 19.2
+        },
+        "سوخت جت سبک( JP4)": {
+          "sales_bt": 0.0,
+          "cogs_bt": 4.4,
+          "gp_bt": -4.4,
+          "margin": 0.0
+        },
+        "گوگرد": {
+          "sales_bt": 298.5,
+          "cogs_bt": 241.4,
+          "gp_bt": 57.1,
+          "margin": 19.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 72176.5,
+        "dom_use_bt": 71780.4,
+        "dom_end_bt": 6691.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 92.3,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 2,
+        "dom_use_idx": 92.4,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 2,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1574564,
+      "pnl": {
+        "revenue": 147212.4,
+        "cogs": 103914.0,
+        "gross_profit": 43298.4,
+        "op_profit": 45282.4,
+        "net_income": 36499.6,
+        "sga": 4851.0,
+        "overhead": 4027.8,
+        "fin_cost": 0.0,
+        "pbt": 46920.0,
+        "tax": 10420.4,
+        "other_op": 6835.0,
+        "non_op": 1637.7,
+        "other_net": 8472.6,
+        "gpm": 29.4,
+        "npm": 24.8,
+        "ovh_sga_pct": 6.0,
+        "sga_rev_pct": 3.3,
+        "sga_cogs_pct": 4.7,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 22.2,
+        "tax_op_pct": 23.0,
+        "other_op_in": 7586.4,
+        "other_op_ex": -751.4,
+        "inv_in": 0.0,
+        "other_non": 1637.7,
+        "tax_rev_pct": 7.1,
+        "net_income_mrial": 364996082.0
+      },
+      "bs": {
+        "ca": 118030.6,
+        "cl": 34449.9,
+        "current_ratio": 3.43,
+        "cash": 360.1,
+        "receivables": 99194.0,
+        "inventory": 12275.9,
+        "prepayments": 506.7,
+        "payables": 11239.4,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 374.7,
+        "tax_payable": 22177.5,
+        "short_inv": 5694.0,
+        "retained_earnings": 48956.1,
+        "capital": 65250.0,
+        "capital_mrial": 652500000.0,
+        "equity": 152661.7
+      },
+      "cf": {
+        "cfo": 4298.7,
+        "cfi": 3961.0,
+        "cff": -8100.4,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 8100.4
+      },
+      "products": {
+        "وکیوم باتوم": {
+          "sales_bt": 6330.4,
+          "cogs_bt": 5511.8,
+          "gp_bt": 818.6,
+          "margin": 12.9
+        },
+        "روغن خام و آیزوریسایکل": {
+          "sales_bt": 6093.2,
+          "cogs_bt": 5098.4,
+          "gp_bt": 994.8,
+          "margin": 16.3
+        },
+        "نفتای سبک و سنگین": {
+          "sales_bt": 901.1,
+          "cogs_bt": 758.6,
+          "gp_bt": 142.5,
+          "margin": 15.8
+        },
+        "سوخت جت سنگین(ATK)": {
+          "sales_bt": 8618.0,
+          "cogs_bt": 6221.6,
+          "gp_bt": 2396.4,
+          "margin": 27.8
+        },
+        "حلال": {
+          "sales_bt": 0.0,
+          "cogs_bt": 2.7,
+          "gp_bt": -2.7,
+          "margin": 0.0
+        },
+        "انواع بنزین موتور": {
+          "sales_bt": 27496.8,
+          "cogs_bt": 19434.3,
+          "gp_bt": 8062.5,
+          "margin": 29.3
+        },
+        "گاز مایع": {
+          "sales_bt": 2834.7,
+          "cogs_bt": 1938.1,
+          "gp_bt": 896.6,
+          "margin": 31.6
+        },
+        "نفت گاز نهایی": {
+          "sales_bt": 68217.5,
+          "cogs_bt": 47180.3,
+          "gp_bt": 21037.2,
+          "margin": 30.8
+        },
+        "نفت کوره و مالچ": {
+          "sales_bt": 25839.9,
+          "cogs_bt": 17185.3,
+          "gp_bt": 8654.7,
+          "margin": 33.5
+        },
+        "سوخت جت سبک( JP4)": {
+          "sales_bt": 260.7,
+          "cogs_bt": 167.6,
+          "gp_bt": 93.1,
+          "margin": 35.7
+        },
+        "گوگرد": {
+          "sales_bt": 620.1,
+          "cogs_bt": 415.4,
+          "gp_bt": 204.7,
+          "margin": 33.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 99352.3,
+        "dom_use_bt": 101580.0,
+        "dom_end_bt": 4463.3,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 131.2,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 2,
+        "dom_use_idx": 129.7,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 2,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1571056,
+      "pnl": {
+        "revenue": 145435.7,
+        "cogs": 118960.3,
+        "gross_profit": 26475.4,
+        "op_profit": 24912.3,
+        "net_income": 21154.2,
+        "sga": 2382.0,
+        "overhead": 5364.4,
+        "fin_cost": 0.0,
+        "pbt": 26144.6,
+        "tax": 4990.4,
+        "other_op": 819.0,
+        "non_op": 1232.3,
+        "other_net": 2051.3,
+        "gpm": 18.2,
+        "npm": 14.5,
+        "ovh_sga_pct": 5.3,
+        "sga_rev_pct": 1.6,
+        "sga_cogs_pct": 2.0,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 19.1,
+        "tax_op_pct": 20.0,
+        "other_op_in": 819.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 1232.3,
+        "tax_rev_pct": 3.4,
+        "net_income_mrial": 211542185.0
+      },
+      "bs": {
+        "ca": 141866.2,
+        "cl": 41745.8,
+        "current_ratio": 3.4,
+        "cash": 357.6,
+        "receivables": 104418.4,
+        "inventory": 30723.3,
+        "prepayments": 525.6,
+        "payables": 15406.0,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 372.7,
+        "tax_payable": 25646.5,
+        "short_inv": 5841.2,
+        "retained_earnings": 70110.4,
+        "capital": 65250.0,
+        "capital_mrial": 652500000.0,
+        "equity": 175006.7
+      },
+      "cf": {
+        "cfo": 4393.8,
+        "cfi": -4395.7,
+        "cff": -2.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 2.0
+      },
+      "products": {
+        "نفت کوره و مالچ": {
+          "sales_bt": 22697.1,
+          "cogs_bt": 17430.6,
+          "gp_bt": 5266.5,
+          "margin": 23.2
+        },
+        "نفت گاز نهایی": {
+          "sales_bt": 68316.0,
+          "cogs_bt": 55135.4,
+          "gp_bt": 13180.6,
+          "margin": 19.3
+        },
+        "گاز مایع": {
+          "sales_bt": 3494.1,
+          "cogs_bt": 2810.4,
+          "gp_bt": 683.7,
+          "margin": 19.6
+        },
+        "انواع بنزین موتور": {
+          "sales_bt": 28290.3,
+          "cogs_bt": 22892.3,
+          "gp_bt": 5397.9,
+          "margin": 19.1
+        },
+        "سوخت جت سنگین(ATK)": {
+          "sales_bt": 4451.8,
+          "cogs_bt": 3474.2,
+          "gp_bt": 977.6,
+          "margin": 22.0
+        },
+        "نفتای سبک و سنگین": {
+          "sales_bt": 1433.5,
+          "cogs_bt": 1395.8,
+          "gp_bt": 37.7,
+          "margin": 2.6
+        },
+        "روغن خام و آیزوریسایکل": {
+          "sales_bt": 8854.1,
+          "cogs_bt": 8182.0,
+          "gp_bt": 672.1,
+          "margin": 7.6
+        },
+        "وکیوم باتوم": {
+          "sales_bt": 6922.9,
+          "cogs_bt": 6848.1,
+          "gp_bt": 74.7,
+          "margin": 1.1
+        },
+        "نفت سفید": {
+          "sales_bt": 609.5,
+          "cogs_bt": 496.4,
+          "gp_bt": 113.1,
+          "margin": 18.6
+        },
+        "گوگرد": {
+          "sales_bt": 366.5,
+          "cogs_bt": 295.0,
+          "gp_bt": 71.4,
+          "margin": 19.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 131330.5,
+        "dom_use_bt": 124269.3,
+        "dom_end_bt": 11524.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 196.1,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 2,
+        "dom_use_idx": 190.7,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 2,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1650878,
+      "pnl": {
+        "revenue": 296281.0,
+        "cogs": 205011.5,
+        "gross_profit": 91269.5,
+        "op_profit": 89904.2,
+        "net_income": 75219.8,
+        "sga": 1864.9,
+        "overhead": 6907.9,
+        "fin_cost": 0.0,
+        "pbt": 93965.8,
+        "tax": 18746.0,
+        "other_op": 499.6,
+        "non_op": 4061.6,
+        "other_net": 4561.2,
+        "gpm": 30.8,
+        "npm": 25.4,
+        "ovh_sga_pct": 3.0,
+        "sga_rev_pct": 0.6,
+        "sga_cogs_pct": 0.9,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 19.9,
+        "tax_op_pct": 20.9,
+        "other_op_in": 1531.4,
+        "other_op_ex": -1031.9,
+        "inv_in": 0.0,
+        "other_non": 4061.6,
+        "tax_rev_pct": 6.3,
+        "net_income_mrial": 752198159.0
+      },
+      "bs": {
+        "ca": 228225.3,
+        "cl": 86224.3,
+        "current_ratio": 2.65,
+        "cash": 269.4,
+        "receivables": 175985.1,
+        "inventory": 41759.5,
+        "prepayments": 443.8,
+        "payables": 19205.2,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 26809.0,
+        "tax_payable": 39000.8,
+        "short_inv": 9767.4,
+        "retained_earnings": 75549.6,
+        "capital": 65250.0,
+        "capital_mrial": 652500000.0,
+        "equity": 219169.8
+      },
+      "cf": {
+        "cfo": 5899.9,
+        "cfi": -1237.8,
+        "cff": -4776.2,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 4794.6
+      },
+      "products": {
+        "نفتای سبک و سنگین": {
+          "sales_bt": 373.3,
+          "cogs_bt": 300.6,
+          "gp_bt": 72.7,
+          "margin": 19.5
+        },
+        "نفت گاز نهایی": {
+          "sales_bt": 142046.6,
+          "cogs_bt": 98063.7,
+          "gp_bt": 43982.9,
+          "margin": 31.0
+        },
+        "سوخت جت سنگین(ATK)": {
+          "sales_bt": 23962.0,
+          "cogs_bt": 15944.9,
+          "gp_bt": 8017.2,
+          "margin": 33.5
+        },
+        "روغن خام و آیزوریسایکل": {
+          "sales_bt": 13402.1,
+          "cogs_bt": 9476.6,
+          "gp_bt": 3925.5,
+          "margin": 29.3
+        },
+        "نفت کوره و مالچ": {
+          "sales_bt": 40415.9,
+          "cogs_bt": 26880.7,
+          "gp_bt": 13535.2,
+          "margin": 33.5
+        },
+        "گاز مایع": {
+          "sales_bt": 4300.5,
+          "cogs_bt": 2813.4,
+          "gp_bt": 1487.1,
+          "margin": 34.6
+        },
+        "وکیوم باتوم": {
+          "sales_bt": 10366.5,
+          "cogs_bt": 9431.9,
+          "gp_bt": 934.5,
+          "margin": 9.0
+        },
+        "حلال": {
+          "sales_bt": 266.2,
+          "cogs_bt": 206.5,
+          "gp_bt": 59.6,
+          "margin": 22.4
+        },
+        "گوگرد": {
+          "sales_bt": 864.2,
+          "cogs_bt": 650.3,
+          "gp_bt": 213.9,
+          "margin": 24.8
+        },
+        "نفت سفید": {
+          "sales_bt": 3333.1,
+          "cogs_bt": 2284.1,
+          "gp_bt": 1049.0,
+          "margin": 31.5
+        },
+        "انواع بنزین موتور": {
+          "sales_bt": 56950.6,
+          "cogs_bt": 38958.7,
+          "gp_bt": 17991.9,
+          "margin": 31.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 210174.3,
+        "dom_use_bt": 206865.4,
+        "dom_end_bt": 14833.3,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 266.9,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 264.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "نفتای سبک و سنگین": {
+        "sales_bt": 9910.9,
+        "cogs_bt": null,
+        "gp_bt": 1932.6,
+        "margin": 19.5,
+        "gp_is_projected": true
+      },
+      "نفت گاز نهایی": {
+        "sales_bt": 128526.5,
+        "cogs_bt": null,
+        "gp_bt": 39843.2,
+        "margin": 31.0,
+        "gp_is_projected": true
+      },
+      "سوخت جت سنگین(ATK)": {
+        "sales_bt": 17035.1,
+        "cogs_bt": null,
+        "gp_bt": 5706.8,
+        "margin": 33.5,
+        "gp_is_projected": true
+      },
+      "روغن خام و آیزوریسایکل": {
+        "sales_bt": 20410.5,
+        "cogs_bt": null,
+        "gp_bt": 5980.3,
+        "margin": 29.3,
+        "gp_is_projected": true
+      },
+      "نفت کوره و مالچ": {
+        "sales_bt": 44833.9,
+        "cogs_bt": null,
+        "gp_bt": 15019.4,
+        "margin": 33.5,
+        "gp_is_projected": true
+      },
+      "سوخت جت سبک( JP4)": {
+        "sales_bt": 216.7,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "گاز مایع": {
+        "sales_bt": 3923.3,
+        "cogs_bt": null,
+        "gp_bt": 1357.5,
+        "margin": 34.6,
+        "gp_is_projected": true
+      },
+      "وکیوم باتوم": {
+        "sales_bt": 22082.4,
+        "cogs_bt": null,
+        "gp_bt": 1987.4,
+        "margin": 9.0,
+        "gp_is_projected": true
+      },
+      "حلال": {
+        "sales_bt": 103.2,
+        "cogs_bt": null,
+        "gp_bt": 23.1,
+        "margin": 22.4,
+        "gp_is_projected": true
+      },
+      "گوگرد": {
+        "sales_bt": 1958.7,
+        "cogs_bt": null,
+        "gp_bt": 485.8,
+        "margin": 24.8,
+        "gp_is_projected": true
+      },
+      "نفت سفید": {
+        "sales_bt": 1582.3,
+        "cogs_bt": null,
+        "gp_bt": 498.4,
+        "margin": 31.5,
+        "gp_is_projected": true
+      },
+      "انواع بنزین موتور": {
+        "sales_bt": 42582.7,
+        "cogs_bt": null,
+        "gp_bt": 13456.1,
+        "margin": 31.6,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 647.0,
+      "dps": 260.0,
+      "pct": 40.2,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1404,
+      "fy_end": "",
+      "eps": 447.0,
+      "dps": 190.0,
+      "pct": 42.5,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": [],
+  "live_valuation": {
+    "ts": 1798824599,
+    "sym": "شتران",
+    "p_last": 8460,
+    "p_close": 8460,
+    "mcap_bt": 552015.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": []
+  }
+}
