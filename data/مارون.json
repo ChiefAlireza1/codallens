@@ -1,0 +1,1508 @@
+{
+  "symbol": "مارون",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 57530.0,
+  "eps_old": 4403,
+  "eps_new": 4706,
+  "pe_old": 13.1,
+  "pe_new": 12.2,
+  "product_names": [
+    "اتیلن",
+    "پلی اتیلن سنگین",
+    "پلی پروپیلن",
+    "منو اتیلن گلایکول",
+    "DPG",
+    "دی اتیلن گلایکول",
+    "+C3",
+    "پروپیلن",
+    "C02",
+    "پلی اتیلن گلایکول",
+    "تری اتیلن گلایکول",
+    "هیدروژن",
+    "CFO"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1444652,
+      "pnl": {
+        "revenue": 21271.9,
+        "cogs": 15849.9,
+        "gross_profit": 5422.0,
+        "op_profit": 4691.5,
+        "net_income": 3999.4,
+        "sga": 1307.9,
+        "overhead": 5599.4,
+        "fin_cost": 608.8,
+        "pbt": 5081.6,
+        "tax": 1082.2,
+        "other_op": 577.5,
+        "non_op": 998.8,
+        "other_net": 1576.3,
+        "gpm": 25.5,
+        "npm": 18.8,
+        "ovh_sga_pct": 32.5,
+        "sga_rev_pct": 6.1,
+        "sga_cogs_pct": 8.3,
+        "fin_rev_pct": 2.9,
+        "fin_op_pct": 13.0,
+        "tax_eff_pct": 21.3,
+        "tax_op_pct": 26.5,
+        "other_op_in": 442.6,
+        "other_op_ex": 134.9,
+        "inv_in": 0.0,
+        "other_non": 998.8,
+        "tax_rev_pct": 5.1,
+        "net_income_mrial": 39994004.0
+      },
+      "bs": {
+        "ca": 40501.6,
+        "cl": 71469.8,
+        "current_ratio": 0.57,
+        "cash": 3146.5,
+        "receivables": 20515.2,
+        "inventory": 6650.9,
+        "prepayments": 7171.4,
+        "payables": 42759.8,
+        "loans": 13841.6,
+        "st_loans": 13841.6,
+        "lt_loans": 0.0,
+        "div_payable": 6631.6,
+        "tax_payable": 2305.0,
+        "short_inv": 3017.7,
+        "retained_earnings": 14404.1,
+        "capital": 2300.0,
+        "capital_mrial": 23000000.0,
+        "equity": 16896.5
+      },
+      "cf": {
+        "cfo": -2050.6,
+        "cfi": -2722.3,
+        "cff": 5656.0,
+        "loan_in": 5300.0,
+        "loan_out": 1056.0,
+        "loan_net": 4244.0,
+        "loan_int": 654.0,
+        "div_paid": 46.0
+      },
+      "products": {
+        "دی اتیلن گلایکول": {
+          "sales_bt": 341.1,
+          "cogs_bt": 249.8,
+          "gp_bt": 91.3,
+          "margin": 26.8
+        },
+        "C02": {
+          "sales_bt": 44.0,
+          "cogs_bt": 22.0,
+          "gp_bt": 22.0,
+          "margin": 50.0
+        },
+        "پروپیلن": {
+          "sales_bt": 41.9,
+          "cogs_bt": 42.4,
+          "gp_bt": -0.6,
+          "margin": -1.3
+        },
+        "اتیلن": {
+          "sales_bt": 5295.9,
+          "cogs_bt": 4892.0,
+          "gp_bt": 403.9,
+          "margin": 7.6
+        },
+        "DPG": {
+          "sales_bt": 469.2,
+          "cogs_bt": 304.5,
+          "gp_bt": 164.7,
+          "margin": 35.1
+        },
+        "+C3": {
+          "sales_bt": 1236.9,
+          "cogs_bt": 628.0,
+          "gp_bt": 608.9,
+          "margin": 49.2
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 5352.5,
+          "cogs_bt": 3993.6,
+          "gp_bt": 1358.8,
+          "margin": 25.4
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 4709.6,
+          "cogs_bt": 2973.5,
+          "gp_bt": 1736.1,
+          "margin": 36.9
+        },
+        "منو اتیلن گلایکول": {
+          "sales_bt": 3743.8,
+          "cogs_bt": 2716.1,
+          "gp_bt": 1027.7,
+          "margin": 27.5
+        },
+        "CFO": {
+          "sales_bt": 0.8,
+          "cogs_bt": 0.3,
+          "gp_bt": 0.4,
+          "margin": 56.8
+        },
+        "تری اتیلن گلایکول": {
+          "sales_bt": 17.3,
+          "cogs_bt": 14.0,
+          "gp_bt": 3.3,
+          "margin": 19.0
+        },
+        "پلی اتیلن گلایکول": {
+          "sales_bt": 15.8,
+          "cogs_bt": 12.5,
+          "gp_bt": 3.3,
+          "margin": 20.8
+        },
+        "هیدروژن": {
+          "sales_bt": 3.3,
+          "cogs_bt": 1.1,
+          "gp_bt": 2.2,
+          "margin": 66.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 9308.7,
+        "dom_use_bt": 9299.0,
+        "dom_end_bt": 53.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.1,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 5,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 63.77,
+          "rial_bt": 4466.3,
+          "rate_kt": 70.0
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 11.46,
+          "rial_bt": 847.5,
+          "rate_kt": 74.0
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 7.29,
+          "rial_bt": 644.0,
+          "rate_kt": 88.3
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.26,
+          "rial_bt": 110.1,
+          "rate_kt": 87.7
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 54.68,
+          "rial_bt": 1046.1,
+          "rate_kt": 19.1
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1470052,
+      "pnl": {
+        "revenue": 0.0,
+        "cogs": 0.0,
+        "gross_profit": 0.0,
+        "op_profit": 0.0,
+        "net_income": 0.0,
+        "sga": -1508.4,
+        "overhead": -9006.7,
+        "fin_cost": 0.0,
+        "pbt": 0.0,
+        "tax": 0.0,
+        "other_op": 0.0,
+        "non_op": 0.0,
+        "other_net": 0.0,
+        "gpm": 0.0,
+        "npm": 0.0,
+        "ovh_sga_pct": 0.0,
+        "sga_rev_pct": 0.0,
+        "sga_cogs_pct": 0.0,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 0.0,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": 0.0
+      },
+      "bs": {
+        "ca": 0.0,
+        "cl": 0.0,
+        "current_ratio": 0.0,
+        "cash": 0.0,
+        "receivables": 0.0,
+        "inventory": 0.0,
+        "prepayments": 0.0,
+        "payables": 0.0,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 0.0,
+        "short_inv": 0.0,
+        "retained_earnings": 0.0,
+        "capital": 0.0,
+        "capital_mrial": 0.0,
+        "equity": 0.0
+      },
+      "cf": {
+        "cfo": 0.0,
+        "cfi": 0.0,
+        "cff": 0.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {},
+      "materials": {
+        "dom_buy_bt": 0.0,
+        "dom_use_bt": 0.0,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1577845,
+      "pnl": {
+        "revenue": 88331.6,
+        "cogs": 66732.1,
+        "gross_profit": 21599.5,
+        "op_profit": 25889.3,
+        "net_income": 22705.4,
+        "sga": 4257.6,
+        "overhead": 23480.7,
+        "fin_cost": 4104.7,
+        "pbt": 28821.4,
+        "tax": 6116.0,
+        "other_op": 8547.5,
+        "non_op": 7036.8,
+        "other_net": 15584.3,
+        "gpm": 24.5,
+        "npm": 25.7,
+        "ovh_sga_pct": 31.4,
+        "sga_rev_pct": 4.8,
+        "sga_cogs_pct": 6.4,
+        "fin_rev_pct": 4.6,
+        "fin_op_pct": 15.9,
+        "tax_eff_pct": 21.2,
+        "tax_op_pct": 28.1,
+        "other_op_in": 9036.1,
+        "other_op_ex": -488.6,
+        "inv_in": 0.0,
+        "other_non": 7036.8,
+        "tax_rev_pct": 6.9,
+        "net_income_mrial": 227053719.0
+      },
+      "bs": {
+        "ca": 49764.9,
+        "cl": 77814.4,
+        "current_ratio": 0.64,
+        "cash": 5152.2,
+        "receivables": 26996.7,
+        "inventory": 10296.3,
+        "prepayments": 5014.3,
+        "payables": 34926.8,
+        "loans": 26717.5,
+        "st_loans": 26717.5,
+        "lt_loans": 0.0,
+        "div_payable": 3049.4,
+        "tax_payable": 5697.1,
+        "short_inv": 2305.4,
+        "retained_earnings": 31298.9,
+        "capital": 2300.0,
+        "capital_mrial": 23000000.0,
+        "equity": 33772.7
+      },
+      "cf": {
+        "cfo": 24792.4,
+        "cfi": -10399.8,
+        "cff": -12337.6,
+        "loan_in": 21200.0,
+        "loan_out": 25888.6,
+        "loan_net": -4688.6,
+        "loan_int": 3926.3,
+        "div_paid": 3722.7
+      },
+      "products": {
+        "تری اتیلن گلایکول": {
+          "sales_bt": 85.1,
+          "cogs_bt": 83.0,
+          "gp_bt": 2.1,
+          "margin": 2.5
+        },
+        "اتیلن": {
+          "sales_bt": 22135.2,
+          "cogs_bt": 21037.0,
+          "gp_bt": 1098.2,
+          "margin": 5.0
+        },
+        "پروپیلن": {
+          "sales_bt": 220.0,
+          "cogs_bt": 176.8,
+          "gp_bt": 43.2,
+          "margin": 19.6
+        },
+        "C02": {
+          "sales_bt": 291.0,
+          "cogs_bt": 192.6,
+          "gp_bt": 98.4,
+          "margin": 33.8
+        },
+        "CFO": {
+          "sales_bt": 2.7,
+          "cogs_bt": 1.3,
+          "gp_bt": 1.4,
+          "margin": 53.0
+        },
+        "DPG": {
+          "sales_bt": 1781.6,
+          "cogs_bt": 1447.4,
+          "gp_bt": 334.2,
+          "margin": 18.8
+        },
+        "دی اتیلن گلایکول": {
+          "sales_bt": 1249.9,
+          "cogs_bt": 1373.5,
+          "gp_bt": -123.6,
+          "margin": -9.9
+        },
+        "پلی اتیلن گلایکول": {
+          "sales_bt": 58.9,
+          "cogs_bt": 62.9,
+          "gp_bt": -4.1,
+          "margin": -6.9
+        },
+        "+C3": {
+          "sales_bt": 5477.3,
+          "cogs_bt": 3069.4,
+          "gp_bt": 2407.8,
+          "margin": 44.0
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 22356.8,
+          "cogs_bt": 16325.7,
+          "gp_bt": 6031.1,
+          "margin": 27.0
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 21754.6,
+          "cogs_bt": 11931.8,
+          "gp_bt": 9822.8,
+          "margin": 45.2
+        },
+        "منو اتیلن گلایکول": {
+          "sales_bt": 12903.2,
+          "cogs_bt": 11006.7,
+          "gp_bt": 1896.5,
+          "margin": 14.7
+        },
+        "هیدروژن": {
+          "sales_bt": 15.5,
+          "cogs_bt": 23.9,
+          "gp_bt": -8.5,
+          "margin": -54.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 43345.9,
+        "dom_use_bt": 43335.5,
+        "dom_end_bt": 53.7,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 128.8,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 6,
+        "dom_use_idx": 128.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 6,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 169.1,
+          "rial_bt": 14373.4,
+          "rate_kt": 85.0
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 195.67,
+          "rial_bt": 28764.1,
+          "rate_kt": 147.0
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 17.21,
+          "rial_bt": 1682.7,
+          "rate_kt": 97.8
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 61.76,
+          "rial_bt": 6037.5,
+          "rate_kt": 97.7
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 5.1,
+          "rial_bt": 118.2,
+          "rate_kt": 23.2
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 246.5,
+          "rial_bt": 9873.6,
+          "rate_kt": 40.1
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1567953,
+      "pnl": {
+        "revenue": 17638.2,
+        "cogs": 12943.2,
+        "gross_profit": 4695.1,
+        "op_profit": 3553.5,
+        "net_income": 1914.6,
+        "sga": 612.6,
+        "overhead": 6367.8,
+        "fin_cost": 1765.9,
+        "pbt": 2314.8,
+        "tax": 400.2,
+        "other_op": -529.0,
+        "non_op": 527.2,
+        "other_net": -1.7,
+        "gpm": 26.6,
+        "npm": 10.9,
+        "ovh_sga_pct": 39.6,
+        "sga_rev_pct": 3.5,
+        "sga_cogs_pct": 4.7,
+        "fin_rev_pct": 10.0,
+        "fin_op_pct": 49.7,
+        "tax_eff_pct": 17.3,
+        "tax_op_pct": 22.4,
+        "other_op_in": 150.1,
+        "other_op_ex": -679.1,
+        "inv_in": 0.0,
+        "other_non": 527.2,
+        "tax_rev_pct": 2.3,
+        "net_income_mrial": 19146252.0
+      },
+      "bs": {
+        "ca": 59330.2,
+        "cl": 86979.0,
+        "current_ratio": 0.68,
+        "cash": 9240.3,
+        "receivables": 24057.5,
+        "inventory": 13102.4,
+        "prepayments": 5250.8,
+        "payables": 32190.5,
+        "loans": 38863.0,
+        "st_loans": 38863.0,
+        "lt_loans": 0.0,
+        "div_payable": 2578.2,
+        "tax_payable": 4163.1,
+        "short_inv": 7679.2,
+        "retained_earnings": 32152.2,
+        "capital": 2300.0,
+        "capital_mrial": 23000000.0,
+        "equity": 34625.9
+      },
+      "cf": {
+        "cfo": 20574.9,
+        "cfi": -9645.3,
+        "cff": -6891.6,
+        "loan_in": 6300.0,
+        "loan_out": 11510.9,
+        "loan_net": -5210.9,
+        "loan_int": 1209.5,
+        "div_paid": 471.2
+      },
+      "products": {
+        "اتیلن": {
+          "sales_bt": 4071.6,
+          "cogs_bt": 4395.3,
+          "gp_bt": -323.7,
+          "margin": -8.0
+        },
+        "CFO": {
+          "sales_bt": 0.4,
+          "cogs_bt": 0.2,
+          "gp_bt": 0.2,
+          "margin": 56.6
+        },
+        "پروپیلن": {
+          "sales_bt": 78.2,
+          "cogs_bt": 63.0,
+          "gp_bt": 15.3,
+          "margin": 19.5
+        },
+        "C02": {
+          "sales_bt": 11.9,
+          "cogs_bt": 14.0,
+          "gp_bt": -2.1,
+          "margin": -17.6
+        },
+        "DPG": {
+          "sales_bt": 329.7,
+          "cogs_bt": 258.1,
+          "gp_bt": 71.7,
+          "margin": 21.7
+        },
+        "دی اتیلن گلایکول": {
+          "sales_bt": 228.1,
+          "cogs_bt": 195.2,
+          "gp_bt": 32.9,
+          "margin": 14.4
+        },
+        "پلی اتیلن گلایکول": {
+          "sales_bt": 4.5,
+          "cogs_bt": 7.0,
+          "gp_bt": -2.5,
+          "margin": -54.7
+        },
+        "+C3": {
+          "sales_bt": 432.0,
+          "cogs_bt": 236.3,
+          "gp_bt": 195.7,
+          "margin": 45.3
+        },
+        "هیدروژن": {
+          "sales_bt": 3.3,
+          "cogs_bt": 5.7,
+          "gp_bt": -2.3,
+          "margin": -70.1
+        },
+        "منو اتیلن گلایکول": {
+          "sales_bt": 939.6,
+          "cogs_bt": 966.4,
+          "gp_bt": -26.8,
+          "margin": -2.9
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 5421.4,
+          "cogs_bt": 3778.2,
+          "gp_bt": 1643.1,
+          "margin": 30.3
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 6112.7,
+          "cogs_bt": 3015.1,
+          "gp_bt": 3097.5,
+          "margin": 50.7
+        },
+        "تری اتیلن گلایکول": {
+          "sales_bt": 4.8,
+          "cogs_bt": 8.7,
+          "gp_bt": -3.9,
+          "margin": -81.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 9896.0,
+        "dom_use_bt": 9886.4,
+        "dom_end_bt": 63.3,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 221.9,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 221.7,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 4,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 67.46,
+          "rial_bt": 2702.0,
+          "rate_kt": 40.1
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 16.06,
+          "rial_bt": 2249.0,
+          "rate_kt": 140.0
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 13.65,
+          "rial_bt": 1910.9,
+          "rate_kt": 140.0
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 3.28,
+          "rial_bt": 528.2,
+          "rate_kt": 161.0
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 12.42,
+          "rial_bt": 2000.3,
+          "rate_kt": 161.0
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 16.06,
+          "rial_bt": 8253.7,
+          "rate_kt": 513.8
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1648137,
+      "pnl": {
+        "revenue": 43241.9,
+        "cogs": 34419.3,
+        "gross_profit": 8822.7,
+        "op_profit": 8226.8,
+        "net_income": 5969.2,
+        "sga": 1527.5,
+        "overhead": 9974.4,
+        "fin_cost": 3374.3,
+        "pbt": 8227.9,
+        "tax": 2258.6,
+        "other_op": 931.7,
+        "non_op": 3375.4,
+        "other_net": 4307.0,
+        "gpm": 20.4,
+        "npm": 13.8,
+        "ovh_sga_pct": 26.6,
+        "sga_rev_pct": 3.5,
+        "sga_cogs_pct": 4.4,
+        "fin_rev_pct": 7.8,
+        "fin_op_pct": 41.0,
+        "tax_eff_pct": 27.5,
+        "tax_op_pct": 46.5,
+        "other_op_in": 2500.8,
+        "other_op_ex": -1569.1,
+        "inv_in": 0.0,
+        "other_non": 3375.4,
+        "tax_rev_pct": 5.2,
+        "net_income_mrial": 59692303.0
+      },
+      "bs": {
+        "ca": 69862.0,
+        "cl": 113505.4,
+        "current_ratio": 0.62,
+        "cash": 10640.1,
+        "receivables": 35013.0,
+        "inventory": 15353.0,
+        "prepayments": 3826.1,
+        "payables": 57262.2,
+        "loans": 26475.4,
+        "st_loans": 26475.4,
+        "lt_loans": 0.0,
+        "div_payable": 9861.2,
+        "tax_payable": 6643.2,
+        "short_inv": 5029.9,
+        "retained_earnings": 24976.9,
+        "capital": 6500.0,
+        "capital_mrial": 65000000.0,
+        "equity": 31680.3
+      },
+      "cf": {
+        "cfo": 13878.3,
+        "cfi": 566.7,
+        "cff": -13003.9,
+        "loan_in": 3530.0,
+        "loan_out": 9960.3,
+        "loan_net": -6430.3,
+        "loan_int": 3905.0,
+        "div_paid": 2668.6
+      },
+      "products": {
+        "پروپیلن": {
+          "sales_bt": 85.4,
+          "cogs_bt": 76.0,
+          "gp_bt": 9.5,
+          "margin": 11.1
+        },
+        "+C3": {
+          "sales_bt": 724.8,
+          "cogs_bt": 617.8,
+          "gp_bt": 107.1,
+          "margin": 14.8
+        },
+        "پلی اتیلن سنگین": {
+          "sales_bt": 11834.4,
+          "cogs_bt": 9838.7,
+          "gp_bt": 1995.7,
+          "margin": 16.9
+        },
+        "تری اتیلن گلایکول": {
+          "sales_bt": 24.4,
+          "cogs_bt": 14.9,
+          "gp_bt": 9.5,
+          "margin": 38.9
+        },
+        "اتیلن": {
+          "sales_bt": 12543.4,
+          "cogs_bt": 11992.0,
+          "gp_bt": 551.4,
+          "margin": 4.4
+        },
+        "C02": {
+          "sales_bt": 51.1,
+          "cogs_bt": 40.3,
+          "gp_bt": 10.8,
+          "margin": 21.1
+        },
+        "CFO": {
+          "sales_bt": 1.5,
+          "cogs_bt": 0.7,
+          "gp_bt": 0.9,
+          "margin": 57.3
+        },
+        "منو اتیلن گلایکول": {
+          "sales_bt": 4933.9,
+          "cogs_bt": 3772.6,
+          "gp_bt": 1161.3,
+          "margin": 23.5
+        },
+        "هیدروژن": {
+          "sales_bt": 18.3,
+          "cogs_bt": 32.5,
+          "gp_bt": -14.2,
+          "margin": -77.6
+        },
+        "دی اتیلن گلایکول": {
+          "sales_bt": 916.3,
+          "cogs_bt": 668.8,
+          "gp_bt": 247.5,
+          "margin": 27.0
+        },
+        "DPG": {
+          "sales_bt": 1197.6,
+          "cogs_bt": 817.6,
+          "gp_bt": 380.0,
+          "margin": 31.7
+        },
+        "پلی اتیلن گلایکول": {
+          "sales_bt": 37.6,
+          "cogs_bt": 40.6,
+          "gp_bt": -3.1,
+          "margin": -8.1
+        },
+        "پلی پروپیلن": {
+          "sales_bt": 10873.3,
+          "cogs_bt": 6506.9,
+          "gp_bt": 4366.4,
+          "margin": 40.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 26693.7,
+        "dom_use_bt": 26635.0,
+        "dom_end_bt": 122.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 345.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 5,
+        "dom_use_idx": 344.9,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 35.3,
+          "rial_bt": 2478.1,
+          "rate_kt": 70.2
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 65.93,
+          "rial_bt": 12811.4,
+          "rate_kt": 194.3
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 10.0,
+          "rial_bt": 769.7,
+          "rate_kt": 77.0
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 26.07,
+          "rial_bt": 1762.9,
+          "rate_kt": 67.6
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 58.65,
+          "rial_bt": -6523.2,
+          "rate_kt": -111.2
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 22.39,
+      "rial_bt": 1128.6,
+      "rate_kt": 50.4
+    },
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 26.0,
+      "rial_bt": 4810.0,
+      "rate_kt": 185.0
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 50.38,
+      "rial_bt": 9320.3,
+      "rate_kt": 185.0
+    },
+    "in_یورو": {
+      "curr": "یورو",
+      "type": "in",
+      "fx_m": 16.96,
+      "rial_bt": 3607.5,
+      "rate_kt": 212.7
+    },
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 27.6,
+      "rial_bt": 5871.9,
+      "rate_kt": 212.8
+    },
+    "in_درهم": {
+      "curr": "درهم",
+      "type": "in",
+      "fx_m": 71.56,
+      "rial_bt": 3607.5,
+      "rate_kt": 50.4
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "پروپیلن": {
+        "sales_bt": 110.2,
+        "cogs_bt": null,
+        "gp_bt": 12.2,
+        "margin": 11.1,
+        "gp_is_projected": true
+      },
+      "+C3": {
+        "sales_bt": 693.0,
+        "cogs_bt": null,
+        "gp_bt": 102.6,
+        "margin": 14.8,
+        "gp_is_projected": true
+      },
+      "پلی اتیلن سنگین": {
+        "sales_bt": 10867.0,
+        "cogs_bt": null,
+        "gp_bt": 1836.5,
+        "margin": 16.9,
+        "gp_is_projected": true
+      },
+      "تری اتیلن گلایکول": {
+        "sales_bt": 37.0,
+        "cogs_bt": null,
+        "gp_bt": 14.4,
+        "margin": 38.9,
+        "gp_is_projected": true
+      },
+      "اتیلن": {
+        "sales_bt": 9582.4,
+        "cogs_bt": null,
+        "gp_bt": 421.6,
+        "margin": 4.4,
+        "gp_is_projected": true
+      },
+      "C02": {
+        "sales_bt": 83.7,
+        "cogs_bt": null,
+        "gp_bt": 17.7,
+        "margin": 21.1,
+        "gp_is_projected": true
+      },
+      "CFO": {
+        "sales_bt": 5.7,
+        "cogs_bt": null,
+        "gp_bt": 3.3,
+        "margin": 57.3,
+        "gp_is_projected": true
+      },
+      "منو اتیلن گلایکول": {
+        "sales_bt": 4596.3,
+        "cogs_bt": null,
+        "gp_bt": 1080.1,
+        "margin": 23.5,
+        "gp_is_projected": true
+      },
+      "دی اتیلن گلایکول": {
+        "sales_bt": 567.7,
+        "cogs_bt": null,
+        "gp_bt": 153.3,
+        "margin": 27.0,
+        "gp_is_projected": true
+      },
+      "DPG": {
+        "sales_bt": 693.0,
+        "cogs_bt": null,
+        "gp_bt": 219.7,
+        "margin": 31.7,
+        "gp_is_projected": true
+      },
+      "پلی اتیلن گلایکول": {
+        "sales_bt": 23.2,
+        "cogs_bt": null,
+        "gp_bt": -1.9,
+        "margin": -8.1,
+        "gp_is_projected": true
+      },
+      "پلی پروپیلن": {
+        "sales_bt": 10567.2,
+        "cogs_bt": null,
+        "gp_bt": 4248.0,
+        "margin": 40.2,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 13642.0,
+      "dps": 9000.0,
+      "pct": 66.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 11388.0,
+      "dps": 7500.0,
+      "pct": 65.9,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 17813.0,
+      "dps": 8375.0,
+      "pct": 47.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "",
+      "eps": 9872.0,
+      "dps": 4350.0,
+      "pct": 44.1,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "پترو شیمی لاله",
+      "ownership": 64.0,
+      "cost_bt": 66.8,
+      "income_bt": 5070.2,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 5070.2,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "آمیزه های پویا پلیمری مارون",
+      "ownership": 95.0,
+      "cost_bt": 414.0,
+      "income_bt": 30.6,
+      "curr_income_bt": 30.6,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "صنایع پتروشیمی ابن سینا همدان",
+      "ownership": 21.0,
+      "cost_bt": 710.7,
+      "income_bt": 19.6,
+      "curr_income_bt": 19.6,
+      "prev_income_bt": 18.8,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "نگین بنادر ایرانیان",
+      "ownership": 98.0,
+      "cost_bt": 245.0,
+      "income_bt": 6.8,
+      "curr_income_bt": 6.8,
+      "prev_income_bt": 9.9,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "پتروشیمی پترو ناد آسیا",
+      "ownership": 44.0,
+      "cost_bt": 3498.0,
+      "income_bt": 5.9,
+      "curr_income_bt": 5.9,
+      "prev_income_bt": 4.4,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "افق سپهر مارون",
+      "ownership": 98.0,
+      "cost_bt": 0.0,
+      "income_bt": 1.8,
+      "curr_income_bt": 1.8,
+      "prev_income_bt": 1.6,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "تینا تدبیر مارون",
+      "ownership": 98.0,
+      "cost_bt": 0.0,
+      "income_bt": 1.8,
+      "curr_income_bt": 1.8,
+      "prev_income_bt": 1.6,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "فنی مهندسی کوثر صنعت پارسیان",
+      "ownership": 51.0,
+      "cost_bt": 8180.9,
+      "income_bt": 1.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 1.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "صنایع تکمیلی مارون",
+      "ownership": 100.0,
+      "cost_bt": 50.0,
+      "income_bt": 0.5,
+      "curr_income_bt": 0.5,
+      "prev_income_bt": 0.5,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "پتروشیمی کاوش گستر اروند",
+      "ownership": 83.0,
+      "cost_bt": 41.5,
+      "income_bt": 0.2,
+      "curr_income_bt": 0.2,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "صدرا شیمی خوزستان",
+      "ownership": 5.0,
+      "cost_bt": 51.4,
+      "income_bt": 0.1,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.1,
+      "sub_fy_end": "1404/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "پتروشیمی بوشهر",
+      "ownership": 40.0,
+      "cost_bt": 15661.8,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "پتروشیمی سلمان فارسی",
+      "ownership": 34.0,
+      "cost_bt": 2400.7,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "پتروشیمی ایلام",
+      "ownership": 7.0,
+      "cost_bt": 250.3,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "پویا صنعت سبز مارون",
+      "ownership": 96.0,
+      "cost_bt": 2.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798841914,
+    "sym": "مارون",
+    "p_last": 55550,
+    "p_close": 57530,
+    "mcap_bt": 361075.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "پترو شیمی لاله",
+        "ownership": 64.0,
+        "income_bt": 5070.2,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "آمیزه های پویا پلیمری مارون",
+        "ownership": 95.0,
+        "income_bt": 30.6,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "صنایع پتروشیمی ابن سینا همدان",
+        "ownership": 21.0,
+        "income_bt": 19.6,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "نگین بنادر ایرانیان",
+        "ownership": 98.0,
+        "income_bt": 6.8,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "پتروشیمی پترو ناد آسیا",
+        "ownership": 44.0,
+        "income_bt": 5.9,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "افق سپهر مارون",
+        "ownership": 98.0,
+        "income_bt": 1.8,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "تینا تدبیر مارون",
+        "ownership": 98.0,
+        "income_bt": 1.8,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "فنی مهندسی کوثر صنعت پارسیان",
+        "ownership": 51.0,
+        "income_bt": 1.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "صنایع تکمیلی مارون",
+        "ownership": 100.0,
+        "income_bt": 0.5,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "پتروشیمی کاوش گستر اروند",
+        "ownership": 83.0,
+        "income_bt": 0.2,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "صدرا شیمی خوزستان",
+        "ownership": 5.0,
+        "income_bt": 0.1,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "پتروشیمی بوشهر",
+        "ownership": 40.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "پتروشیمی سلمان فارسی",
+        "ownership": 34.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "پتروشیمی ایلام",
+        "ownership": 7.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "پویا صنعت سبز مارون",
+        "ownership": 96.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
