@@ -765,7 +765,7 @@ table { max-width: 100%; }
     <button class="tab-btn" onclick="openTab('bs', this)">🏦 ترازنامه، وام و نقد</button>
     <button class="tab-btn" onclick="openTab('fx', this)">💱 ارز و زیرمجموعه</button>
     <button class="tab-btn" onclick="openTab('ai', this)">🧠 تحلیل جامع AI</button>
-    <button class="tab-btn" onclick="openTab('myai', this)">📝 گزارش اختصاصی من</button>
+    <button class="tab-btn" onclick="openTab('myai', this)">📝 گزارش‌های اختصاصی</button>
   </div>
 
   <!-- TAB 1: P&L -->
@@ -1078,8 +1078,8 @@ table { max-width: 100%; }
   <section id="tab-myai" class="panel">
     <div class="ai-hero">
       <div>
-        <h2 class="ai-hero-title">📝 گزارش تحلیلی اختصاصی من</h2>
-        <p class="ai-hero-sub">هر گزارشی که با هوش مصنوعی خودت می‌گیری، اینجا بارگذاری و برای مراجعات بعدی ذخیره می‌شود.</p>
+        <h2 class="ai-hero-title">📝 گزارش‌های تحلیلی اختصاصی</h2>
+        <p class="ai-hero-sub">تحلیل‌های اختصاصی تیم و نویسندگان تاییدشده؛ در صورت وجود چند گزارش، از نوار زیر انتخاب کنید.</p>
       </div>
       <div class="ai-actions">
         <button class="admin-only ai-btn-neon" onclick="toggleMyAiEditor()">➕ بارگذاری / ویرایش گزارش</button>
@@ -1092,6 +1092,7 @@ table { max-width: 100%; }
         <button class="admin-only ai-btn-sec" onclick="clearMyAiReport()">🗑 پاک کردن</button>
       </div>
     </div>
+    <div id="myAiSelector" class="chips" style="display:none;margin-bottom:12px;"></div>
     <div id="myAiBody"><div class="ai-empty">هنوز گزارش اختصاصی برای این نماد بارگذاری نشده است.</div></div>
   </section>
 
@@ -2758,25 +2759,64 @@ function toggleMyAiEditor() {
   if (!ed) return;
   ed.style.display = (ed.style.display === 'none' || !ed.style.display) ? 'block' : 'none';
 }
-async function loadMyAiReport(sym) {
+let MY_AI_REPORTS = [];
+let MY_AI_ACTIVE_IDX = 0;
+
+function renderSelectedMyAi(idx) {
   const body = document.getElementById('myAiBody');
-  const inp = document.getElementById('myAiInput');
+  const sel = document.getElementById('myAiSelector');
   if (!body) return;
-  let md = '';
+  if (!MY_AI_REPORTS.length) {
+    if (sel) sel.style.display = 'none';
+    const sym = (DATA && DATA.symbol) || '';
+    body.innerHTML = `<div class="ai-empty">هنوز گزارش اختصاصی برای #${_escHtml(sym)} منتشر نشده است.</div>`;
+    return;
+  }
+  MY_AI_ACTIVE_IDX = Math.max(0, Math.min(idx, MY_AI_REPORTS.length - 1));
+  const cur = MY_AI_REPORTS[MY_AI_ACTIVE_IDX];
+  if (sel) {
+    if (MY_AI_REPORTS.length > 1) {
+      sel.style.display = 'flex';
+      sel.innerHTML = MY_AI_REPORTS.map((r, i) => {
+        const act = i === MY_AI_ACTIVE_IDX ? ' active' : '';
+        const auth = r.author ? ` · ${r.author}` : '';
+        return `<button class="chip${act}" onclick="renderSelectedMyAi(${i})">📄 ${fa(i + 1)}. ${_escHtml(r.title || 'گزارش')}${_escHtml(auth)}</button>`;
+      }).join('');
+    } else {
+      sel.style.display = 'none';
+    }
+  }
+  const metaHtml = `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+    <span class="ai-pill ok">📄 ${_escHtml(cur.title || 'گزارش اختصاصی')}</span>
+    ${cur.author ? `<span class="ai-pill">✍️ نویسنده: <b>${_escHtml(cur.author)}</b></span>` : ''}
+    ${cur.updated_utc ? `<span class="ai-pill">🕒 <span class="num-ltr">${_escHtml(cur.updated_utc)}</span></span>` : ''}
+  </div>`;
+  const parsed = renderAiMarkdown(cur.report_md || '');
+  body.innerHTML = metaHtml + `<article class="ai-article">${parsed.html}</article>`;
+}
+
+async function loadMyAiReport(sym) {
+  const inp = document.getElementById('myAiInput');
+  MY_AI_REPORTS = [];
   try {
     const r = await fetch(`data/custom_ai/${encodeURIComponent(sym)}.json?t=${Date.now()}`);
-    if (r.ok) { const j = await r.json(); md = j.report_md || ''; }
+    if (r.ok) {
+      const j = await r.json();
+      if (Array.isArray(j.reports) && j.reports.length) {
+        MY_AI_REPORTS = j.reports;
+      } else if (j.report_md && j.report_md.trim()) {
+        MY_AI_REPORTS = [{ title: 'گزارش اختصاصی', author: 'ادمین TrueCortex', updated_utc: j.updated_utc || '', report_md: j.report_md }];
+      }
+    }
   } catch(e) {}
-  if (!md) {
-    try { md = localStorage.getItem(_myAiKey(sym)) || ''; } catch(e) {}
-  }
-  if (inp) inp.value = md;
-  if (md.trim()) {
-    const parsed = renderAiMarkdown(md);
-    body.innerHTML = `<article class="ai-article">${parsed.html}</article>`;
-  } else {
-    body.innerHTML = `<div class="ai-empty">هنوز گزارش اختصاصی برای #${_escHtml(sym)} بارگذاری نشده است. از دکمه «بارگذاری / ویرایش گزارش» بالا استفاده کن.</div>`;
-  }
+  try {
+    const loc = localStorage.getItem(_myAiKey(sym)) || '';
+    if (loc.trim()) {
+      MY_AI_REPORTS.push({ title: 'پیش‌نویس محلی مرورگر', author: 'ذخیره محلی', updated_utc: '', report_md: loc });
+    }
+  } catch(e) {}
+  if (inp) inp.value = MY_AI_REPORTS.length ? (MY_AI_REPORTS[MY_AI_REPORTS.length - 1].report_md || '') : '';
+  renderSelectedMyAi(MY_AI_REPORTS.length - 1);
 }
 function saveMyAiReport() {
   const sym = (DATA && DATA.symbol) || '';
