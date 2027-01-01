@@ -1,0 +1,752 @@
+{
+  "symbol": "آردینه",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 65220.0,
+  "eps_old": 4668,
+  "eps_new": 5711,
+  "pe_old": 14.0,
+  "pe_new": 11.4,
+  "product_names": [
+    "گلوکز گندم",
+    "گلوتن گندم",
+    "نشاسته فوق تصفیه",
+    "نشاسته پروتئینه (خوراک دام، طیور و آبزیان )",
+    "مالتودکسترین"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1447943,
+      "pnl": {
+        "revenue": 353.6,
+        "cogs": 238.5,
+        "gross_profit": 115.1,
+        "op_profit": 110.3,
+        "net_income": 22.7,
+        "sga": 4.8,
+        "overhead": 24.5,
+        "fin_cost": 9.2,
+        "pbt": 66.4,
+        "tax": 43.8,
+        "other_op": -0.0,
+        "non_op": -34.6,
+        "other_net": -34.7,
+        "gpm": 32.5,
+        "npm": 6.4,
+        "ovh_sga_pct": 8.3,
+        "sga_rev_pct": 1.4,
+        "sga_cogs_pct": 2.0,
+        "fin_rev_pct": 2.6,
+        "fin_op_pct": 8.3,
+        "tax_eff_pct": 66.0,
+        "tax_op_pct": 43.4,
+        "other_op_in": -0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": -34.6,
+        "tax_rev_pct": 12.4,
+        "net_income_mrial": 226622.0
+      },
+      "bs": {
+        "ca": 633.2,
+        "cl": 503.4,
+        "current_ratio": 1.26,
+        "cash": 25.0,
+        "receivables": 545.1,
+        "inventory": 47.7,
+        "prepayments": 15.4,
+        "payables": 37.3,
+        "loans": 356.5,
+        "st_loans": 356.5,
+        "lt_loans": 0.0,
+        "div_payable": 33.5,
+        "tax_payable": 70.7,
+        "short_inv": 0.0,
+        "retained_earnings": 205.3,
+        "capital": 200.0,
+        "capital_mrial": 2000000.0,
+        "equity": 428.7
+      },
+      "cf": {
+        "cfo": 20.4,
+        "cfi": -90.5,
+        "cff": -46.3,
+        "loan_in": 305.0,
+        "loan_out": 0.0,
+        "loan_net": 305.0,
+        "loan_int": 0.0,
+        "div_paid": 346.5
+      },
+      "products": {
+        "گلوکز گندم": {
+          "sales_bt": 211.1,
+          "cogs_bt": 145.4,
+          "gp_bt": 65.7,
+          "margin": 31.1
+        },
+        "گلوتن گندم": {
+          "sales_bt": 98.5,
+          "cogs_bt": 63.4,
+          "gp_bt": 35.1,
+          "margin": 35.6
+        },
+        "نشاسته فوق تصفیه": {
+          "sales_bt": 23.8,
+          "cogs_bt": 17.3,
+          "gp_bt": 6.5,
+          "margin": 27.2
+        },
+        "نشاسته پروتئینه (خوراک دام، طیور و آبزیان )": {
+          "sales_bt": 18.7,
+          "cogs_bt": 11.6,
+          "gp_bt": 7.1,
+          "margin": 38.0
+        },
+        "مالتودکسترین": {
+          "sales_bt": 1.6,
+          "cogs_bt": 0.9,
+          "gp_bt": 0.7,
+          "margin": 44.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 209.5,
+        "dom_use_bt": 204.1,
+        "dom_end_bt": 18.8,
+        "imp_buy_bt": 6.2,
+        "imp_use_bt": 3.6,
+        "imp_end_bt": 9.4,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 101.3,
+        "dom_buy_cov": 97.4,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 98.4,
+        "dom_use_n": 1,
+        "imp_buy_idx": 161.4,
+        "imp_buy_cov": 99.8,
+        "imp_buy_n": 1,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {}
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1469221,
+      "pnl": {
+        "revenue": 507.9,
+        "cogs": 276.4,
+        "gross_profit": 231.5,
+        "op_profit": 227.7,
+        "net_income": 163.6,
+        "sga": 3.7,
+        "overhead": 27.6,
+        "fin_cost": 17.4,
+        "pbt": 212.0,
+        "tax": 48.5,
+        "other_op": 0.0,
+        "non_op": 1.6,
+        "other_net": 1.6,
+        "gpm": 45.6,
+        "npm": 32.2,
+        "ovh_sga_pct": 6.2,
+        "sga_rev_pct": 0.7,
+        "sga_cogs_pct": 1.3,
+        "fin_rev_pct": 3.4,
+        "fin_op_pct": 7.6,
+        "tax_eff_pct": 22.9,
+        "tax_op_pct": 23.1,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 1.6,
+        "tax_rev_pct": 9.5,
+        "net_income_mrial": 1635569.0
+      },
+      "bs": {
+        "ca": 844.6,
+        "cl": 547.9,
+        "current_ratio": 1.54,
+        "cash": 53.9,
+        "receivables": 643.4,
+        "inventory": 47.2,
+        "prepayments": 39.1,
+        "payables": 87.4,
+        "loans": 347.2,
+        "st_loans": 347.2,
+        "lt_loans": 0.0,
+        "div_payable": 33.5,
+        "tax_payable": 79.7,
+        "short_inv": 61.0,
+        "retained_earnings": 368.9,
+        "capital": 200.0,
+        "capital_mrial": 2000000.0,
+        "equity": 592.2
+      },
+      "cf": {
+        "cfo": 115.9,
+        "cfi": -65.3,
+        "cff": -21.8,
+        "loan_in": 0.0,
+        "loan_out": 2.8,
+        "loan_net": -2.8,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "نشاسته فوق تصفیه": {
+          "sales_bt": 42.8,
+          "cogs_bt": 24.1,
+          "gp_bt": 18.6,
+          "margin": 43.6
+        },
+        "گلوتن گندم": {
+          "sales_bt": 153.1,
+          "cogs_bt": 80.4,
+          "gp_bt": 72.8,
+          "margin": 47.5
+        },
+        "گلوکز گندم": {
+          "sales_bt": 283.2,
+          "cogs_bt": 151.7,
+          "gp_bt": 131.6,
+          "margin": 46.5
+        },
+        "نشاسته پروتئینه (خوراک دام، طیور و آبزیان )": {
+          "sales_bt": 28.2,
+          "cogs_bt": 19.9,
+          "gp_bt": 8.4,
+          "margin": 29.7
+        },
+        "مالتودکسترین": {
+          "sales_bt": 0.5,
+          "cogs_bt": 0.4,
+          "gp_bt": 0.0,
+          "margin": 9.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 238.7,
+        "dom_use_bt": 235.8,
+        "dom_end_bt": 21.7,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 2.8,
+        "imp_end_bt": 6.6,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 108.6,
+        "dom_buy_cov": 97.2,
+        "dom_buy_n": 1,
+        "dom_use_idx": 108.6,
+        "dom_use_cov": 97.5,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": 131.4,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {}
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1562784,
+      "pnl": {
+        "revenue": 596.0,
+        "cogs": 266.9,
+        "gross_profit": 329.1,
+        "op_profit": 320.8,
+        "net_income": 448.7,
+        "sga": 8.3,
+        "overhead": 30.7,
+        "fin_cost": 26.3,
+        "pbt": 504.0,
+        "tax": 55.3,
+        "other_op": 0.0,
+        "non_op": 209.5,
+        "other_net": 209.5,
+        "gpm": 55.2,
+        "npm": 75.3,
+        "ovh_sga_pct": 6.5,
+        "sga_rev_pct": 1.4,
+        "sga_cogs_pct": 3.1,
+        "fin_rev_pct": 4.4,
+        "fin_op_pct": 8.2,
+        "tax_eff_pct": 11.0,
+        "tax_op_pct": 18.8,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 209.5,
+        "tax_rev_pct": 9.3,
+        "net_income_mrial": 4486618.0
+      },
+      "bs": {
+        "ca": 1239.6,
+        "cl": 578.8,
+        "current_ratio": 2.14,
+        "cash": 63.0,
+        "receivables": 833.2,
+        "inventory": 51.1,
+        "prepayments": 113.4,
+        "payables": 64.9,
+        "loans": 366.0,
+        "st_loans": 366.0,
+        "lt_loans": 0.0,
+        "div_payable": 1.9,
+        "tax_payable": 139.5,
+        "short_inv": 179.0,
+        "retained_earnings": 817.6,
+        "capital": 200.0,
+        "capital_mrial": 2000000.0,
+        "equity": 1040.9
+      },
+      "cf": {
+        "cfo": 238.0,
+        "cfi": -190.1,
+        "cff": -38.9,
+        "loan_in": 655.0,
+        "loan_out": 305.0,
+        "loan_net": 350.0,
+        "loan_int": 34.2,
+        "div_paid": 31.6
+      },
+      "products": {
+        "گلوکز گندم": {
+          "sales_bt": 291.5,
+          "cogs_bt": 135.1,
+          "gp_bt": 156.4,
+          "margin": 53.6
+        },
+        "گلوتن گندم": {
+          "sales_bt": 184.0,
+          "cogs_bt": 82.3,
+          "gp_bt": 101.7,
+          "margin": 55.3
+        },
+        "نشاسته فوق تصفیه": {
+          "sales_bt": 71.7,
+          "cogs_bt": 26.3,
+          "gp_bt": 45.4,
+          "margin": 63.3
+        },
+        "نشاسته پروتئینه (خوراک دام، طیور و آبزیان )": {
+          "sales_bt": 47.4,
+          "cogs_bt": 22.5,
+          "gp_bt": 24.9,
+          "margin": 52.5
+        },
+        "مالتودکسترین": {
+          "sales_bt": 1.4,
+          "cogs_bt": 0.7,
+          "gp_bt": 0.7,
+          "margin": 53.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 230.7,
+        "dom_use_bt": 227.4,
+        "dom_end_bt": 25.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 1.8,
+        "imp_end_bt": 4.9,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 110.8,
+        "dom_buy_cov": 96.9,
+        "dom_buy_n": 1,
+        "dom_use_idx": 110.6,
+        "dom_use_cov": 96.8,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": 131.8,
+        "imp_use_cov": 99.1,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 121.0
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 139.0
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1570513,
+      "pnl": {
+        "revenue": 623.5,
+        "cogs": 267.6,
+        "gross_profit": 355.9,
+        "op_profit": 347.7,
+        "net_income": 298.7,
+        "sga": 8.2,
+        "overhead": 38.9,
+        "fin_cost": 17.9,
+        "pbt": 358.7,
+        "tax": 60.0,
+        "other_op": 0.0,
+        "non_op": 28.9,
+        "other_net": 28.9,
+        "gpm": 57.1,
+        "npm": 47.9,
+        "ovh_sga_pct": 7.6,
+        "sga_rev_pct": 1.3,
+        "sga_cogs_pct": 3.1,
+        "fin_rev_pct": 2.9,
+        "fin_op_pct": 5.1,
+        "tax_eff_pct": 16.7,
+        "tax_op_pct": 18.2,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 28.9,
+        "tax_rev_pct": 9.6,
+        "net_income_mrial": 2986850.0
+      },
+      "bs": {
+        "ca": 1579.5,
+        "cl": 575.2,
+        "current_ratio": 2.75,
+        "cash": 110.7,
+        "receivables": 860.5,
+        "inventory": 98.2,
+        "prepayments": 172.6,
+        "payables": 30.4,
+        "loans": 350.0,
+        "st_loans": 350.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 194.8,
+        "short_inv": 337.6,
+        "retained_earnings": 1116.2,
+        "capital": 200.0,
+        "capital_mrial": 2000000.0,
+        "equity": 1339.6
+      },
+      "cf": {
+        "cfo": 254.3,
+        "cfi": -170.7,
+        "cff": -35.8,
+        "loan_in": 0.0,
+        "loan_out": 33.9,
+        "loan_net": -33.9,
+        "loan_int": 0.0,
+        "div_paid": 1.9
+      },
+      "products": {
+        "مالتودکسترین": {
+          "sales_bt": 2.5,
+          "cogs_bt": 1.2,
+          "gp_bt": 1.3,
+          "margin": 53.3
+        },
+        "نشاسته پروتئینه (خوراک دام، طیور و آبزیان )": {
+          "sales_bt": 55.6,
+          "cogs_bt": 25.1,
+          "gp_bt": 30.5,
+          "margin": 54.9
+        },
+        "نشاسته فوق تصفیه": {
+          "sales_bt": 137.4,
+          "cogs_bt": 50.3,
+          "gp_bt": 87.1,
+          "margin": 63.4
+        },
+        "گلوتن گندم": {
+          "sales_bt": 180.5,
+          "cogs_bt": 75.7,
+          "gp_bt": 104.9,
+          "margin": 58.1
+        },
+        "گلوکز گندم": {
+          "sales_bt": 247.5,
+          "cogs_bt": 115.4,
+          "gp_bt": 132.1,
+          "margin": 53.4
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 239.7,
+        "dom_use_bt": 224.8,
+        "dom_end_bt": 39.8,
+        "imp_buy_bt": 12.1,
+        "imp_use_bt": 2.4,
+        "imp_end_bt": 14.5,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 116.3,
+        "dom_buy_cov": 91.2,
+        "dom_buy_n": 1,
+        "dom_use_idx": 115.8,
+        "dom_use_cov": 97.5,
+        "dom_use_n": 1,
+        "imp_buy_idx": 314.9,
+        "imp_buy_cov": 99.8,
+        "imp_buy_n": 1,
+        "imp_use_idx": 193.4,
+        "imp_use_cov": 99.9,
+        "imp_use_n": 1
+      },
+      "fx": {}
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1652324,
+      "pnl": {
+        "revenue": 680.9,
+        "cogs": 369.1,
+        "gross_profit": 311.8,
+        "op_profit": 302.3,
+        "net_income": 231.3,
+        "sga": 9.6,
+        "overhead": 43.4,
+        "fin_cost": 23.9,
+        "pbt": 290.7,
+        "tax": 59.3,
+        "other_op": 0.0,
+        "non_op": 12.4,
+        "other_net": 12.4,
+        "gpm": 45.8,
+        "npm": 34.0,
+        "ovh_sga_pct": 7.8,
+        "sga_rev_pct": 1.4,
+        "sga_cogs_pct": 2.6,
+        "fin_rev_pct": 3.5,
+        "fin_op_pct": 7.9,
+        "tax_eff_pct": 20.4,
+        "tax_op_pct": 21.3,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 12.4,
+        "tax_rev_pct": 8.7,
+        "net_income_mrial": 2313446.0
+      },
+      "bs": {
+        "ca": 1136.7,
+        "cl": 669.4,
+        "current_ratio": 1.7,
+        "cash": 100.1,
+        "receivables": 777.0,
+        "inventory": 114.9,
+        "prepayments": 144.8,
+        "payables": 79.1,
+        "loans": 367.1,
+        "st_loans": 367.1,
+        "lt_loans": 0.0,
+        "div_payable": 0.8,
+        "tax_payable": 220.1,
+        "short_inv": 0.0,
+        "retained_earnings": 637.6,
+        "capital": 200.0,
+        "capital_mrial": 2000000.0,
+        "equity": 860.9
+      },
+      "cf": {
+        "cfo": 331.4,
+        "cfi": 331.8,
+        "cff": -673.8,
+        "loan_in": 350.0,
+        "loan_out": 313.4,
+        "loan_net": 36.6,
+        "loan_int": 43.5,
+        "div_paid": 661.8
+      },
+      "products": {
+        "مالتودکسترین": {
+          "sales_bt": 1.1,
+          "cogs_bt": 0.1,
+          "gp_bt": 1.0,
+          "margin": 92.6
+        },
+        "نشاسته پروتئینه (خوراک دام، طیور و آبزیان )": {
+          "sales_bt": 50.5,
+          "cogs_bt": 31.6,
+          "gp_bt": 18.9,
+          "margin": 37.4
+        },
+        "نشاسته فوق تصفیه": {
+          "sales_bt": 187.9,
+          "cogs_bt": 94.0,
+          "gp_bt": 93.9,
+          "margin": 50.0
+        },
+        "گلوتن گندم": {
+          "sales_bt": 219.0,
+          "cogs_bt": 115.1,
+          "gp_bt": 103.9,
+          "margin": 47.4
+        },
+        "گلوکز گندم": {
+          "sales_bt": 222.5,
+          "cogs_bt": 128.3,
+          "gp_bt": 94.2,
+          "margin": 42.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 342.0,
+        "dom_use_bt": 319.7,
+        "dom_end_bt": 66.9,
+        "imp_buy_bt": -12.1,
+        "imp_use_bt": -2.4,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 162.0,
+        "dom_buy_cov": 94.3,
+        "dom_buy_n": 2,
+        "dom_use_idx": 157.1,
+        "dom_use_cov": 96.9,
+        "dom_use_n": 2,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "مالتودکسترین": {
+        "sales_bt": 8.7,
+        "cogs_bt": null,
+        "gp_bt": 8.1,
+        "margin": 92.6,
+        "gp_is_projected": true
+      },
+      "نشاسته پروتئینه (خوراک دام، طیور و آبزیان )": {
+        "sales_bt": 75.3,
+        "cogs_bt": null,
+        "gp_bt": 28.2,
+        "margin": 37.4,
+        "gp_is_projected": true
+      },
+      "نشاسته فوق تصفیه": {
+        "sales_bt": 302.2,
+        "cogs_bt": null,
+        "gp_bt": 151.1,
+        "margin": 50.0,
+        "gp_is_projected": true
+      },
+      "گلوتن گندم": {
+        "sales_bt": 407.5,
+        "cogs_bt": null,
+        "gp_bt": 193.2,
+        "margin": 47.4,
+        "gp_is_projected": true
+      },
+      "گلوکز گندم": {
+        "sales_bt": 379.7,
+        "cogs_bt": null,
+        "gp_bt": 160.6,
+        "margin": 42.3,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "",
+      "eps": 1685.0,
+      "dps": 1350.0,
+      "pct": 80.1,
+      "src": "tg"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "",
+      "eps": 1901.0,
+      "dps": 1900.0,
+      "pct": 99.9,
+      "src": "tg"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 3806.0,
+      "dps": 3500.0,
+      "pct": 92.0,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "کارخانجات صنعتی و تولیدی آرد انوشیروان اصفهان",
+      "ownership": 99.0,
+      "cost_bt": 49.5,
+      "income_bt": 198.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 198.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    }
+  ]
+}
