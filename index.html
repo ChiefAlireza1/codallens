@@ -600,6 +600,54 @@ body:not(.is-admin) .admin-only { display: none !important; }
   #chProdTrend { height: 430px !important; min-height: 430px !important; }
 }
 </style>
+<style>
+/* tc-theme-v1 */
+html[data-theme="dark"] {
+  --bg: #11100F; --card: #1B1917; --soft: #25221F; --border: #342F29;
+  --text: #F2ECE1; --muted: #A69D90;
+  --green: #4ADE80; --red: #FB7185; --orange: #F59E6C; --gold: #FBBF24; --blue: #60A5FA; --purple: #A78BFA;
+}
+html[data-theme="dark"] .tabs { background: rgba(17,16,15,.94); }
+html[data-theme="dark"] .tab-btn.active { background: #F2ECE1; color: #141312; border-color: #F2ECE1; }
+html[data-theme="dark"] .help-box, html[data-theme="dark"] .est-note { background: #26211A; border-color: #4A3E2C; color: #E8D5B5; }
+html[data-theme="dark"] .pill.good, html[data-theme="dark"] .kpi-badge.pos { background: #143325; color: #86EFAC; border-color: #1F5139; }
+html[data-theme="dark"] .pill.warn { background: #382B12; color: #FDE68A; border-color: #5C461B; }
+html[data-theme="dark"] .pill.bad, html[data-theme="dark"] .kpi-badge.neg { background: #3B1622; color: #FDA4AF; border-color: #632338; }
+html[data-theme="dark"] .dps5-pill.hi { background: #143325; border-color: #1F5139; color: #86EFAC; }
+html[data-theme="dark"] .dps5-pill.mid { background: #16293D; border-color: #244363; color: #93C5FD; }
+html[data-theme="dark"] .dps5-pill.lo { background: #382B12; border-color: #5C461B; color: #FDE68A; }
+html[data-theme="dark"] .tc-lite-warn { background: #33240C !important; border-color: #D99B26 !important; color: #FDE68A !important; }
+html[data-theme="dark"] .ai-article, html[data-theme="dark"] .sub-stat, html[data-theme="dark"] .inv-pill, html[data-theme="dark"] .mat-note { background: #1F1D1B !important; color: #F2ECE1 !important; border-color: #342F29 !important; }
+html[data-theme="dark"] .ai-tbl th { background: #25221F !important; color: #F2ECE1 !important; }
+html[data-theme="dark"] .ai-tbl td { border-color: #342F29 !important; color: #E8E1D5 !important; }
+html[data-theme="dark"] .monthly-full-wrap { background: #1B1917; }
+html[data-theme="dark"] textarea { background: #181614 !important; color: #F2ECE1 !important; border-color: #3A342D !important; }
+</style>
+<script>
+(function(){
+  const LBL = {auto:'🌓 خودکار', dark:'🌙 شب', light:'☀️ روز'};
+  function resolve(m){
+    if(m==='dark'||m==='light') return m;
+    try{ if(window.Telegram&&Telegram.WebApp&&Telegram.WebApp.colorScheme) return Telegram.WebApp.colorScheme==='dark'?'dark':'light'; }catch(e){}
+    return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+  }
+  window.applyTheme = function(m){
+    const mode = (m==='dark'||m==='light') ? m : 'auto';
+    const eff = resolve(mode);
+    document.documentElement.dataset.theme = eff;
+    try{ localStorage.setItem('tc_theme', mode); }catch(e){}
+    const b = document.getElementById('themeBtn'); if(b) b.textContent = LBL[mode];
+    try{ if(window.Telegram&&Telegram.WebApp&&Telegram.WebApp.setHeaderColor) Telegram.WebApp.setHeaderColor(eff==='dark'?'#11100F':'#FAF7F2'); }catch(e){}
+  };
+  window.cycleTheme = function(){
+    const cur = (localStorage.getItem('tc_theme')||'auto');
+    applyTheme(cur==='auto'?'dark':(cur==='dark'?'light':'auto'));
+  };
+  applyTheme(localStorage.getItem('tc_theme')||'auto');
+  window.addEventListener('DOMContentLoaded', ()=>applyTheme(localStorage.getItem('tc_theme')||'auto'));
+  try{ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ()=>{ if((localStorage.getItem('tc_theme')||'auto')==='auto') applyTheme('auto'); }); }catch(e){}
+})();
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -612,7 +660,7 @@ body:not(.is-admin) .admin-only { display: none !important; }
         <span class="pill" id="auditBadge"></span>
       </div>
     </div>
-    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="pill">واحد: میلیارد تومان · ۵ فصل مجزا</span><button class="q-btn" style="background:#1F1D1B;color:#fff;border-color:#1F1D1B" onclick="openExternal()">🌐 تمام‌صفحه در مرورگر</button></div>
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="pill">واحد: میلیارد تومان · ۵ فصل مجزا</span><button class="q-btn" id="themeBtn" onclick="cycleTheme()">🌓 خودکار</button><button class="q-btn" style="background:#1F1D1B;color:#fff;border-color:#1F1D1B" onclick="openExternal()">🌐 تمام‌صفحه در مرورگر</button></div>
   </div>
 
   <div class="tabs">
@@ -2468,7 +2516,7 @@ function _fmtInline(s) {
 
 function renderAiMarkdown(md) {
   let _liteWarn = '';
-  if ((String(md||'').match(/Flash-Lite/g)||[]).length >= 5) {
+  if ((typeof AI_DATA!=='undefined'&&AI_DATA&&AI_DATA.tier==='lite') || String(md||'').includes('گزارش موقت تک‌مدله') || (String(md||'').match(/Flash-Lite/g)||[]).length >= 4) {
     _liteWarn = '<div class="tc-lite-warn" style="margin:0 0 14px;padding:12px 14px;border-radius:13px;background:#FFF7E6;border:1.5px solid #F0B429;color:#7C4D00;font-size:12.5px;font-weight:700;line-height:1.7;">⚠️ <b>گزارش موقت (تک‌مدله — Flash-Lite):</b> این تحلیل به دلیل تکمیل سهمیه روزانه مدل‌های اصلی، موقتاً با یک مدل سبک تهیه شده و در صف ارتقا به <b>شورای کامل ۶مغزه</b> قرار دارد.</div>';
   }
   const lines = String(md || '').split(/\r?\n/);
