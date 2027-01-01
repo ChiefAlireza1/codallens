@@ -113,7 +113,7 @@
 .dps5-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .dps5-title { font-size: 13px; font-weight: 800; color: var(--text); }
 .dps5-avg { font-size: 11.5px; font-weight: 800; padding: 2px 9px; border-radius: 999px; background: #FBF5EC; color: #9C6A08; border: 1px solid #E7D5B4; }
-.dps5-list { display: flex; align-items: stretch; gap: 8px; flex-wrap: wrap; }
+.dps5-list { display: flex; align-items: stretch; gap: 8px; flex-wrap: wrap; direction: ltr; justify-content: flex-end; }
 .dps5-pill {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   min-width: 82px; padding: 6px 10px; border-radius: 11px; border: 1px solid transparent;
@@ -152,9 +152,9 @@
   direction: ltr; unicode-bidi: isolate; justify-content: flex-end;
   margin-top: 2px;
 }
-.kpi-old { font-size: 15px; font-weight: 700; color: #78716C; }
+.kpi-old { font-size: 18px; font-weight: 500; color: #78716C; letter-spacing: -0.2px; }
 .kpi-arr { font-size: 14px; font-weight: 900; color: #C65D3E; font-family: Arial, sans-serif; }
-.kpi-new { font-size: 21px; font-weight: 900; color: #1C1917; letter-spacing: -0.3px; }
+.kpi-new { font-size: 18px; font-weight: 900; color: #1C1917; letter-spacing: -0.2px; }
 .pnl-legend {
   display: flex; align-items: center; justify-content: center;
   gap: 14px; flex-wrap: wrap; margin-top: 8px; padding-top: 8px;
@@ -169,8 +169,8 @@
 .pnl-dot.drag { background: rgba(157,23,77,0.12); border: 1.5px dashed #9D174D; }
 .pnl-dot.loss { background: linear-gradient(180deg, #9D174D, #6B0F35); }
 @media (max-width: 680px) {
-  .kpi-old { font-size: 13.5px; }
-  .kpi-new { font-size: 18.5px; }
+  .kpi-old { font-size: 16px; }
+  .kpi-new { font-size: 16px; }
   .pnl-legend { gap: 9px; font-size: 10.5px; }
 }
 
@@ -620,6 +620,7 @@
     <button class="tab-btn" onclick="openTab('bs', this)">🏦 ترازنامه، وام و نقد</button>
     <button class="tab-btn" onclick="openTab('fx', this)">💱 ارز و زیرمجموعه</button>
     <button class="tab-btn" onclick="openTab('ai', this)">🧠 تحلیل جامع AI</button>
+    <button class="tab-btn" onclick="openTab('myai', this)">📝 گزارش اختصاصی من</button>
   </div>
 
   <!-- TAB 1: P&L -->
@@ -913,7 +914,7 @@
         </div>
       </div>
       <div class="ai-actions">
-        <button class="ai-btn-neon" id="btnCopyNeon" onclick="copyNeonPrompt()">📋 کپی پرونده جامع برای Gemini Neon</button>
+        <button class="ai-btn-neon" id="btnCopyNeon" onclick="copyNeonPrompt()">📋 کپی اَبَرپرونده کامل برای AI</button>
         <button class="ai-btn-sec" onclick="toggleRawPrompt()">👁️ مشاهده پرونده خام</button>
       </div>
     </div>
@@ -922,6 +923,27 @@
     <div id="aiReportBody">
       <div class="ai-empty">⏳ در حال دریافت گزارش تحلیلی...</div>
     </div>
+  </section>
+
+  <!-- TAB 7: USER'S CUSTOM SAVED AI REPORT -->
+  <section id="tab-myai" class="panel">
+    <div class="ai-hero">
+      <div>
+        <h2 class="ai-hero-title">📝 گزارش تحلیلی اختصاصی من</h2>
+        <p class="ai-hero-sub">هر گزارشی که با هوش مصنوعی خودت می‌گیری، اینجا بارگذاری و برای مراجعات بعدی ذخیره می‌شود.</p>
+      </div>
+      <div class="ai-actions">
+        <button class="ai-btn-neon" onclick="toggleMyAiEditor()">➕ بارگذاری / ویرایش گزارش</button>
+      </div>
+    </div>
+    <div id="myAiEditor" style="display:none;margin-bottom:14px;">
+      <textarea id="myAiInput" rows="10" style="width:100%;padding:12px;border-radius:12px;border:1px solid #D8CBB8;font-family:Vazirmatn,Tahoma,sans-serif;font-size:13px;direction:rtl;background:#FFFDF9;" placeholder="متن کامل گزارش تحلیلی (Markdown یا متن ساده) را اینجا پیست کن..."></textarea>
+      <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
+        <button class="ai-btn-neon" onclick="saveMyAiReport()">💾 ذخیره دائمی در مرورگر</button>
+        <button class="ai-btn-sec" onclick="clearMyAiReport()">🗑 پاک کردن</button>
+      </div>
+    </div>
+    <div id="myAiBody"><div class="ai-empty">هنوز گزارش اختصاصی برای این نماد بارگذاری نشده است.</div></div>
   </section>
 
   <div class="foot">CodalLens · تمام ارقام به صورت خودکار از فایل‌های اکسل کدال استخراج و فصل‌به‌فصل شده‌اند</div>
@@ -1688,7 +1710,7 @@ async function init() {
   `;
 
   // 5-Year Dividend Payout Strip
-  const dpsList = (DATA.dps_5y || []).slice(-5);
+  const dpsList = (DATA.dps_5y || []).slice(-5).sort((a, b) => Number(a.jy || 0) - Number(b.jy || 0));
   const dpsWrap = document.getElementById('dps5Wrap');
   if (dpsWrap && dpsList.length) {
     const avgPct = Math.round(dpsList.reduce((a, b) => a + (Number(b.pct) || 0), 0) / dpsList.length);
@@ -1985,7 +2007,7 @@ async function init() {
     xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
     yAxis: { type: 'value', name: 'م.ت', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE5D8' } } },
     series: [
-      { name: 'مصرف مواد فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#366899', borderRadius: [6,6,0,0] }, data: qs.map(q => round1(q.materials.dom_use_bt + q.materials.imp_use_bt)) },
+      { name: 'مصرف مواد فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#366899', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontSize: 10.5, fontWeight: 700, color: '#244A70', formatter: p => fa(p.value) }, data: qs.map(q => round1(q.materials.dom_use_bt + q.materials.imp_use_bt)) },
       { name: 'خرید مواد فصل', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#D96B43', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontSize: 11, formatter: p => fa(p.value) }, data: qs.map(q => round1(q.materials.dom_buy_bt + q.materials.imp_buy_bt)) }
     ]
   });
@@ -2013,16 +2035,20 @@ async function init() {
   makeChart('chInv5', {
     tooltip: {
       trigger: 'axis', confine: true, axisPointer: { type: 'shadow' },
-      backgroundColor: '#1F1D1B', borderColor: '#3A342F',
-      textStyle: { fontFamily: font, color: '#FAF8F5', fontSize: 12 },
+      backgroundColor: 'rgba(28,25,23,0.96)', borderColor: '#3F3731', borderWidth: 1,
+      textStyle: { fontFamily: font, color: '#FAF8F5', fontSize: 11.5 },
+      extraCssText: 'direction:rtl;text-align:right;border-radius:10px;padding:10px 12px;line-height:1.75;',
       formatter: params => {
         const i = params[0].dataIndex;
-        return `<b>${labels[i]}</b><br/>` +
-          `کل انبار ترازنامه: <b dir="ltr" style="color:#FDE047">${fa(invTots[i])} م.ت</b><br/>` +
-          `├ مواد اولیه پایان دوره: <b dir="ltr">${fa(rawEnds[i])} م.ت</b><br/>` +
-          `└ کالای ساخته‌شده و سایر: <b dir="ltr">${fa(fgLayers[i])} م.ت</b><br/>` +
-          `سفارشات و پیش‌پرداخت: <b dir="ltr" style="color:#FCA5A5">${fa(preps[i])} م.ت</b><br/>` +
-          `جمع انبار + پیش‌پرداخت: <b dir="ltr">${fa(round1(invTots[i] + preps[i]))} م.ت</b>`;
+        const row = (lbl, val, col='#FAF8F5') => `<div style="display:flex;justify-content:space-between;gap:14px;"><span>${lbl}</span><b dir="ltr" style="color:${col}">${fa(val)} م.ت</b></div>`;
+        return `<div style="font-weight:800;margin-bottom:4px;border-bottom:1px solid #444;padding-bottom:3px">${labels[i]}</div>` +
+          row('کل انبار ترازنامه', invTots[i], '#FDE047') +
+          row('• مواد اولیه (زرد)', rawEnds[i], '#FCD34D') +
+          row('• کالای ساخته‌شده (قهوه‌ای)', fgLayers[i], '#D7CCC8') +
+          row('• سفارشات و پیش‌پرداخت', preps[i], '#FCA5A5') +
+          `<div style="border-top:1px dashed #555;margin-top:3px;padding-top:3px">` +
+          row('جمع انبار + پیش‌پرداخت', round1(invTots[i] + preps[i]), '#86EFAC') +
+          `</div>`;
       }
     },
     legend: { top: 2, textStyle: { fontFamily: font, fontSize: 11.5 } },
@@ -2030,9 +2056,9 @@ async function init() {
     xAxis: { type: 'category', data: labels, axisLabel: { fontFamily: font, fontWeight: 700, fontSize: 11.5 } },
     yAxis: { type: 'value', name: 'م.ت', axisLabel: { fontFamily: font, formatter: fa }, splitLine: { lineStyle: { type: 'dashed', color: '#ECE7DF' } } },
     series: [
-      { name: 'مواد اولیه (خام)', type: 'bar', stack: 'inv', barMaxWidth: 28, itemStyle: { color: '#D99B26' }, data: rawLayers },
-      { name: 'کالای ساخته‌شده و سایر', type: 'bar', stack: 'inv', barMaxWidth: 28, itemStyle: { color: '#8D6E63', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => fa(Math.round(invTots[p.dataIndex])) }, data: fgLayers },
-      { name: 'سفارشات و پیش‌پرداخت', type: 'bar', barMaxWidth: 28, itemStyle: { color: '#D96B43', borderRadius: [6,6,0,0] }, label: { show: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.5, formatter: p => fa(Math.round(p.value)) }, data: preps }
+      { name: 'مواد اولیه (خام)', type: 'bar', stack: 'inv', barMaxWidth: 32, itemStyle: { color: '#D99B26' }, label: { show: true, keepFmt: true, position: 'inside', fontFamily: font, fontWeight: 800, fontSize: 8.8, color: '#2B1F06', formatter: p => { const mx = Math.max(...invTots, ...preps, 1); return (p.value >= mx * 0.085) ? fa(Math.round(p.value)) : ''; } }, data: rawLayers },
+      { name: 'کالای ساخته‌شده و سایر', type: 'bar', stack: 'inv', barMaxWidth: 32, itemStyle: { color: '#8D6E63', borderRadius: [6,6,0,0] }, label: { show: true, keepFmt: true, position: 'inside', fontFamily: font, fontWeight: 800, fontSize: 8.8, color: '#FFFFFF', formatter: p => { const mx = Math.max(...invTots, ...preps, 1); return (p.value >= mx * 0.085) ? fa(Math.round(p.value)) : ''; } }, data: fgLayers },
+      { name: 'سفارشات و پیش‌پرداخت', type: 'bar', barMaxWidth: 32, itemStyle: { color: '#D96B43', borderRadius: [6,6,0,0] }, label: { show: true, keepFmt: true, position: 'top', fontFamily: font, fontWeight: 700, fontSize: 10.2, formatter: p => fa(Math.round(p.value)) }, data: preps }
     ]
   });
 })();
@@ -2418,7 +2444,7 @@ async function loadAiReport(sym) {
       : `<span class="ai-pill ok">✅ گزارش کامل آماده است</span>`;
     pillsEl.innerHTML = `
       ${councilBadge}
-      <span class="ai-pill">داور نهایی: <b class="num-ltr">${_escHtml(mdls.chief || 'Gemini 3 Flash')}</b></span>
+      <span class="ai-pill">داور نهایی: <b class="num-ltr">${_escHtml(mdls.chief || 'مدل داور نهایی')}</b></span>
       <span class="ai-pill">طول گزارش: <b class="num-ltr">${fa(st.report_chars || 0)}</b> کاراکتر</span>
       <span class="ai-pill">زمان تحلیل: <b class="num-ltr">${fa(st.total_sec || 0)}</b> ثانیه</span>
       <span class="ai-pill">بروزرسانی: <span class="num-ltr">${_escHtml(AI_DATA.generated_utc || '')}</span></span>
@@ -2430,7 +2456,7 @@ async function loadAiReport(sym) {
         const s = String(t || '').replace(/^[\d۰-۹]+[\.\)]\s*/, '').trim();
         if (s.includes('جمع‌بندی') || s.includes('سی‌ثانیه')) return 'جمع‌بندی';
         if (s.includes('سودآوری') || s.includes('ترکیب محصولات')) return 'سودآوری';
-        if (s.includes('ماهانه') || s.includes('سناریوسازی')) return 'ماهانه و EPS';
+        if (s.includes('ماهانه') || s.includes('سناریوسازی')) return 'ماهانه و سود';
         if (s.includes('مواد اولیه') || s.includes('انبار')) return 'مواد و ارز';
         if (s.includes('مجامع') || s.includes('ویس')) return 'مجامع';
         if (s.includes('دروغ‌سنج') || s.includes('نقدینگی') || s.includes('وام')) return 'نقد و وام';
@@ -2449,6 +2475,51 @@ async function loadAiReport(sym) {
     pillsEl.innerHTML = `<span class="ai-pill">هنوز گزارش هوش مصنوعی برای #${_escHtml(sym)} تولید نشده است</span>`;
     bodyEl.innerHTML = `<div class="ai-empty">🧠 گزارش جامع هوش مصنوعی این نماد در صف تحلیل سرور قرار دارد.<br/>به‌محض تکمیل، هر ۸ بخش تحلیل بنیادی اینجا نمایش داده می‌شود.</div>`;
   }
+}
+
+
+function _myAiKey(sym) { return 'tm_custom_ai_' + String(sym || ''); }
+function toggleMyAiEditor() {
+  const ed = document.getElementById('myAiEditor');
+  if (!ed) return;
+  ed.style.display = (ed.style.display === 'none' || !ed.style.display) ? 'block' : 'none';
+}
+async function loadMyAiReport(sym) {
+  const body = document.getElementById('myAiBody');
+  const inp = document.getElementById('myAiInput');
+  if (!body) return;
+  let md = '';
+  try {
+    const r = await fetch(`data/custom_ai/${encodeURIComponent(sym)}.json?t=${Date.now()}`);
+    if (r.ok) { const j = await r.json(); md = j.report_md || ''; }
+  } catch(e) {}
+  if (!md) {
+    try { md = localStorage.getItem(_myAiKey(sym)) || ''; } catch(e) {}
+  }
+  if (inp) inp.value = md;
+  if (md.trim()) {
+    const parsed = renderAiMarkdown(md);
+    body.innerHTML = `<article class="ai-article">${parsed.html}</article>`;
+  } else {
+    body.innerHTML = `<div class="ai-empty">هنوز گزارش اختصاصی برای #${_escHtml(sym)} بارگذاری نشده است. از دکمه «بارگذاری / ویرایش گزارش» بالا استفاده کن.</div>`;
+  }
+}
+function saveMyAiReport() {
+  const sym = (DATA && DATA.symbol) || '';
+  const inp = document.getElementById('myAiInput');
+  if (!sym || !inp) return;
+  const md = inp.value || '';
+  try { localStorage.setItem(_myAiKey(sym), md); } catch(e) {}
+  document.getElementById('myAiEditor').style.display = 'none';
+  loadMyAiReport(sym);
+}
+function clearMyAiReport() {
+  const sym = (DATA && DATA.symbol) || '';
+  if (!sym) return;
+  try { localStorage.removeItem(_myAiKey(sym)); } catch(e) {}
+  const inp = document.getElementById('myAiInput');
+  if (inp) inp.value = '';
+  loadMyAiReport(sym);
 }
 
 function toggleRawPrompt() {
@@ -2481,7 +2552,7 @@ async function copyNeonPrompt() {
   }
   if (btn) {
     const old = btn.innerHTML;
-    btn.innerHTML = ok ? '✅ پرونده کامل کپی شد! حالا در Gemini Neon پیست کن' : '⚠️ باز کردن متن برای کپی دستی';
+    btn.innerHTML = ok ? '✅ اَبَرپرونده کامل کپی شد!' : '⚠️ باز کردن متن برای کپی دستی';
     if (!ok) toggleRawPrompt();
     setTimeout(() => { btn.innerHTML = old; }, 3200);
   }
