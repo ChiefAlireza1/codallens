@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>TrueCortex | داشبورد فصل‌به‌فصل</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<script src="echarts.min.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -607,7 +607,7 @@ body:not(.is-admin) .admin-only { display: none !important; }
     <div>
       <div class="brand"><span dir="ltr" style="unicode-bidi:isolate">@TrueCortex</span> · دیتای واقعی فصل‌به‌فصل استخراج‌شده از کدال</div>
       <div class="sym-row">
-        <h1 class="sym-title" id="symTitle">#دجابر</h1>
+        <h1 class="sym-title" id="symTitle">در حال بارگذاری...</h1><script>try{var _q=new URLSearchParams(location.search).get("sym");if(_q)document.getElementById("symTitle").textContent="#"+_q;}catch(e){}</script>
         <span class="pill" id="periodBadge">در حال بارگذاری...</span>
         <span class="pill" id="auditBadge"></span>
       </div>
@@ -1698,6 +1698,7 @@ async function init() {
     }
   }
   const sym = _rawSym || 'دجابر';
+  try { /* tc-mpre-v12 */ loadMonthlyReport(sym); } catch(e) {}
   const res = await fetch('data/' + encodeURIComponent(sym) + '.json?v=' + Date.now());
   DATA = await res.json();
   const qs = DATA.quarters;
@@ -2466,6 +2467,10 @@ function _fmtInline(s) {
 }
 
 function renderAiMarkdown(md) {
+  let _liteWarn = '';
+  if ((String(md||'').match(/Flash-Lite/g)||[]).length >= 5) {
+    _liteWarn = '<div class="tc-lite-warn" style="margin:0 0 14px;padding:12px 14px;border-radius:13px;background:#FFF7E6;border:1.5px solid #F0B429;color:#7C4D00;font-size:12.5px;font-weight:700;line-height:1.7;">⚠️ <b>گزارش موقت (تک‌مدله — Flash-Lite):</b> این تحلیل به دلیل تکمیل سهمیه روزانه مدل‌های اصلی، موقتاً با یک مدل سبک تهیه شده و در صف ارتقا به <b>شورای کامل ۶مغزه</b> قرار دارد.</div>';
+  }
   const lines = String(md || '').split(/\r?\n/);
   const htmlParts = [];
   const toc = [];
@@ -2538,7 +2543,7 @@ function renderAiMarkdown(md) {
     htmlParts.push(`<p class="ai-p">${_fmtInline(tr)}</p>`);
     i++;
   }
-  return { html: htmlParts.join('\n'), toc };
+  return { html: _liteWarn + htmlParts.join('\n'), toc };
 }
 
 async function loadAiReport(sym) {
