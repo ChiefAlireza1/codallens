@@ -1,0 +1,442 @@
+{
+  "symbol": "آکو",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 12,
+  "latest_audited": true,
+  "price": 57130.0,
+  "eps_old": null,
+  "eps_new": null,
+  "pe_old": null,
+  "pe_new": null,
+  "product_names": [
+    "انواع باطری",
+    "انواع باطری یو پی اس",
+    "صفحه پلیت",
+    "انواع شمش سرب",
+    "پودر اکسید سرب و pp"
+  ],
+  "quarters": [
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1584847,
+      "pnl": {
+        "revenue": 3631.4,
+        "cogs": 1647.7,
+        "gross_profit": 1983.8,
+        "op_profit": 1911.5,
+        "net_income": 1616.2,
+        "sga": 77.6,
+        "overhead": 289.0,
+        "fin_cost": 297.3,
+        "pbt": 1616.2,
+        "tax": -0.0,
+        "other_op": 5.4,
+        "non_op": 2.0,
+        "other_net": 7.4,
+        "gpm": 54.6,
+        "npm": 44.5,
+        "ovh_sga_pct": 10.1,
+        "sga_rev_pct": 2.1,
+        "sga_cogs_pct": 4.7,
+        "fin_rev_pct": 8.2,
+        "fin_op_pct": 15.6,
+        "tax_eff_pct": -0.0,
+        "tax_op_pct": -0.0,
+        "other_op_in": 5.5,
+        "other_op_ex": -0.1,
+        "inv_in": 0.0,
+        "other_non": 2.0,
+        "tax_rev_pct": -0.0,
+        "net_income_mrial": 16162394.0
+      },
+      "bs": {
+        "ca": 7421.4,
+        "cl": 5013.7,
+        "current_ratio": 1.48,
+        "cash": 533.1,
+        "receivables": 2948.7,
+        "inventory": 3118.4,
+        "prepayments": 821.2,
+        "payables": 1130.4,
+        "loans": 4463.7,
+        "st_loans": 3782.5,
+        "lt_loans": 681.1,
+        "div_payable": 0.0,
+        "tax_payable": 0.0,
+        "short_inv": 0.0,
+        "retained_earnings": 4871.2,
+        "capital": 1002.0,
+        "capital_mrial": 10020000.0,
+        "equity": 5973.4
+      },
+      "cf": {
+        "cfo": 1007.7,
+        "cfi": -1671.1,
+        "cff": 709.4,
+        "loan_in": 2301.9,
+        "loan_out": 1377.7,
+        "loan_net": 924.3,
+        "loan_int": 214.9,
+        "div_paid": 0.0
+      },
+      "products": {
+        "انواع باطری": {
+          "sales_bt": 2476.6,
+          "cogs_bt": 1124.4,
+          "gp_bt": 1352.2,
+          "margin": 54.6
+        },
+        "انواع باطری یو پی اس": {
+          "sales_bt": 759.1,
+          "cogs_bt": 264.1,
+          "gp_bt": 495.0,
+          "margin": 65.2
+        },
+        "صفحه پلیت": {
+          "sales_bt": 343.9,
+          "cogs_bt": 220.5,
+          "gp_bt": 123.5,
+          "margin": 35.9
+        },
+        "پودر اکسید سرب و pp": {
+          "sales_bt": 28.1,
+          "cogs_bt": 25.4,
+          "gp_bt": 2.7,
+          "margin": 9.7
+        },
+        "انواع شمش سرب": {
+          "sales_bt": 12.2,
+          "cogs_bt": 6.8,
+          "gp_bt": 5.4,
+          "margin": 44.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1219.8,
+        "dom_use_bt": 1441.8,
+        "dom_end_bt": 669.0,
+        "imp_buy_bt": 110.2,
+        "imp_use_bt": 184.8,
+        "imp_end_bt": 142.3,
+        "dom_buy_rate": 3.05,
+        "dom_use_rate": 2.66,
+        "imp_buy_rate": 38.4,
+        "imp_use_rate": 11.67,
+        "dom_kg_share": 91.1,
+        "imp_kg_share": 69.8,
+        "dom_buy_idx": 114.3,
+        "dom_buy_cov": 91.1,
+        "dom_buy_n": 4,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 90.7,
+        "dom_use_n": 4,
+        "imp_buy_idx": 121.1,
+        "imp_buy_cov": 69.8,
+        "imp_buy_n": 2,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 84.6,
+        "imp_use_n": 2
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 1.5,
+          "rial_bt": 205.8,
+          "rate_kt": 137.5
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.06,
+          "rial_bt": 7.5,
+          "rate_kt": 131.3
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.6,
+          "rate_kt": 156.9
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 0.01,
+          "rial_bt": 0.2,
+          "rate_kt": 19.8
+        },
+        "out_منات آذربایجان": {
+          "curr": "منات آذربایجان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 92.4
+        },
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 0.02,
+          "rial_bt": 2.1,
+          "rate_kt": 114.4
+        },
+        "in_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "in",
+          "fx_m": 0.02,
+          "rial_bt": 2.1,
+          "rate_kt": 114.4
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": false,
+      "tno": 1612384,
+      "pnl": {
+        "revenue": 0.0,
+        "cogs": 0.0,
+        "gross_profit": 0.0,
+        "op_profit": 0.0,
+        "net_income": 0.0,
+        "sga": 357.9,
+        "overhead": 371.2,
+        "fin_cost": 0.0,
+        "pbt": 0.0,
+        "tax": 0.0,
+        "other_op": 0.0,
+        "non_op": 0.0,
+        "other_net": 0.0,
+        "gpm": 0.0,
+        "npm": 0.0,
+        "ovh_sga_pct": 0.0,
+        "sga_rev_pct": 0.0,
+        "sga_cogs_pct": 0.0,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 0.0,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 0.0,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": 0.0
+      },
+      "bs": {
+        "ca": 0.0,
+        "cl": 0.0,
+        "current_ratio": 0.0,
+        "cash": 0.0,
+        "receivables": 0.0,
+        "inventory": 0.0,
+        "prepayments": 0.0,
+        "payables": 0.0,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 0.0,
+        "short_inv": 0.0,
+        "retained_earnings": 0.0,
+        "capital": 0.0,
+        "capital_mrial": 0.0,
+        "equity": 0.0
+      },
+      "cf": {
+        "cfo": 2282.5,
+        "cfi": 1516.5,
+        "cff": -3506.7,
+        "loan_in": 3768.0,
+        "loan_out": 3732.9,
+        "loan_net": 35.0,
+        "loan_int": 298.1,
+        "div_paid": 3243.6
+      },
+      "products": {
+        "انواع باطری": {
+          "sales_bt": 3789.8,
+          "cogs_bt": 2033.0,
+          "gp_bt": 1756.8,
+          "margin": 46.4
+        },
+        "انواع باطری یو پی اس": {
+          "sales_bt": 1447.0,
+          "cogs_bt": 609.9,
+          "gp_bt": 837.1,
+          "margin": 57.9
+        },
+        "صفحه پلیت": {
+          "sales_bt": 637.2,
+          "cogs_bt": 460.2,
+          "gp_bt": 177.0,
+          "margin": 27.8
+        },
+        "پودر اکسید سرب و pp": {
+          "sales_bt": 27.6,
+          "cogs_bt": 28.9,
+          "gp_bt": -1.3,
+          "margin": -4.7
+        },
+        "انواع شمش سرب": {
+          "sales_bt": 43.9,
+          "cogs_bt": 37.5,
+          "gp_bt": 6.4,
+          "margin": 14.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1438.4,
+        "dom_use_bt": 1548.0,
+        "dom_end_bt": 559.4,
+        "imp_buy_bt": 633.6,
+        "imp_use_bt": 536.5,
+        "imp_end_bt": 239.4,
+        "dom_buy_rate": 3.19,
+        "dom_use_rate": 3.17,
+        "imp_buy_rate": 2.8,
+        "imp_use_rate": 2.46,
+        "dom_kg_share": 89.8,
+        "imp_kg_share": 76.1,
+        "dom_buy_idx": 126.0,
+        "dom_buy_cov": 89.8,
+        "dom_buy_n": 3,
+        "dom_use_idx": 123.6,
+        "dom_use_cov": 88.7,
+        "dom_use_n": 4,
+        "imp_buy_idx": 89.5,
+        "imp_buy_cov": 82.9,
+        "imp_buy_n": 3,
+        "imp_use_idx": 109.4,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 3
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": null
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": null
+        },
+        "out_منات آذربایجان": {
+          "curr": "منات آذربایجان",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.02,
+          "rial_bt": 0.0,
+          "rate_kt": 0.1
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 0.8,
+      "rate_kt": 270.0
+    },
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 1.5,
+      "rate_kt": 296.2
+    },
+    "out_یوان": {
+      "curr": "یوان",
+      "type": "out",
+      "fx_m": 0.01,
+      "rial_bt": 0.4,
+      "rate_kt": 32.4
+    },
+    "out_منات آذربایجان": {
+      "curr": "منات آذربایجان",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 0.1,
+      "rate_kt": 178.5
+    },
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 0.02,
+      "rial_bt": 0.0,
+      "rate_kt": 0.1
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "انواع باطری": {
+        "sales_bt": 4239.6,
+        "cogs_bt": null,
+        "gp_bt": 1967.2,
+        "margin": 46.4,
+        "gp_is_projected": true
+      },
+      "انواع باطری یو پی اس": {
+        "sales_bt": 1899.6,
+        "cogs_bt": null,
+        "gp_bt": 1099.8,
+        "margin": 57.9,
+        "gp_is_projected": true
+      },
+      "صفحه پلیت": {
+        "sales_bt": 633.8,
+        "cogs_bt": null,
+        "gp_bt": 176.2,
+        "margin": 27.8,
+        "gp_is_projected": true
+      },
+      "پودر اکسید سرب و pp": {
+        "sales_bt": 46.8,
+        "cogs_bt": null,
+        "gp_bt": -2.2,
+        "margin": -4.7,
+        "gp_is_projected": true
+      },
+      "انواع شمش سرب": {
+        "sales_bt": 45.0,
+        "cogs_bt": null,
+        "gp_bt": 6.6,
+        "margin": 14.7,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "",
+      "eps": 3299.0,
+      "dps": 3244.0,
+      "pct": 98.3,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": []
+}
