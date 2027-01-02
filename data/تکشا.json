@@ -1,0 +1,785 @@
+{
+  "symbol": "تکشا",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 3,
+  "latest_audited": false,
+  "price": 20670.0,
+  "eps_old": 310,
+  "eps_new": 388,
+  "pe_old": 66.7,
+  "pe_new": 53.3,
+  "product_names": [
+    "خدمات فنی و مهندسی",
+    "انواع شیر دوش سیار",
+    "نصب و راه اندازی"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1420471,
+      "pnl": {
+        "revenue": 44.2,
+        "cogs": 33.9,
+        "gross_profit": 10.3,
+        "op_profit": 3.0,
+        "net_income": 2.7,
+        "sga": 6.3,
+        "overhead": 2.1,
+        "fin_cost": 0.4,
+        "pbt": 2.7,
+        "tax": -0.0,
+        "other_op": -1.0,
+        "non_op": 0.0,
+        "other_net": -0.9,
+        "gpm": 23.3,
+        "npm": 6.0,
+        "ovh_sga_pct": 19.0,
+        "sga_rev_pct": 14.3,
+        "sga_cogs_pct": 18.6,
+        "fin_rev_pct": 0.9,
+        "fin_op_pct": 13.3,
+        "tax_eff_pct": -0.0,
+        "tax_op_pct": -0.0,
+        "other_op_in": 0.0,
+        "other_op_ex": -1.0,
+        "inv_in": 0.0,
+        "other_non": 0.0,
+        "tax_rev_pct": -0.0,
+        "net_income_mrial": 26615.0
+      },
+      "bs": {
+        "ca": 212.5,
+        "cl": 87.4,
+        "current_ratio": 2.43,
+        "cash": 12.5,
+        "receivables": 80.1,
+        "inventory": 75.7,
+        "prepayments": 22.7,
+        "payables": 27.1,
+        "loans": 10.3,
+        "st_loans": 10.3,
+        "lt_loans": 0.0,
+        "div_payable": 0.5,
+        "tax_payable": 0.0,
+        "short_inv": 21.6,
+        "retained_earnings": 41.5,
+        "capital": 80.0,
+        "capital_mrial": 800000.0,
+        "equity": 124.8
+      },
+      "cf": {
+        "cfo": 11.6,
+        "cfi": -20.4,
+        "cff": 10.0,
+        "loan_in": 10.0,
+        "loan_out": 0.0,
+        "loan_net": 10.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "انواع شیر دوش سیار": {
+          "sales_bt": 0.2,
+          "cogs_bt": 0.1,
+          "gp_bt": 0.0,
+          "margin": 30.0
+        },
+        "انواع شیردوش ثابت": {
+          "sales_bt": 30.2,
+          "cogs_bt": 20.8,
+          "gp_bt": 9.4,
+          "margin": 31.1
+        },
+        "ماشین جوجه کشی": {
+          "sales_bt": 0.6,
+          "cogs_bt": 0.4,
+          "gp_bt": 0.2,
+          "margin": 30.0
+        },
+        "نصب و راه اندازی": {
+          "sales_bt": 0.7,
+          "cogs_bt": 2.1,
+          "gp_bt": -1.4,
+          "margin": -210.2
+        },
+        "خدمات فنی و مهندسی": {
+          "sales_bt": 0.2,
+          "cogs_bt": 1.9,
+          "gp_bt": -1.6,
+          "margin": -750.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 0.0,
+        "dom_use_bt": 27.6,
+        "dom_end_bt": 39.6,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 99.8,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": 68.9
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": 68.9
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 6,
+      "audited": true,
+      "tno": 1489194,
+      "pnl": {
+        "revenue": 26.0,
+        "cogs": 7.2,
+        "gross_profit": 18.8,
+        "op_profit": 11.6,
+        "net_income": 12.1,
+        "sga": 8.3,
+        "overhead": 2.8,
+        "fin_cost": 0.5,
+        "pbt": 12.1,
+        "tax": 0.0,
+        "other_op": 1.2,
+        "non_op": 1.0,
+        "other_net": 2.2,
+        "gpm": 72.2,
+        "npm": 46.5,
+        "ovh_sga_pct": 42.7,
+        "sga_rev_pct": 31.9,
+        "sga_cogs_pct": 115.3,
+        "fin_rev_pct": 1.9,
+        "fin_op_pct": 4.3,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 0.2,
+        "other_op_ex": 0.9,
+        "inv_in": 0.0,
+        "other_non": 1.0,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": 120801.0
+      },
+      "bs": {
+        "ca": 186.5,
+        "cl": 54.5,
+        "current_ratio": 3.42,
+        "cash": 5.5,
+        "receivables": 67.0,
+        "inventory": 85.6,
+        "prepayments": 19.9,
+        "payables": 15.5,
+        "loans": 10.9,
+        "st_loans": 10.9,
+        "lt_loans": 0.0,
+        "div_payable": 0.9,
+        "tax_payable": 3.9,
+        "short_inv": 8.5,
+        "retained_earnings": 49.5,
+        "capital": 80.0,
+        "capital_mrial": 800000.0,
+        "equity": 132.8
+      },
+      "cf": {
+        "cfo": -15.8,
+        "cfi": 12.5,
+        "cff": -3.7,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 3.7
+      },
+      "products": {
+        "ماشین جوجه کشی": {
+          "sales_bt": 1.1,
+          "cogs_bt": 0.1,
+          "gp_bt": 1.0,
+          "margin": 91.1
+        },
+        "انواع شیردوش ثابت": {
+          "sales_bt": 5.0,
+          "cogs_bt": -1.5,
+          "gp_bt": 6.5,
+          "margin": 131.0
+        },
+        "انواع شیر دوش سیار": {
+          "sales_bt": 0.6,
+          "cogs_bt": 0.7,
+          "gp_bt": -0.1,
+          "margin": -20.7
+        },
+        "نصب و راه اندازی": {
+          "sales_bt": 1.5,
+          "cogs_bt": 4.3,
+          "gp_bt": -2.7,
+          "margin": -180.4
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 22.0,
+        "dom_use_bt": -1.8,
+        "dom_end_bt": 63.4,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 85.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 9,
+      "audited": false,
+      "tno": 1514135,
+      "pnl": {
+        "revenue": 32.6,
+        "cogs": 22.1,
+        "gross_profit": 10.5,
+        "op_profit": 4.5,
+        "net_income": -1.8,
+        "sga": 3.1,
+        "overhead": 0.8,
+        "fin_cost": 1.1,
+        "pbt": 0.9,
+        "tax": 2.7,
+        "other_op": -2.9,
+        "non_op": -2.5,
+        "other_net": -5.4,
+        "gpm": 32.2,
+        "npm": -5.7,
+        "ovh_sga_pct": 12.0,
+        "sga_rev_pct": 9.5,
+        "sga_cogs_pct": 14.0,
+        "fin_rev_pct": 3.4,
+        "fin_op_pct": 24.4,
+        "tax_eff_pct": 300.0,
+        "tax_op_pct": 79.4,
+        "other_op_in": 0.4,
+        "other_op_ex": -3.2,
+        "inv_in": 0.0,
+        "other_non": -2.5,
+        "tax_rev_pct": 8.3,
+        "net_income_mrial": -18423.0
+      },
+      "bs": {
+        "ca": 187.8,
+        "cl": 59.4,
+        "current_ratio": 3.16,
+        "cash": 11.7,
+        "receivables": 57.8,
+        "inventory": 92.2,
+        "prepayments": 5.4,
+        "payables": 14.3,
+        "loans": 13.1,
+        "st_loans": 13.1,
+        "lt_loans": 0.0,
+        "div_payable": 0.5,
+        "tax_payable": 5.8,
+        "short_inv": 20.7,
+        "retained_earnings": 47.7,
+        "capital": 80.0,
+        "capital_mrial": 800000.0,
+        "equity": 131.0
+      },
+      "cf": {
+        "cfo": 10.6,
+        "cfi": -5.4,
+        "cff": 1.0,
+        "loan_in": 12.5,
+        "loan_out": 10.0,
+        "loan_net": 2.5,
+        "loan_int": 1.1,
+        "div_paid": 0.4
+      },
+      "products": {
+        "ماشین جوجه کشی": {
+          "sales_bt": 4.4,
+          "cogs_bt": 3.2,
+          "gp_bt": 1.2,
+          "margin": 27.2
+        },
+        "انواع شیردوش ثابت": {
+          "sales_bt": 0.0,
+          "cogs_bt": 1.9,
+          "gp_bt": -1.9,
+          "margin": 0.0
+        },
+        "انواع شیر دوش سیار": {
+          "sales_bt": 0.1,
+          "cogs_bt": -0.3,
+          "gp_bt": 0.4,
+          "margin": 317.6
+        },
+        "نصب و راه اندازی": {
+          "sales_bt": 0.9,
+          "cogs_bt": -3.7,
+          "gp_bt": 4.6,
+          "margin": 519.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 14.1,
+        "dom_use_bt": 14.1,
+        "dom_end_bt": 58.7,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 12,
+      "audited": true,
+      "tno": 1596003,
+      "pnl": {
+        "revenue": 35.6,
+        "cogs": 15.1,
+        "gross_profit": 20.5,
+        "op_profit": 9.2,
+        "net_income": 11.9,
+        "sga": 13.5,
+        "overhead": 3.6,
+        "fin_cost": 0.8,
+        "pbt": 15.0,
+        "tax": 3.1,
+        "other_op": 2.2,
+        "non_op": 6.6,
+        "other_net": 8.8,
+        "gpm": 57.6,
+        "npm": 33.3,
+        "ovh_sga_pct": 48.0,
+        "sga_rev_pct": 37.9,
+        "sga_cogs_pct": 89.4,
+        "fin_rev_pct": 2.2,
+        "fin_op_pct": 8.7,
+        "tax_eff_pct": 20.7,
+        "tax_op_pct": 36.9,
+        "other_op_in": 0.0,
+        "other_op_ex": 2.1,
+        "inv_in": 0.0,
+        "other_non": 6.6,
+        "tax_rev_pct": 8.7,
+        "net_income_mrial": 118671.0
+      },
+      "bs": {
+        "ca": 200.4,
+        "cl": 61.2,
+        "current_ratio": 3.27,
+        "cash": 11.2,
+        "receivables": 49.1,
+        "inventory": 94.3,
+        "prepayments": 27.9,
+        "payables": 17.7,
+        "loans": 13.9,
+        "st_loans": 13.9,
+        "lt_loans": 0.0,
+        "div_payable": 0.5,
+        "tax_payable": 9.6,
+        "short_inv": 17.8,
+        "retained_earnings": 52.0,
+        "capital": 80.0,
+        "capital_mrial": 800000.0,
+        "equity": 136.5
+      },
+      "cf": {
+        "cfo": -1.5,
+        "cfi": -2.0,
+        "cff": 2.5,
+        "loan_in": 14.2,
+        "loan_out": 10.0,
+        "loan_net": 4.2,
+        "loan_int": 1.7,
+        "div_paid": 0.0
+      },
+      "products": {
+        "ماشین جوجه کشی": {
+          "sales_bt": -4.6,
+          "cogs_bt": -3.0,
+          "gp_bt": -1.6,
+          "margin": 0.0
+        },
+        "انواع شیردوش ثابت": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.9,
+          "gp_bt": 0.9,
+          "margin": 0.0
+        },
+        "انواع شیر دوش سیار": {
+          "sales_bt": 0.1,
+          "cogs_bt": 0.2,
+          "gp_bt": -0.1,
+          "margin": -56.6
+        },
+        "نصب و راه اندازی": {
+          "sales_bt": 2.0,
+          "cogs_bt": 16.0,
+          "gp_bt": -14.0,
+          "margin": -691.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 12.3,
+        "dom_use_bt": 4.9,
+        "dom_end_bt": 70.8,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {}
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1617876,
+      "pnl": {
+        "revenue": 39.2,
+        "cogs": 22.3,
+        "gross_profit": 16.9,
+        "op_profit": 8.5,
+        "net_income": 8.9,
+        "sga": 8.8,
+        "overhead": 1.3,
+        "fin_cost": 1.0,
+        "pbt": 8.9,
+        "tax": -0.0,
+        "other_op": 0.4,
+        "non_op": 1.4,
+        "other_net": 1.8,
+        "gpm": 43.2,
+        "npm": 22.8,
+        "ovh_sga_pct": 25.8,
+        "sga_rev_pct": 22.4,
+        "sga_cogs_pct": 39.5,
+        "fin_rev_pct": 2.6,
+        "fin_op_pct": 11.8,
+        "tax_eff_pct": -0.0,
+        "tax_op_pct": -0.0,
+        "other_op_in": 0.4,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 1.4,
+        "tax_rev_pct": -0.0,
+        "net_income_mrial": 89281.0
+      },
+      "bs": {
+        "ca": 229.5,
+        "cl": 80.4,
+        "current_ratio": 2.85,
+        "cash": 30.8,
+        "receivables": 58.7,
+        "inventory": 100.2,
+        "prepayments": 39.4,
+        "payables": 22.1,
+        "loans": 13.2,
+        "st_loans": 13.2,
+        "lt_loans": 0.0,
+        "div_payable": 0.5,
+        "tax_payable": 9.6,
+        "short_inv": 0.3,
+        "retained_earnings": 60.9,
+        "capital": 80.0,
+        "capital_mrial": 800000.0,
+        "equity": 145.5
+      },
+      "cf": {
+        "cfo": 2.2,
+        "cfi": 17.5,
+        "cff": 0.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "انواع شیر دوش سیار": {
+          "sales_bt": 0.4,
+          "cogs_bt": 0.2,
+          "gp_bt": 0.2,
+          "margin": 43.0
+        },
+        "خدمات فنی و مهندسی": {
+          "sales_bt": 1.5,
+          "cogs_bt": 2.4,
+          "gp_bt": -0.8,
+          "margin": -55.0
+        },
+        "نصب و راه اندازی": {
+          "sales_bt": 0.3,
+          "cogs_bt": 1.0,
+          "gp_bt": -0.6,
+          "margin": -197.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 11.9,
+        "dom_use_bt": 12.7,
+        "dom_end_bt": 70.0,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 46.2,
+        "dom_buy_cov": 99.9,
+        "dom_buy_n": 1,
+        "dom_use_idx": 49.2,
+        "dom_use_cov": 99.7,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": 166.8
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": 166.8
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 0.3,
+      "rate_kt": 199.2
+    },
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 0.0,
+      "rial_bt": 0.3,
+      "rate_kt": 199.2
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "ماشین جوجه کشی": {
+        "sales_bt": 3.7,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "انواع شیردوش ثابت": {
+        "sales_bt": 19.0,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "انواع شیر دوش سیار": {
+        "sales_bt": 0.5,
+        "cogs_bt": null,
+        "gp_bt": 0.2,
+        "margin": 43.0,
+        "gp_is_projected": true
+      },
+      "خدمات فنی و مهندسی": {
+        "sales_bt": 3.5,
+        "cogs_bt": null,
+        "gp_bt": -1.9,
+        "margin": -55.0,
+        "gp_is_projected": true
+      },
+      "نصب و راه اندازی": {
+        "sales_bt": 3.6,
+        "cogs_bt": null,
+        "gp_bt": -7.0,
+        "margin": -197.0,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 732.0,
+      "dps": 74.0,
+      "pct": 10.1,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 300.0,
+      "dps": 46.0,
+      "pct": 15.3,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1404,
+      "fy_end": "1404/03/31",
+      "eps": 24.0,
+      "dps": 5.0,
+      "pct": 20.8,
+      "src": "codal"
+    },
+    {
+      "jy": 1405,
+      "pub_y": 1405,
+      "fy_end": "1405/03/31",
+      "eps": 310.0,
+      "dps": 62.0,
+      "pct": 20.0,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [],
+  "live_valuation": {
+    "ts": 1798858487,
+    "sym": "تکشا",
+    "p_last": 19550,
+    "p_close": 20670,
+    "mcap_bt": 1564.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": []
+  }
+}
