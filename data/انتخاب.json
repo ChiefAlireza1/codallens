@@ -1,0 +1,1098 @@
+{
+  "symbol": "انتخاب",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 9,
+  "latest_audited": false,
+  "price": 5490.0,
+  "eps_old": 271,
+  "eps_new": 326,
+  "pe_old": 20.3,
+  "pe_new": 16.8,
+  "product_names": [
+    "محصولات برودتی-شرکت اصلی."
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 9,
+      "audited": false,
+      "tno": 1423756,
+      "pnl": {
+        "revenue": 3626.4,
+        "cogs": 2597.9,
+        "gross_profit": 1028.5,
+        "op_profit": 748.8,
+        "net_income": 407.1,
+        "sga": 304.6,
+        "overhead": 258.4,
+        "fin_cost": 335.9,
+        "pbt": 419.2,
+        "tax": 12.1,
+        "other_op": 24.9,
+        "non_op": 6.3,
+        "other_net": 31.2,
+        "gpm": 28.4,
+        "npm": 11.2,
+        "ovh_sga_pct": 15.5,
+        "sga_rev_pct": 8.4,
+        "sga_cogs_pct": 11.7,
+        "fin_rev_pct": 9.3,
+        "fin_op_pct": 44.9,
+        "tax_eff_pct": 2.9,
+        "tax_op_pct": 2.9,
+        "other_op_in": 31.1,
+        "other_op_ex": -6.2,
+        "inv_in": 0.0,
+        "other_non": 6.3,
+        "tax_rev_pct": 0.3,
+        "net_income_mrial": 4071184.0
+      },
+      "bs": {
+        "ca": 18555.0,
+        "cl": 19407.3,
+        "current_ratio": 0.96,
+        "cash": 679.6,
+        "receivables": 13019.2,
+        "inventory": 1355.3,
+        "prepayments": 3500.8,
+        "payables": 9991.3,
+        "loans": 9201.2,
+        "st_loans": 8801.2,
+        "lt_loans": 400.0,
+        "div_payable": 596.9,
+        "tax_payable": 18.0,
+        "short_inv": 0.0,
+        "retained_earnings": 2197.5,
+        "capital": 15334.1,
+        "capital_mrial": 153340603.0,
+        "equity": 17904.4
+      },
+      "cf": {
+        "cfo": 1407.7,
+        "cfi": -7.2,
+        "cff": -1637.1,
+        "loan_in": 7361.8,
+        "loan_out": 5442.6,
+        "loan_net": 1919.2,
+        "loan_int": 310.5,
+        "div_paid": 3245.8
+      },
+      "products": {
+        "محصولات برودتی-شرکت اصلی.": {
+          "sales_bt": 3330.2,
+          "cogs_bt": 2391.3,
+          "gp_bt": 938.9,
+          "margin": 28.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1266.9,
+        "dom_use_bt": 1253.0,
+        "dom_end_bt": 331.7,
+        "imp_buy_bt": 1026.3,
+        "imp_use_bt": 863.1,
+        "imp_end_bt": 878.6,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 99.7,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": 112.5,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 4.7,
+          "rial_bt": 338.0,
+          "rate_kt": 71.9
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 19.61,
+          "rial_bt": 183.9,
+          "rate_kt": 9.4
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 12,
+      "audited": true,
+      "tno": 1522672,
+      "pnl": {
+        "revenue": 5873.2,
+        "cogs": 3678.0,
+        "gross_profit": 2195.2,
+        "op_profit": 3582.9,
+        "net_income": 2392.8,
+        "sga": 589.1,
+        "overhead": 360.1,
+        "fin_cost": 1103.4,
+        "pbt": 2483.8,
+        "tax": 91.0,
+        "other_op": 1976.8,
+        "non_op": 4.3,
+        "other_net": 1981.1,
+        "gpm": 37.4,
+        "npm": 40.7,
+        "ovh_sga_pct": 16.2,
+        "sga_rev_pct": 10.0,
+        "sga_cogs_pct": 16.0,
+        "fin_rev_pct": 18.8,
+        "fin_op_pct": 30.8,
+        "tax_eff_pct": 3.7,
+        "tax_op_pct": 3.7,
+        "other_op_in": 2093.2,
+        "other_op_ex": -116.4,
+        "inv_in": 0.0,
+        "other_non": 4.3,
+        "tax_rev_pct": 1.5,
+        "net_income_mrial": 23928343.0
+      },
+      "bs": {
+        "ca": 26071.4,
+        "cl": 24487.9,
+        "current_ratio": 1.06,
+        "cash": 1161.4,
+        "receivables": 11306.7,
+        "inventory": 2367.8,
+        "prepayments": 11235.4,
+        "payables": 13569.3,
+        "loans": 8137.1,
+        "st_loans": 8137.1,
+        "lt_loans": 0.0,
+        "div_payable": 92.2,
+        "tax_payable": 87.8,
+        "short_inv": 0.0,
+        "retained_earnings": 4469.1,
+        "capital": 15334.1,
+        "capital_mrial": 153340603.0,
+        "equity": 20297.2
+      },
+      "cf": {
+        "cfo": -7737.5,
+        "cfi": -83.9,
+        "cff": 8300.6,
+        "loan_in": 11780.7,
+        "loan_out": 5186.4,
+        "loan_net": 6594.2,
+        "loan_int": 948.4,
+        "div_paid": 2654.8
+      },
+      "products": {
+        "محصولات برودتی-شرکت اصلی.": {
+          "sales_bt": 5182.0,
+          "cogs_bt": 3049.2,
+          "gp_bt": 2132.8,
+          "margin": 41.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1705.5,
+        "dom_use_bt": 1688.6,
+        "dom_end_bt": 348.6,
+        "imp_buy_bt": 1477.6,
+        "imp_use_bt": 1089.7,
+        "imp_end_bt": 1266.6,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 244.2,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 163.6,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": 109.2,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 74.7,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 6.67,
+          "rial_bt": 746.9,
+          "rate_kt": 111.9
+        },
+        "out_وون": {
+          "curr": "وون",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.8,
+          "rate_kt": null
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 37.6
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.06,
+          "rial_bt": 8.8,
+          "rate_kt": 139.2
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 6.3,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 3,
+      "audited": false,
+      "tno": 1527206,
+      "pnl": {
+        "revenue": 5916.9,
+        "cogs": 3990.0,
+        "gross_profit": 1926.9,
+        "op_profit": 1289.3,
+        "net_income": 541.0,
+        "sga": 404.1,
+        "overhead": 300.1,
+        "fin_cost": 751.6,
+        "pbt": 541.4,
+        "tax": 0.4,
+        "other_op": -233.4,
+        "non_op": 3.6,
+        "other_net": -229.8,
+        "gpm": 32.6,
+        "npm": 9.1,
+        "ovh_sga_pct": 11.9,
+        "sga_rev_pct": 6.8,
+        "sga_cogs_pct": 10.1,
+        "fin_rev_pct": 12.7,
+        "fin_op_pct": 58.3,
+        "tax_eff_pct": 0.1,
+        "tax_op_pct": 0.1,
+        "other_op_in": 34.3,
+        "other_op_ex": -267.6,
+        "inv_in": 0.0,
+        "other_non": 3.6,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": 5409644.0
+      },
+      "bs": {
+        "ca": 27371.9,
+        "cl": 25235.2,
+        "current_ratio": 1.08,
+        "cash": 593.9,
+        "receivables": 13706.3,
+        "inventory": 3054.4,
+        "prepayments": 10017.2,
+        "payables": 15655.1,
+        "loans": 9399.7,
+        "st_loans": 9399.7,
+        "lt_loans": 0.0,
+        "div_payable": 92.2,
+        "tax_payable": 88.2,
+        "short_inv": 0.0,
+        "retained_earnings": 5010.1,
+        "capital": 15334.1,
+        "capital_mrial": 153340603.0,
+        "equity": 20838.2
+      },
+      "cf": {
+        "cfo": -1024.3,
+        "cfi": -54.2,
+        "cff": 511.0,
+        "loan_in": 7650.1,
+        "loan_out": 6450.1,
+        "loan_net": 1200.0,
+        "loan_int": 689.1,
+        "div_paid": 0.0
+      },
+      "products": {
+        "محصولات برودتی-شرکت اصلی.": {
+          "sales_bt": 4530.0,
+          "cogs_bt": 2637.3,
+          "gp_bt": 1892.7,
+          "margin": 41.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 1389.6,
+        "dom_use_bt": 1497.4,
+        "dom_end_bt": 240.8,
+        "imp_buy_bt": 541.1,
+        "imp_use_bt": 834.0,
+        "imp_end_bt": 973.7,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 230.6,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 213.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": 54.4,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 80.5,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 2.4,
+          "rial_bt": 379.5,
+          "rate_kt": 158.3
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 9.89,
+          "rial_bt": 197.7,
+          "rate_kt": 20.0
+        },
+        "out_وون": {
+          "curr": "وون",
+          "type": "out",
+          "fx_m": 365.84,
+          "rial_bt": 33.5,
+          "rate_kt": 0.1
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.21,
+          "rial_bt": 28.8,
+          "rate_kt": 136.2
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.6,
+          "rial_bt": 1.9,
+          "rate_kt": 3.1
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 2.64,
+          "rial_bt": 98.7,
+          "rate_kt": 37.4
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1593095,
+      "pnl": {
+        "revenue": 9725.7,
+        "cogs": 6028.7,
+        "gross_profit": 3697.0,
+        "op_profit": 1674.6,
+        "net_income": 809.9,
+        "sga": 1076.3,
+        "overhead": 347.1,
+        "fin_cost": 566.7,
+        "pbt": 1118.9,
+        "tax": 309.0,
+        "other_op": -946.1,
+        "non_op": 11.0,
+        "other_net": -935.1,
+        "gpm": 38.0,
+        "npm": 8.3,
+        "ovh_sga_pct": 14.6,
+        "sga_rev_pct": 11.1,
+        "sga_cogs_pct": 17.9,
+        "fin_rev_pct": 5.8,
+        "fin_op_pct": 33.8,
+        "tax_eff_pct": 27.6,
+        "tax_op_pct": 27.9,
+        "other_op_in": 122.8,
+        "other_op_ex": -1068.9,
+        "inv_in": 0.0,
+        "other_non": 11.0,
+        "tax_rev_pct": 3.2,
+        "net_income_mrial": 8098933.0
+      },
+      "bs": {
+        "ca": 28469.3,
+        "cl": 29980.2,
+        "current_ratio": 0.95,
+        "cash": 687.8,
+        "receivables": 13622.0,
+        "inventory": 3588.5,
+        "prepayments": 10570.9,
+        "payables": 13615.5,
+        "loans": 12131.2,
+        "st_loans": 7457.1,
+        "lt_loans": 4674.1,
+        "div_payable": 2288.3,
+        "tax_payable": 397.3,
+        "short_inv": 0.0,
+        "retained_earnings": 3529.0,
+        "capital": 15334.1,
+        "capital_mrial": 153340603.0,
+        "equity": 19424.7
+      },
+      "cf": {
+        "cfo": 762.5,
+        "cfi": -848.9,
+        "cff": 173.7,
+        "loan_in": 7137.5,
+        "loan_out": 6205.2,
+        "loan_net": 932.3,
+        "loan_int": 731.3,
+        "div_paid": 27.3
+      },
+      "products": {
+        "محصولات برودتی-شرکت اصلی.": {
+          "sales_bt": 6897.1,
+          "cogs_bt": 3395.5,
+          "gp_bt": 3501.6,
+          "margin": 50.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2372.9,
+        "dom_use_bt": 2001.2,
+        "dom_end_bt": 612.5,
+        "imp_buy_bt": 1829.4,
+        "imp_use_bt": 1440.1,
+        "imp_end_bt": 1362.9,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 328.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 346.7,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": 207.1,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 159.6,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 16.49,
+          "rial_bt": 2779.5,
+          "rate_kt": 168.6
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 2.95,
+          "rial_bt": 78.9,
+          "rate_kt": 26.7
+        },
+        "out_وون": {
+          "curr": "وون",
+          "type": "out",
+          "fx_m": 0.01,
+          "rial_bt": 1.4,
+          "rate_kt": 184.9
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.07,
+          "rial_bt": 12.3,
+          "rate_kt": 180.4
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 6.0,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 9,
+      "audited": false,
+      "tno": 1617307,
+      "pnl": {
+        "revenue": 10672.0,
+        "cogs": 6653.6,
+        "gross_profit": 4018.4,
+        "op_profit": 3014.9,
+        "net_income": 1261.8,
+        "sga": 733.2,
+        "overhead": 416.4,
+        "fin_cost": 1368.1,
+        "pbt": 1645.6,
+        "tax": 383.8,
+        "other_op": -270.2,
+        "non_op": -1.2,
+        "other_net": -271.5,
+        "gpm": 37.7,
+        "npm": 11.8,
+        "ovh_sga_pct": 10.8,
+        "sga_rev_pct": 6.9,
+        "sga_cogs_pct": 11.0,
+        "fin_rev_pct": 12.8,
+        "fin_op_pct": 45.4,
+        "tax_eff_pct": 23.3,
+        "tax_op_pct": 23.3,
+        "other_op_in": 189.4,
+        "other_op_ex": -459.6,
+        "inv_in": 0.0,
+        "other_non": -1.2,
+        "tax_rev_pct": 3.6,
+        "net_income_mrial": 12617933.0
+      },
+      "bs": {
+        "ca": 40173.4,
+        "cl": 40246.3,
+        "current_ratio": 1.0,
+        "cash": 2020.6,
+        "receivables": 19839.3,
+        "inventory": 4714.7,
+        "prepayments": 13598.9,
+        "payables": 19021.7,
+        "loans": 16540.5,
+        "st_loans": 16540.5,
+        "lt_loans": 0.0,
+        "div_payable": 169.5,
+        "tax_payable": 693.2,
+        "short_inv": 0.0,
+        "retained_earnings": 4727.7,
+        "capital": 15334.1,
+        "capital_mrial": 153340603.0,
+        "equity": 20686.4
+      },
+      "cf": {
+        "cfo": -2242.4,
+        "cfi": 688.9,
+        "cff": 2886.3,
+        "loan_in": 18512.4,
+        "loan_out": 12316.9,
+        "loan_net": 6195.5,
+        "loan_int": 1190.4,
+        "div_paid": 2118.8
+      },
+      "products": {
+        "محصولات برودتی-شرکت اصلی.": {
+          "sales_bt": 8719.7,
+          "cogs_bt": 5262.1,
+          "gp_bt": 3457.6,
+          "margin": 39.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 3674.3,
+        "dom_use_bt": 3424.9,
+        "dom_end_bt": 861.8,
+        "imp_buy_bt": 1370.9,
+        "imp_use_bt": 1663.7,
+        "imp_end_bt": 1070.1,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 469.7,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 445.2,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": 112.4,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 144.4,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 5.0,
+          "rial_bt": 1454.2,
+          "rate_kt": 290.6
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 7.32,
+          "rial_bt": 230.3,
+          "rate_kt": 31.5
+        },
+        "out_وون": {
+          "curr": "وون",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 9.9,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.55,
+          "rial_bt": 98.9,
+          "rate_kt": 179.2
+        },
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": null
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 7.96,
+          "rial_bt": 381.0,
+          "rate_kt": 47.9
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 7.17,
+      "rial_bt": 1591.5,
+      "rate_kt": 222.1
+    },
+    "out_یوان": {
+      "curr": "یوان",
+      "type": "out",
+      "fx_m": 6.05,
+      "rial_bt": 174.9,
+      "rate_kt": 28.9
+    },
+    "out_وون": {
+      "curr": "وون",
+      "type": "out",
+      "fx_m": 109.75,
+      "rial_bt": 15.5,
+      "rate_kt": 0.1
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 0.25,
+      "rial_bt": 48.3,
+      "rate_kt": 193.6
+    },
+    "out_لیر ترکیه": {
+      "curr": "لیر ترکیه",
+      "type": "out",
+      "fx_m": 0.18,
+      "rial_bt": 0.7,
+      "rate_kt": 4.0
+    },
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 3.18,
+      "rial_bt": 167.6,
+      "rate_kt": 52.7
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "محصولات برودتی-شرکت اصلی.": {
+        "sales_bt": 7395.5,
+        "cogs_bt": null,
+        "gp_bt": 2936.0,
+        "margin": 39.7,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "",
+      "eps": 3903.0,
+      "dps": 3500.0,
+      "pct": 89.7,
+      "src": "tg"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1402,
+      "fy_end": "1402/09/30",
+      "eps": 3903.0,
+      "dps": 3500.0,
+      "pct": 89.7,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "",
+      "eps": 286.0,
+      "dps": 260.0,
+      "pct": 90.9,
+      "src": "tg"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "",
+      "eps": 226.0,
+      "dps": 145.0,
+      "pct": 64.2,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "سپید مطهر انتخاب",
+      "ownership": 99.0,
+      "cost_bt": 4371.6,
+      "income_bt": 1101.8,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 1101.8,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "ارمغان صنعت میلاد",
+      "ownership": 99.0,
+      "cost_bt": 876.4,
+      "income_bt": 294.1,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 294.1,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "تولیدی و بازرگانی حایر پلاست",
+      "ownership": 99.0,
+      "cost_bt": 3146.0,
+      "income_bt": 265.1,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 265.1,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "رادمان صنعت انتخاب",
+      "ownership": 99.0,
+      "cost_bt": 77.8,
+      "income_bt": 140.8,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 140.8,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "بازرگانی امین برتر اقتصاد میلاد",
+      "ownership": 99.0,
+      "cost_bt": 4538.5,
+      "income_bt": 74.9,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 74.9,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "گروه صنعتی ارکان ساختار نوین ایرانیان",
+      "ownership": 99.0,
+      "cost_bt": 1233.9,
+      "income_bt": 68.2,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 68.2,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "حایر تهران",
+      "ownership": 99.0,
+      "cost_bt": 2566.6,
+      "income_bt": 55.1,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 55.1,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "مطهر ضمیر",
+      "ownership": 99.0,
+      "cost_bt": 1626.8,
+      "income_bt": 20.7,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 20.7,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "بازرگانی کوثر فیروزه آذران",
+      "ownership": 99.0,
+      "cost_bt": 156.7,
+      "income_bt": 13.7,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 13.7,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "بازرگانی و توزیع ارکان ساختار نوین انتخاب",
+      "ownership": 99.0,
+      "cost_bt": 422.7,
+      "income_bt": 9.4,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 9.4,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "جاوید تجارت مهاب",
+      "ownership": 99.0,
+      "cost_bt": 739.6,
+      "income_bt": 162.8,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    },
+    {
+      "name": "اصفهان زلال کوثر",
+      "ownership": 94.0,
+      "cost_bt": 442.2,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1404/09/30",
+      "agm_season": "زمستان یا بهار",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798848293,
+    "sym": "انتخاب",
+    "p_last": 5490,
+    "p_close": 5490,
+    "mcap_bt": 84184.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "سپید مطهر انتخاب",
+        "ownership": 99.0,
+        "income_bt": 1101.8,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "ارمغان صنعت میلاد",
+        "ownership": 99.0,
+        "income_bt": 294.1,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "تولیدی و بازرگانی حایر پلاست",
+        "ownership": 99.0,
+        "income_bt": 265.1,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "رادمان صنعت انتخاب",
+        "ownership": 99.0,
+        "income_bt": 140.8,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "بازرگانی امین برتر اقتصاد میلاد",
+        "ownership": 99.0,
+        "income_bt": 74.9,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "گروه صنعتی ارکان ساختار نوین ایرانیان",
+        "ownership": 99.0,
+        "income_bt": 68.2,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "حایر تهران",
+        "ownership": 99.0,
+        "income_bt": 55.1,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "مطهر ضمیر",
+        "ownership": 99.0,
+        "income_bt": 20.7,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "بازرگانی کوثر فیروزه آذران",
+        "ownership": 99.0,
+        "income_bt": 13.7,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "بازرگانی و توزیع ارکان ساختار نوین انتخاب",
+        "ownership": 99.0,
+        "income_bt": 9.4,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "جاوید تجارت مهاب",
+        "ownership": 99.0,
+        "income_bt": 162.8,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "اصفهان زلال کوثر",
+        "ownership": 94.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
