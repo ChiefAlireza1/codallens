@@ -1,0 +1,1054 @@
+{
+  "symbol": "کفرا",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 7390.0,
+  "eps_old": -62,
+  "eps_new": 133,
+  "pe_old": null,
+  "pe_new": 55.6,
+  "product_names": [
+    "آجرهای کربن منیزیتی",
+    "آجرهای قلیایی",
+    "آجرهای آلومینی",
+    "آجر",
+    "درآمد حاصل از تامین و اجرای پروژه های تاندیش",
+    "مواد ویژه آلومینی",
+    "مواد ویژه قلیایی",
+    "آجر های شاموتی",
+    "موادویژه",
+    "فروش حاصل از بسته بندی",
+    "مواد ویژه شاموتی",
+    "تامین و اجرای کوره های قوس الکتریکی فولاد مبارکه اصفهان"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1438788,
+      "pnl": {
+        "revenue": 513.9,
+        "cogs": 425.1,
+        "gross_profit": 88.8,
+        "op_profit": 8.5,
+        "net_income": -2.2,
+        "sga": 27.6,
+        "overhead": 102.5,
+        "fin_cost": 12.5,
+        "pbt": -2.2,
+        "tax": 0.0,
+        "other_op": -52.8,
+        "non_op": 1.8,
+        "other_net": -51.0,
+        "gpm": 17.3,
+        "npm": -0.4,
+        "ovh_sga_pct": 25.3,
+        "sga_rev_pct": 5.4,
+        "sga_cogs_pct": 6.5,
+        "fin_rev_pct": 2.4,
+        "fin_op_pct": 147.1,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 5.2,
+        "other_op_ex": -58.0,
+        "inv_in": 0.0,
+        "other_non": 1.8,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": -21855.0
+      },
+      "bs": {
+        "ca": 1898.7,
+        "cl": 2475.9,
+        "current_ratio": 0.77,
+        "cash": 62.8,
+        "receivables": 607.1,
+        "inventory": 697.0,
+        "prepayments": 328.5,
+        "payables": 1264.9,
+        "loans": 384.4,
+        "st_loans": 384.4,
+        "lt_loans": 0.0,
+        "div_payable": 253.3,
+        "tax_payable": 0.0,
+        "short_inv": 3.1,
+        "retained_earnings": -270.8,
+        "capital": 971.7,
+        "capital_mrial": 9717256.0,
+        "equity": 890.9
+      },
+      "cf": {
+        "cfo": 308.8,
+        "cfi": -0.3,
+        "cff": -288.4,
+        "loan_in": 0.0,
+        "loan_out": 258.1,
+        "loan_net": -258.1,
+        "loan_int": 19.1,
+        "div_paid": 0.4
+      },
+      "products": {
+        "آجرهای کربن منیزیتی": {
+          "sales_bt": 6.7,
+          "cogs_bt": 7.6,
+          "gp_bt": -0.9,
+          "margin": -13.7
+        },
+        "آجرهای قلیایی": {
+          "sales_bt": 101.0,
+          "cogs_bt": 80.4,
+          "gp_bt": 20.6,
+          "margin": 20.4
+        },
+        "آجرهای آلومینی": {
+          "sales_bt": 56.6,
+          "cogs_bt": 54.0,
+          "gp_bt": 2.5,
+          "margin": 4.5
+        },
+        "آجر های شاموتی": {
+          "sales_bt": 34.5,
+          "cogs_bt": 24.5,
+          "gp_bt": 10.0,
+          "margin": 29.0
+        },
+        "مواد ویژه قلیایی": {
+          "sales_bt": 6.0,
+          "cogs_bt": 7.6,
+          "gp_bt": -1.6,
+          "margin": -26.0
+        },
+        "دولومیت": {
+          "sales_bt": 0.1,
+          "cogs_bt": 0.1,
+          "gp_bt": -0.0,
+          "margin": -0.8
+        },
+        "مواد ویژه آلومینی": {
+          "sales_bt": 10.0,
+          "cogs_bt": 16.2,
+          "gp_bt": -6.2,
+          "margin": -62.8
+        },
+        "مواد ویژه شاموتی": {
+          "sales_bt": 0.8,
+          "cogs_bt": 1.8,
+          "gp_bt": -1.0,
+          "margin": -120.2
+        },
+        "آجر": {
+          "sales_bt": 4.0,
+          "cogs_bt": 0.0,
+          "gp_bt": 4.0,
+          "margin": 100.0
+        },
+        "موادویژه": {
+          "sales_bt": 11.1,
+          "cogs_bt": 0.0,
+          "gp_bt": 11.1,
+          "margin": 100.0
+        },
+        "درآمد حاصل از تامین و اجرای پروژه های تاندیش": {
+          "sales_bt": 35.7,
+          "cogs_bt": 40.3,
+          "gp_bt": -4.6,
+          "margin": -13.0
+        },
+        "تامین و اجرای کوره های قوس الکتریکی فولاد مبارکه اصفهان": {
+          "sales_bt": 249.7,
+          "cogs_bt": 192.4,
+          "gp_bt": 57.4,
+          "margin": 23.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 114.9,
+        "dom_use_bt": 74.6,
+        "dom_end_bt": 128.7,
+        "imp_buy_bt": 94.8,
+        "imp_use_bt": 120.3,
+        "imp_end_bt": 110.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 102.6,
+        "dom_buy_cov": 19.8,
+        "dom_buy_n": 2,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 22.5,
+        "dom_use_n": 2,
+        "imp_buy_idx": 360.9,
+        "imp_buy_cov": 34.8,
+        "imp_buy_n": 1,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 87.4,
+        "imp_use_n": 3
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.26,
+          "rial_bt": 18.6,
+          "rate_kt": 71.3
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.21,
+          "rial_bt": 15.1,
+          "rate_kt": 70.6
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1471470,
+      "pnl": {
+        "revenue": 475.7,
+        "cogs": 510.9,
+        "gross_profit": -35.2,
+        "op_profit": -19.1,
+        "net_income": -47.1,
+        "sga": 38.2,
+        "overhead": 100.1,
+        "fin_cost": 28.0,
+        "pbt": -47.1,
+        "tax": 0.0,
+        "other_op": 54.3,
+        "non_op": 0.1,
+        "other_net": 54.4,
+        "gpm": -7.4,
+        "npm": -9.9,
+        "ovh_sga_pct": 29.1,
+        "sga_rev_pct": 8.0,
+        "sga_cogs_pct": 7.5,
+        "fin_rev_pct": 5.9,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 90.2,
+        "other_op_ex": -35.8,
+        "inv_in": 0.0,
+        "other_non": 0.1,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": -470887.0
+      },
+      "bs": {
+        "ca": 2025.7,
+        "cl": 2639.8,
+        "current_ratio": 0.77,
+        "cash": 67.8,
+        "receivables": 915.5,
+        "inventory": 580.2,
+        "prepayments": 260.9,
+        "payables": 1273.8,
+        "loans": 368.2,
+        "st_loans": 368.2,
+        "lt_loans": 0.0,
+        "div_payable": 253.2,
+        "tax_payable": 0.0,
+        "short_inv": 1.1,
+        "retained_earnings": -321.3,
+        "capital": 971.7,
+        "capital_mrial": 9717256.0,
+        "equity": 843.8
+      },
+      "cf": {
+        "cfo": -19.5,
+        "cfi": -0.6,
+        "cff": 14.4,
+        "loan_in": 1.9,
+        "loan_out": 25.8,
+        "loan_net": -23.9,
+        "loan_int": 33.3,
+        "div_paid": 0.0
+      },
+      "products": {
+        "مواد ویژه آلومینی": {
+          "sales_bt": 12.2,
+          "cogs_bt": 9.1,
+          "gp_bt": 3.2,
+          "margin": 25.9
+        },
+        "مواد ویژه شاموتی": {
+          "sales_bt": 1.9,
+          "cogs_bt": 2.0,
+          "gp_bt": -0.1,
+          "margin": -6.2
+        },
+        "دولومیت": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.0,
+          "gp_bt": 0.0,
+          "margin": 0.0
+        },
+        "فروش حاصل از بسته بندی": {
+          "sales_bt": 7.3,
+          "cogs_bt": 0.0,
+          "gp_bt": 7.3,
+          "margin": 100.0
+        },
+        "مواد ویژه قلیایی": {
+          "sales_bt": 1.9,
+          "cogs_bt": 1.7,
+          "gp_bt": 0.3,
+          "margin": 13.7
+        },
+        "آجر های شاموتی": {
+          "sales_bt": 37.2,
+          "cogs_bt": 33.6,
+          "gp_bt": 3.7,
+          "margin": 9.8
+        },
+        "آجرهای آلومینی": {
+          "sales_bt": 35.0,
+          "cogs_bt": 19.0,
+          "gp_bt": 16.0,
+          "margin": 45.6
+        },
+        "آجرهای قلیایی": {
+          "sales_bt": 60.8,
+          "cogs_bt": 67.7,
+          "gp_bt": -6.9,
+          "margin": -11.3
+        },
+        "آجرهای کربن منیزیتی": {
+          "sales_bt": 8.8,
+          "cogs_bt": 4.5,
+          "gp_bt": 4.3,
+          "margin": 48.3
+        },
+        "موادویژه": {
+          "sales_bt": 1.8,
+          "cogs_bt": 0.0,
+          "gp_bt": 1.8,
+          "margin": 100.0
+        },
+        "آجر": {
+          "sales_bt": 9.8,
+          "cogs_bt": 0.0,
+          "gp_bt": 9.8,
+          "margin": 100.0
+        },
+        "درآمد حاصل از تامین و اجرای پروژه های تاندیش": {
+          "sales_bt": 35.4,
+          "cogs_bt": 35.7,
+          "gp_bt": -0.3,
+          "margin": -0.8
+        },
+        "تامین و اجرای کوره های قوس الکتریکی فولاد مبارکه اصفهان": {
+          "sales_bt": 263.5,
+          "cogs_bt": 337.6,
+          "gp_bt": -74.1,
+          "margin": -28.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 54.9,
+        "dom_use_bt": 78.0,
+        "dom_end_bt": 105.6,
+        "imp_buy_bt": 77.9,
+        "imp_use_bt": 112.3,
+        "imp_end_bt": 75.6,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 123.6,
+        "dom_buy_cov": 29.3,
+        "dom_buy_n": 2,
+        "dom_use_idx": 101.4,
+        "dom_use_cov": 27.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": 114.2,
+        "imp_buy_cov": 69.8,
+        "imp_buy_n": 3,
+        "imp_use_idx": 111.2,
+        "imp_use_cov": 76.2,
+        "imp_use_n": 3
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.16,
+          "rial_bt": 11.6,
+          "rate_kt": 70.5
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1572010,
+      "pnl": {
+        "revenue": 306.5,
+        "cogs": 267.1,
+        "gross_profit": 39.4,
+        "op_profit": -139.2,
+        "net_income": -132.1,
+        "sga": 40.6,
+        "overhead": 111.6,
+        "fin_cost": 14.4,
+        "pbt": -132.1,
+        "tax": 0.0,
+        "other_op": -137.9,
+        "non_op": 21.5,
+        "other_net": -116.5,
+        "gpm": 12.9,
+        "npm": -43.1,
+        "ovh_sga_pct": 49.7,
+        "sga_rev_pct": 13.2,
+        "sga_cogs_pct": 15.2,
+        "fin_rev_pct": 4.7,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": -92.1,
+        "other_op_ex": -45.9,
+        "inv_in": 0.0,
+        "other_non": 21.5,
+        "tax_rev_pct": 0.0,
+        "net_income_mrial": -1320542.0
+      },
+      "bs": {
+        "ca": 1730.6,
+        "cl": 2003.4,
+        "current_ratio": 0.86,
+        "cash": 148.6,
+        "receivables": 503.6,
+        "inventory": 708.5,
+        "prepayments": 363.9,
+        "payables": 1009.3,
+        "loans": 246.1,
+        "st_loans": 246.1,
+        "lt_loans": 0.0,
+        "div_payable": 25.3,
+        "tax_payable": 0.0,
+        "short_inv": 6.1,
+        "retained_earnings": -465.3,
+        "capital": 971.7,
+        "capital_mrial": 9717256.0,
+        "equity": 1390.0
+      },
+      "cf": {
+        "cfo": -152.0,
+        "cfi": -1.4,
+        "cff": 225.1,
+        "loan_in": 0.0,
+        "loan_out": 140.7,
+        "loan_net": -140.7,
+        "loan_int": 45.7,
+        "div_paid": 0.1
+      },
+      "products": {
+        "مواد ویژه آلومینی": {
+          "sales_bt": 9.0,
+          "cogs_bt": 6.6,
+          "gp_bt": 2.4,
+          "margin": 27.0
+        },
+        "مواد ویژه شاموتی": {
+          "sales_bt": 2.9,
+          "cogs_bt": 3.5,
+          "gp_bt": -0.7,
+          "margin": -22.7
+        },
+        "دولومیت": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.0,
+          "gp_bt": -0.0,
+          "margin": 0.0
+        },
+        "فروش حاصل از بسته بندی": {
+          "sales_bt": 2.6,
+          "cogs_bt": 0.0,
+          "gp_bt": 2.6,
+          "margin": 100.0
+        },
+        "مواد ویژه قلیایی": {
+          "sales_bt": 0.6,
+          "cogs_bt": 0.8,
+          "gp_bt": -0.2,
+          "margin": -30.6
+        },
+        "آجر های شاموتی": {
+          "sales_bt": 28.1,
+          "cogs_bt": 38.7,
+          "gp_bt": -10.6,
+          "margin": -37.6
+        },
+        "آجرهای آلومینی": {
+          "sales_bt": 48.2,
+          "cogs_bt": 36.9,
+          "gp_bt": 11.3,
+          "margin": 23.5
+        },
+        "آجرهای قلیایی": {
+          "sales_bt": 81.9,
+          "cogs_bt": 84.9,
+          "gp_bt": -2.9,
+          "margin": -3.6
+        },
+        "آجرهای کربن منیزیتی": {
+          "sales_bt": 10.8,
+          "cogs_bt": 12.2,
+          "gp_bt": -1.4,
+          "margin": -13.1
+        },
+        "درآمد حاصل از تامین و اجرای پروژه های تاندیش": {
+          "sales_bt": 47.5,
+          "cogs_bt": 42.5,
+          "gp_bt": 5.0,
+          "margin": 10.6
+        },
+        "تامین و اجرای کوره های قوس الکتریکی فولاد مبارکه اصفهان": {
+          "sales_bt": 74.8,
+          "cogs_bt": 41.0,
+          "gp_bt": 33.9,
+          "margin": 45.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 57.5,
+        "dom_use_bt": 54.7,
+        "dom_end_bt": 108.4,
+        "imp_buy_bt": 300.6,
+        "imp_use_bt": 192.4,
+        "imp_end_bt": 175.1,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 165.9,
+        "dom_buy_cov": 14.8,
+        "dom_buy_n": 2,
+        "dom_use_idx": 129.8,
+        "dom_use_cov": 11.0,
+        "dom_use_n": 2,
+        "imp_buy_idx": 185.7,
+        "imp_buy_cov": 66.1,
+        "imp_buy_n": 3,
+        "imp_use_idx": 168.1,
+        "imp_use_cov": 83.4,
+        "imp_use_n": 3
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": -0.02,
+          "rial_bt": 3.3,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1580665,
+      "pnl": {
+        "revenue": 579.3,
+        "cogs": 350.8,
+        "gross_profit": 228.5,
+        "op_profit": 106.1,
+        "net_income": 58.3,
+        "sga": 46.5,
+        "overhead": 105.0,
+        "fin_cost": 38.2,
+        "pbt": 75.2,
+        "tax": 16.9,
+        "other_op": -76.0,
+        "non_op": 7.4,
+        "other_net": -68.6,
+        "gpm": 39.4,
+        "npm": 10.1,
+        "ovh_sga_pct": 26.2,
+        "sga_rev_pct": 8.0,
+        "sga_cogs_pct": 13.3,
+        "fin_rev_pct": 6.6,
+        "fin_op_pct": 36.0,
+        "tax_eff_pct": 22.5,
+        "tax_op_pct": 24.9,
+        "other_op_in": 0.5,
+        "other_op_ex": -76.5,
+        "inv_in": 0.0,
+        "other_non": 7.4,
+        "tax_rev_pct": 2.9,
+        "net_income_mrial": 583122.0
+      },
+      "bs": {
+        "ca": 2054.0,
+        "cl": 2235.1,
+        "current_ratio": 0.92,
+        "cash": 127.4,
+        "receivables": 682.1,
+        "inventory": 837.7,
+        "prepayments": 370.7,
+        "payables": 1023.9,
+        "loans": 230.1,
+        "st_loans": 230.1,
+        "lt_loans": 0.0,
+        "div_payable": 25.3,
+        "tax_payable": 0.0,
+        "short_inv": 36.1,
+        "retained_earnings": -410.1,
+        "capital": 971.7,
+        "capital_mrial": 9717256.0,
+        "equity": 1445.4
+      },
+      "cf": {
+        "cfo": 81.1,
+        "cfi": -31.2,
+        "cff": -71.0,
+        "loan_in": 0.0,
+        "loan_out": 32.8,
+        "loan_net": -32.8,
+        "loan_int": 38.2,
+        "div_paid": 0.0
+      },
+      "products": {
+        "مواد ویژه قلیایی": {
+          "sales_bt": 0.7,
+          "cogs_bt": 0.5,
+          "gp_bt": 0.3,
+          "margin": 37.4
+        },
+        "آجرهای کربن منیزیتی": {
+          "sales_bt": 237.6,
+          "cogs_bt": 146.3,
+          "gp_bt": 91.3,
+          "margin": 38.4
+        },
+        "مواد ویژه آلومینی": {
+          "sales_bt": 13.0,
+          "cogs_bt": 11.1,
+          "gp_bt": 2.0,
+          "margin": 15.0
+        },
+        "مواد ویژه شاموتی": {
+          "sales_bt": 7.0,
+          "cogs_bt": 6.3,
+          "gp_bt": 0.7,
+          "margin": 10.0
+        },
+        "فروش حاصل از بسته بندی": {
+          "sales_bt": 5.5,
+          "cogs_bt": 0.0,
+          "gp_bt": 5.5,
+          "margin": 100.0
+        },
+        "آجر های شاموتی": {
+          "sales_bt": 18.6,
+          "cogs_bt": 11.1,
+          "gp_bt": 7.4,
+          "margin": 40.0
+        },
+        "آجرهای آلومینی": {
+          "sales_bt": 44.6,
+          "cogs_bt": 25.8,
+          "gp_bt": 18.7,
+          "margin": 42.0
+        },
+        "آجرهای قلیایی": {
+          "sales_bt": 205.4,
+          "cogs_bt": 102.9,
+          "gp_bt": 102.5,
+          "margin": 49.9
+        },
+        "درآمد حاصل از تامین و اجرای پروژه های تاندیش": {
+          "sales_bt": 46.9,
+          "cogs_bt": 46.8,
+          "gp_bt": 0.2,
+          "margin": 0.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 98.4,
+        "dom_use_bt": 80.0,
+        "dom_end_bt": 126.8,
+        "imp_buy_bt": 231.5,
+        "imp_use_bt": 135.9,
+        "imp_end_bt": 270.7,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 198.5,
+        "dom_buy_cov": 15.9,
+        "dom_buy_n": 3,
+        "dom_use_idx": 96.9,
+        "dom_use_cov": 3.4,
+        "dom_use_n": 3,
+        "imp_buy_idx": 177.0,
+        "imp_buy_cov": 74.5,
+        "imp_buy_n": 3,
+        "imp_use_idx": 153.1,
+        "imp_use_cov": 81.2,
+        "imp_use_n": 3
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.16,
+          "rial_bt": 21.6,
+          "rate_kt": 137.1
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1641672,
+      "pnl": {
+        "revenue": 1109.7,
+        "cogs": 510.8,
+        "gross_profit": 598.9,
+        "op_profit": 326.7,
+        "net_income": 383.9,
+        "sga": 58.4,
+        "overhead": 142.9,
+        "fin_cost": 9.4,
+        "pbt": 420.6,
+        "tax": 36.8,
+        "other_op": -213.8,
+        "non_op": 103.3,
+        "other_net": -110.5,
+        "gpm": 54.0,
+        "npm": 34.6,
+        "ovh_sga_pct": 18.1,
+        "sga_rev_pct": 5.3,
+        "sga_cogs_pct": 11.4,
+        "fin_rev_pct": 0.8,
+        "fin_op_pct": 2.9,
+        "tax_eff_pct": 8.7,
+        "tax_op_pct": 11.6,
+        "other_op_in": 3.7,
+        "other_op_ex": -217.5,
+        "inv_in": 0.0,
+        "other_non": 103.3,
+        "tax_rev_pct": 3.3,
+        "net_income_mrial": 3838575.0
+      },
+      "bs": {
+        "ca": 2669.7,
+        "cl": 2281.8,
+        "current_ratio": 1.17,
+        "cash": 134.5,
+        "receivables": 938.5,
+        "inventory": 953.9,
+        "prepayments": 599.2,
+        "payables": 1376.5,
+        "loans": 33.9,
+        "st_loans": 33.9,
+        "lt_loans": 0.0,
+        "div_payable": 22.1,
+        "tax_payable": 53.7,
+        "short_inv": 43.7,
+        "retained_earnings": -27.9,
+        "capital": 1971.7,
+        "capital_mrial": 19717256.0,
+        "equity": 2130.5
+      },
+      "cf": {
+        "cfo": -125.4,
+        "cfi": -20.4,
+        "cff": 133.4,
+        "loan_in": 0.0,
+        "loan_out": 179.3,
+        "loan_net": -179.3,
+        "loan_int": 9.4,
+        "div_paid": 3.1
+      },
+      "products": {
+        "مواد ویژه قلیایی": {
+          "sales_bt": 24.2,
+          "cogs_bt": 14.8,
+          "gp_bt": 9.4,
+          "margin": 39.0
+        },
+        "آجرهای کربن منیزیتی": {
+          "sales_bt": 453.8,
+          "cogs_bt": 101.0,
+          "gp_bt": 352.8,
+          "margin": 77.7
+        },
+        "مواد ویژه آلومینی": {
+          "sales_bt": 71.2,
+          "cogs_bt": 21.8,
+          "gp_bt": 49.4,
+          "margin": 69.4
+        },
+        "مواد ویژه شاموتی": {
+          "sales_bt": 2.8,
+          "cogs_bt": 3.0,
+          "gp_bt": -0.2,
+          "margin": -7.3
+        },
+        "فروش حاصل از بسته بندی": {
+          "sales_bt": 6.9,
+          "cogs_bt": 0.0,
+          "gp_bt": 6.9,
+          "margin": 100.0
+        },
+        "آجر های شاموتی": {
+          "sales_bt": 14.9,
+          "cogs_bt": 15.7,
+          "gp_bt": -0.8,
+          "margin": -5.5
+        },
+        "آجرهای آلومینی": {
+          "sales_bt": 140.7,
+          "cogs_bt": 111.7,
+          "gp_bt": 29.0,
+          "margin": 20.6
+        },
+        "آجرهای قلیایی": {
+          "sales_bt": 215.5,
+          "cogs_bt": 192.4,
+          "gp_bt": 23.1,
+          "margin": 10.7
+        },
+        "موادویژه": {
+          "sales_bt": 11.5,
+          "cogs_bt": 0.0,
+          "gp_bt": 11.5,
+          "margin": 100.0
+        },
+        "آجر": {
+          "sales_bt": 95.1,
+          "cogs_bt": 0.0,
+          "gp_bt": 95.1,
+          "margin": 100.0
+        },
+        "تامین و اجرای کوره های قوس الکتریکی فولاد مبارکه اصفهان": {
+          "sales_bt": 1.7,
+          "cogs_bt": 9.1,
+          "gp_bt": -7.4,
+          "margin": -441.8
+        },
+        "درآمد حاصل از تامین و اجرای پروژه های تاندیش": {
+          "sales_bt": 71.4,
+          "cogs_bt": 41.3,
+          "gp_bt": 30.2,
+          "margin": 42.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 240.0,
+        "dom_use_bt": 203.1,
+        "dom_end_bt": 163.6,
+        "imp_buy_bt": 260.9,
+        "imp_use_bt": 201.9,
+        "imp_end_bt": 329.7,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 202.0,
+        "dom_buy_cov": 16.3,
+        "dom_buy_n": 3,
+        "dom_use_idx": 166.0,
+        "dom_use_cov": 22.1,
+        "dom_use_n": 3,
+        "imp_buy_idx": 239.4,
+        "imp_buy_cov": 43.3,
+        "imp_buy_n": 1,
+        "imp_use_idx": 349.8,
+        "imp_use_cov": 73.2,
+        "imp_use_n": 2
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.02,
+          "rial_bt": 7.7,
+          "rate_kt": 433.4
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.73,
+          "rial_bt": 106.6,
+          "rate_kt": 146.8
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 0.17,
+      "rial_bt": 23.4,
+      "rate_kt": 140.0
+    },
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 2.01,
+      "rial_bt": 280.8,
+      "rate_kt": 140.0
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "مواد ویژه قلیایی": {
+        "sales_bt": 9.2,
+        "cogs_bt": null,
+        "gp_bt": 3.6,
+        "margin": 39.0,
+        "gp_is_projected": true
+      },
+      "آجرهای کربن منیزیتی": {
+        "sales_bt": 196.0,
+        "cogs_bt": null,
+        "gp_bt": 152.3,
+        "margin": 77.7,
+        "gp_is_projected": true
+      },
+      "مواد ویژه آلومینی": {
+        "sales_bt": 40.0,
+        "cogs_bt": null,
+        "gp_bt": 27.8,
+        "margin": 69.4,
+        "gp_is_projected": true
+      },
+      "مواد ویژه شاموتی": {
+        "sales_bt": 4.5,
+        "cogs_bt": null,
+        "gp_bt": -0.3,
+        "margin": -7.3,
+        "gp_is_projected": true
+      },
+      "آجر های شاموتی": {
+        "sales_bt": 15.0,
+        "cogs_bt": null,
+        "gp_bt": -0.8,
+        "margin": -5.5,
+        "gp_is_projected": true
+      },
+      "آجرهای آلومینی": {
+        "sales_bt": 75.0,
+        "cogs_bt": null,
+        "gp_bt": 15.5,
+        "margin": 20.6,
+        "gp_is_projected": true
+      },
+      "آجرهای قلیایی": {
+        "sales_bt": 151.0,
+        "cogs_bt": null,
+        "gp_bt": 16.2,
+        "margin": 10.7,
+        "gp_is_projected": true
+      },
+      "موادویژه": {
+        "sales_bt": 4.5,
+        "cogs_bt": null,
+        "gp_bt": 4.5,
+        "margin": 100.0,
+        "gp_is_projected": true
+      },
+      "آجر": {
+        "sales_bt": 32.5,
+        "cogs_bt": null,
+        "gp_bt": 32.5,
+        "margin": 100.0,
+        "gp_is_projected": true
+      },
+      "درآمد حاصل از تامین و اجرای پروژه های تاندیش": {
+        "sales_bt": 35.0,
+        "cogs_bt": null,
+        "gp_bt": 14.8,
+        "margin": 42.2,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1397,
+      "pub_y": 1398,
+      "fy_end": "1397/12/29",
+      "eps": 2013.0,
+      "dps": 1800.0,
+      "pct": 89.4,
+      "src": "codal"
+    },
+    {
+      "jy": 1400,
+      "pub_y": 1401,
+      "fy_end": "",
+      "eps": 2106.0,
+      "dps": 2050.0,
+      "pct": 97.3,
+      "src": "tg"
+    },
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 664.0,
+      "dps": 650.0,
+      "pct": 97.9,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 299.0,
+      "dps": 320.0,
+      "pct": 107.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": -195.0,
+      "dps": 0.0,
+      "pct": 0.0,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [],
+  "live_valuation": {
+    "ts": 1798870698,
+    "sym": "کفرا",
+    "p_last": 7390,
+    "p_close": 7390,
+    "mcap_bt": 14571.1,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": []
+  }
+}
