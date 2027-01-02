@@ -1,0 +1,996 @@
+{
+  "symbol": "بکابل",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 11420.0,
+  "eps_old": 1041,
+  "eps_new": 1152,
+  "pe_old": 11.0,
+  "pe_new": 9.9,
+  "product_names": [
+    "کابل فشار ضعیف",
+    "کابل فشار متوسط",
+    "کابل فشار قوی"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1447327,
+      "pnl": {
+        "revenue": 1864.6,
+        "cogs": 1695.5,
+        "gross_profit": 169.1,
+        "op_profit": 141.6,
+        "net_income": 64.6,
+        "sga": 67.6,
+        "overhead": 68.3,
+        "fin_cost": 76.1,
+        "pbt": 75.8,
+        "tax": 11.3,
+        "other_op": 40.1,
+        "non_op": 10.3,
+        "other_net": 50.5,
+        "gpm": 9.1,
+        "npm": 3.5,
+        "ovh_sga_pct": 7.3,
+        "sga_rev_pct": 3.6,
+        "sga_cogs_pct": 4.0,
+        "fin_rev_pct": 4.1,
+        "fin_op_pct": 53.7,
+        "tax_eff_pct": 14.9,
+        "tax_op_pct": 17.3,
+        "other_op_in": 42.7,
+        "other_op_ex": -2.6,
+        "inv_in": 0.0,
+        "other_non": 10.3,
+        "tax_rev_pct": 0.6,
+        "net_income_mrial": 645584.0
+      },
+      "bs": {
+        "ca": 4229.3,
+        "cl": 3694.4,
+        "current_ratio": 1.14,
+        "cash": 475.5,
+        "receivables": 1123.9,
+        "inventory": 2200.9,
+        "prepayments": 306.4,
+        "payables": 1200.5,
+        "loans": 1040.6,
+        "st_loans": 1039.7,
+        "lt_loans": 0.9,
+        "div_payable": 63.1,
+        "tax_payable": 85.0,
+        "short_inv": 122.6,
+        "retained_earnings": 531.6,
+        "capital": 409.5,
+        "capital_mrial": 4095000.0,
+        "equity": 979.3
+      },
+      "cf": {
+        "cfo": -331.3,
+        "cfi": -52.4,
+        "cff": 240.0,
+        "loan_in": 633.3,
+        "loan_out": 307.9,
+        "loan_net": 325.4,
+        "loan_int": 83.3,
+        "div_paid": 2.0
+      },
+      "products": {
+        "کابل فشار متوسط": {
+          "sales_bt": 644.7,
+          "cogs_bt": 639.1,
+          "gp_bt": 5.5,
+          "margin": 0.9
+        },
+        "کابل فشار قوی": {
+          "sales_bt": 67.0,
+          "cogs_bt": 54.8,
+          "gp_bt": 12.1,
+          "margin": 18.1
+        },
+        "کابل فشار ضعیف": {
+          "sales_bt": 1065.7,
+          "cogs_bt": 928.5,
+          "gp_bt": 137.2,
+          "margin": 12.9
+        },
+        "خدمات نصب و اجرا": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.3,
+          "gp_bt": -0.3,
+          "margin": -2259.4
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2020.3,
+        "dom_use_bt": 1782.5,
+        "dom_end_bt": 383.4,
+        "imp_buy_bt": 34.0,
+        "imp_use_bt": 21.5,
+        "imp_end_bt": 432.7,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 100.6,
+        "dom_buy_cov": 88.4,
+        "dom_buy_n": 3,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 88.2,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 18.6
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 2.38,
+          "rial_bt": 23.1,
+          "rate_kt": 9.7
+        },
+        "out_فرانک": {
+          "curr": "فرانک",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 87.4
+        },
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 1.54,
+          "rial_bt": 0.1,
+          "rate_kt": 0.1
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.64,
+          "rial_bt": 100.7,
+          "rate_kt": 61.3
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 9.23,
+          "rial_bt": 660.6,
+          "rate_kt": 71.5
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1474426,
+      "pnl": {
+        "revenue": 2056.5,
+        "cogs": 1909.4,
+        "gross_profit": 147.1,
+        "op_profit": 198.1,
+        "net_income": 155.8,
+        "sga": 63.7,
+        "overhead": 55.9,
+        "fin_cost": 47.2,
+        "pbt": 169.7,
+        "tax": 14.0,
+        "other_op": 114.7,
+        "non_op": 18.8,
+        "other_net": 133.5,
+        "gpm": 7.2,
+        "npm": 7.6,
+        "ovh_sga_pct": 5.8,
+        "sga_rev_pct": 3.1,
+        "sga_cogs_pct": 3.3,
+        "fin_rev_pct": 2.3,
+        "fin_op_pct": 23.8,
+        "tax_eff_pct": 8.2,
+        "tax_op_pct": 9.3,
+        "other_op_in": 112.1,
+        "other_op_ex": 2.6,
+        "inv_in": 0.0,
+        "other_non": 18.8,
+        "tax_rev_pct": 0.7,
+        "net_income_mrial": 1557654.0
+      },
+      "bs": {
+        "ca": 4737.9,
+        "cl": 4058.2,
+        "current_ratio": 1.17,
+        "cash": 479.8,
+        "receivables": 962.1,
+        "inventory": 2721.4,
+        "prepayments": 444.5,
+        "payables": 1313.5,
+        "loans": 850.9,
+        "st_loans": 850.9,
+        "lt_loans": 0.0,
+        "div_payable": 40.8,
+        "tax_payable": 99.0,
+        "short_inv": 130.1,
+        "retained_earnings": 687.4,
+        "capital": 409.5,
+        "capital_mrial": 4095000.0,
+        "equity": 1135.1
+      },
+      "cf": {
+        "cfo": 406.6,
+        "cfi": -8.9,
+        "cff": -393.8,
+        "loan_in": 256.5,
+        "loan_out": 624.4,
+        "loan_net": -367.9,
+        "loan_int": 3.5,
+        "div_paid": 22.3
+      },
+      "products": {
+        "کابل فشار ضعیف": {
+          "sales_bt": 915.1,
+          "cogs_bt": 765.3,
+          "gp_bt": 149.8,
+          "margin": 16.4
+        },
+        "کابل فشار متوسط": {
+          "sales_bt": 907.9,
+          "cogs_bt": 943.6,
+          "gp_bt": -35.7,
+          "margin": -3.9
+        },
+        "کابل فشار قوی": {
+          "sales_bt": 22.0,
+          "cogs_bt": 15.0,
+          "gp_bt": 7.0,
+          "margin": 31.8
+        },
+        "خدمات نصب و اجرا": {
+          "sales_bt": 11.8,
+          "cogs_bt": 1.6,
+          "gp_bt": 10.2,
+          "margin": 86.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2289.2,
+        "dom_use_bt": 2288.1,
+        "dom_end_bt": 384.5,
+        "imp_buy_bt": 73.8,
+        "imp_use_bt": 77.7,
+        "imp_end_bt": 428.9,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 138.8,
+        "dom_buy_cov": 87.8,
+        "dom_buy_n": 3,
+        "dom_use_idx": 134.4,
+        "dom_use_cov": 90.4,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_فرانک": {
+          "curr": "فرانک",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 1.41,
+          "rial_bt": 30.1,
+          "rate_kt": 21.3
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.32,
+          "rial_bt": 24.8,
+          "rate_kt": 77.4
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.7,
+          "rial_bt": 63.7,
+          "rate_kt": 90.7
+        },
+        "in_یوان": {
+          "curr": "یوان",
+          "type": "in",
+          "fx_m": 2.34,
+          "rial_bt": 25.8,
+          "rate_kt": 11.0
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1556702,
+      "pnl": {
+        "revenue": 2909.1,
+        "cogs": 2802.1,
+        "gross_profit": 107.0,
+        "op_profit": 294.2,
+        "net_income": 164.1,
+        "sga": 79.8,
+        "overhead": 92.9,
+        "fin_cost": 110.7,
+        "pbt": 196.6,
+        "tax": 32.5,
+        "other_op": 267.0,
+        "non_op": 13.1,
+        "other_net": 280.1,
+        "gpm": 3.7,
+        "npm": 5.6,
+        "ovh_sga_pct": 5.9,
+        "sga_rev_pct": 2.7,
+        "sga_cogs_pct": 2.8,
+        "fin_rev_pct": 3.8,
+        "fin_op_pct": 37.6,
+        "tax_eff_pct": 16.5,
+        "tax_op_pct": 17.7,
+        "other_op_in": 272.8,
+        "other_op_ex": -5.8,
+        "inv_in": 0.0,
+        "other_non": 13.1,
+        "tax_rev_pct": 1.1,
+        "net_income_mrial": 1641393.0
+      },
+      "bs": {
+        "ca": 5656.0,
+        "cl": 4931.8,
+        "current_ratio": 1.15,
+        "cash": 336.4,
+        "receivables": 1714.0,
+        "inventory": 3099.8,
+        "prepayments": 313.4,
+        "payables": 1553.5,
+        "loans": 2046.8,
+        "st_loans": 2046.2,
+        "lt_loans": 0.6,
+        "div_payable": 30.5,
+        "tax_payable": 113.0,
+        "short_inv": 141.7,
+        "retained_earnings": 623.1,
+        "capital": 614.2,
+        "capital_mrial": 6142500.0,
+        "equity": 1299.2
+      },
+      "cf": {
+        "cfo": -1287.7,
+        "cfi": 15.1,
+        "cff": 1251.0,
+        "loan_in": 2195.3,
+        "loan_out": 795.1,
+        "loan_net": 1400.2,
+        "loan_int": 139.0,
+        "div_paid": 10.2
+      },
+      "products": {
+        "کابل فشار قوی": {
+          "sales_bt": 137.3,
+          "cogs_bt": 191.7,
+          "gp_bt": -54.4,
+          "margin": -39.6
+        },
+        "کابل فشار متوسط": {
+          "sales_bt": 1402.1,
+          "cogs_bt": 1368.6,
+          "gp_bt": 33.5,
+          "margin": 2.4
+        },
+        "کابل فشار ضعیف": {
+          "sales_bt": 1110.3,
+          "cogs_bt": 1010.7,
+          "gp_bt": 99.6,
+          "margin": 9.0
+        },
+        "خدمات نصب و اجرا": {
+          "sales_bt": 2.6,
+          "cogs_bt": 3.1,
+          "gp_bt": -0.4,
+          "margin": -16.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2810.5,
+        "dom_use_bt": 2837.9,
+        "dom_end_bt": 357.0,
+        "imp_buy_bt": 24.8,
+        "imp_use_bt": 46.3,
+        "imp_end_bt": 407.4,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 208.8,
+        "dom_buy_cov": 90.7,
+        "dom_buy_n": 3,
+        "dom_use_idx": 200.8,
+        "dom_use_cov": 91.9,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 2.34,
+          "rial_bt": 46.6,
+          "rate_kt": 19.9
+        },
+        "out_فرانک": {
+          "curr": "فرانک",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 3.0,
+          "rial_bt": 427.2,
+          "rate_kt": 142.5
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1571310,
+      "pnl": {
+        "revenue": 2611.3,
+        "cogs": 2479.0,
+        "gross_profit": 132.2,
+        "op_profit": 459.6,
+        "net_income": 254.7,
+        "sga": 78.4,
+        "overhead": 72.6,
+        "fin_cost": 177.4,
+        "pbt": 289.4,
+        "tax": 34.7,
+        "other_op": 405.7,
+        "non_op": 7.2,
+        "other_net": 412.9,
+        "gpm": 5.1,
+        "npm": 9.8,
+        "ovh_sga_pct": 5.8,
+        "sga_rev_pct": 3.0,
+        "sga_cogs_pct": 3.2,
+        "fin_rev_pct": 6.8,
+        "fin_op_pct": 38.6,
+        "tax_eff_pct": 12.0,
+        "tax_op_pct": 12.3,
+        "other_op_in": 405.7,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 7.2,
+        "tax_rev_pct": 1.3,
+        "net_income_mrial": 2546886.0
+      },
+      "bs": {
+        "ca": 7155.0,
+        "cl": 6152.7,
+        "current_ratio": 1.16,
+        "cash": 618.5,
+        "receivables": 2890.7,
+        "inventory": 2976.9,
+        "prepayments": 453.4,
+        "payables": 1588.1,
+        "loans": 2451.7,
+        "st_loans": 2451.7,
+        "lt_loans": 0.0,
+        "div_payable": 13.8,
+        "tax_payable": 137.7,
+        "short_inv": 164.8,
+        "retained_earnings": 877.8,
+        "capital": 614.2,
+        "capital_mrial": 6142500.0,
+        "equity": 1553.9
+      },
+      "cf": {
+        "cfo": 111.9,
+        "cfi": -40.7,
+        "cff": 210.9,
+        "loan_in": 1583.4,
+        "loan_out": 1219.9,
+        "loan_net": 363.5,
+        "loan_int": 135.9,
+        "div_paid": 16.7
+      },
+      "products": {
+        "کابل فشار ضعیف": {
+          "sales_bt": 1016.8,
+          "cogs_bt": 923.3,
+          "gp_bt": 93.4,
+          "margin": 9.2
+        },
+        "کابل فشار قوی": {
+          "sales_bt": 35.4,
+          "cogs_bt": 29.8,
+          "gp_bt": 5.6,
+          "margin": 15.7
+        },
+        "کابل فشار متوسط": {
+          "sales_bt": 1312.1,
+          "cogs_bt": 1300.6,
+          "gp_bt": 11.5,
+          "margin": 0.9
+        },
+        "خدمات نصب و اجرا": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.8,
+          "gp_bt": -0.8,
+          "margin": 0.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 2213.3,
+        "dom_use_bt": 2053.1,
+        "dom_end_bt": 517.2,
+        "imp_buy_bt": 9.7,
+        "imp_use_bt": 63.6,
+        "imp_end_bt": 353.5,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 258.9,
+        "dom_buy_cov": 88.8,
+        "dom_buy_n": 3,
+        "dom_use_idx": 250.4,
+        "dom_use_cov": 91.5,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 1.54,
+          "rial_bt": 0.2,
+          "rate_kt": 0.1
+        },
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 2.37,
+          "rial_bt": 50.5,
+          "rate_kt": 21.3
+        },
+        "out_فرانک": {
+          "curr": "فرانک",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": 179.0
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.55,
+          "rial_bt": 91.6,
+          "rate_kt": 167.1
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 9.42,
+          "rial_bt": 1361.0,
+          "rate_kt": 144.5
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 39.0
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1650601,
+      "pnl": {
+        "revenue": 3101.0,
+        "cogs": 2910.3,
+        "gross_profit": 190.7,
+        "op_profit": 137.6,
+        "net_income": 133.0,
+        "sga": 138.8,
+        "overhead": 81.4,
+        "fin_cost": 157.5,
+        "pbt": 199.6,
+        "tax": 66.7,
+        "other_op": 85.7,
+        "non_op": 219.5,
+        "other_net": 305.3,
+        "gpm": 6.1,
+        "npm": 4.3,
+        "ovh_sga_pct": 7.1,
+        "sga_rev_pct": 4.5,
+        "sga_cogs_pct": 4.8,
+        "fin_rev_pct": 5.1,
+        "fin_op_pct": 114.5,
+        "tax_eff_pct": 33.4,
+        "tax_op_pct": 0.0,
+        "other_op_in": 92.5,
+        "other_op_ex": -6.8,
+        "inv_in": 0.0,
+        "other_non": 219.5,
+        "tax_rev_pct": 2.2,
+        "net_income_mrial": 1329606.0
+      },
+      "bs": {
+        "ca": 11100.3,
+        "cl": 10177.7,
+        "current_ratio": 1.09,
+        "cash": 1720.0,
+        "receivables": 3892.3,
+        "inventory": 4642.2,
+        "prepayments": 561.4,
+        "payables": 2981.0,
+        "loans": 2098.1,
+        "st_loans": 2098.0,
+        "lt_loans": 0.2,
+        "div_payable": 114.5,
+        "tax_payable": 204.3,
+        "short_inv": 284.4,
+        "retained_earnings": 905.7,
+        "capital": 614.2,
+        "capital_mrial": 6142500.0,
+        "equity": 1581.8
+      },
+      "cf": {
+        "cfo": 1312.7,
+        "cfi": 116.9,
+        "cff": -329.7,
+        "loan_in": 1180.9,
+        "loan_out": 1185.3,
+        "loan_net": -4.4,
+        "loan_int": 320.9,
+        "div_paid": 4.3
+      },
+      "products": {
+        "کابل فشار ضعیف": {
+          "sales_bt": 1414.0,
+          "cogs_bt": 1448.3,
+          "gp_bt": -34.3,
+          "margin": -2.4
+        },
+        "کابل فشار قوی": {
+          "sales_bt": 72.3,
+          "cogs_bt": 40.7,
+          "gp_bt": 31.6,
+          "margin": 43.7
+        },
+        "کابل فشار متوسط": {
+          "sales_bt": 1244.3,
+          "cogs_bt": 1178.7,
+          "gp_bt": 65.6,
+          "margin": 5.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 4055.0,
+        "dom_use_bt": 3145.9,
+        "dom_end_bt": 1426.2,
+        "imp_buy_bt": 51.6,
+        "imp_use_bt": 83.5,
+        "imp_end_bt": 321.7,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 309.4,
+        "dom_buy_cov": 90.6,
+        "dom_buy_n": 3,
+        "dom_use_idx": 301.1,
+        "dom_use_cov": 90.9,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دینار عراق": {
+          "curr": "دینار عراق",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_فرانک": {
+          "curr": "فرانک",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": -0.87,
+          "rial_bt": 62.2,
+          "rate_kt": null
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 13.69,
+          "rial_bt": 2065.1,
+          "rate_kt": 150.8
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_دینار عراق": {
+      "curr": "دینار عراق",
+      "type": "out",
+      "fx_m": 1.54,
+      "rial_bt": 0.2,
+      "rate_kt": 0.1
+    },
+    "out_یوان": {
+      "curr": "یوان",
+      "type": "out",
+      "fx_m": 0.89,
+      "rial_bt": 26.8,
+      "rate_kt": 30.1
+    },
+    "out_فرانک": {
+      "curr": "فرانک",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 0.1,
+      "rate_kt": 243.6
+    },
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 0.31,
+      "rial_bt": 69.4,
+      "rate_kt": 225.5
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 8.55,
+      "rial_bt": 1718.1,
+      "rate_kt": 201.0
+    },
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 0.0,
+      "rial_bt": 0.0,
+      "rate_kt": 54.2
+    },
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 21.54,
+      "rial_bt": 4329.4,
+      "rate_kt": 201.0
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "کابل فشار ضعیف": {
+        "sales_bt": 1458.1,
+        "cogs_bt": null,
+        "gp_bt": -35.0,
+        "margin": -2.4,
+        "gp_is_projected": true
+      },
+      "کابل فشار قوی": {
+        "sales_bt": 16.1,
+        "cogs_bt": null,
+        "gp_bt": 7.0,
+        "margin": 43.7,
+        "gp_is_projected": true
+      },
+      "کابل فشار متوسط": {
+        "sales_bt": 1640.9,
+        "cogs_bt": null,
+        "gp_bt": 87.0,
+        "margin": 5.3,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 2499.0,
+      "dps": 1360.0,
+      "pct": 54.4,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "1402/12/29",
+      "eps": 1299.0,
+      "dps": 420.0,
+      "pct": 32.3,
+      "src": "codal"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "",
+      "eps": 743.0,
+      "dps": 159.0,
+      "pct": 21.4,
+      "src": "tg"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 771.0,
+      "dps": 171.0,
+      "pct": 22.2,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [
+    {
+      "name": "کابل ابزار دقیق ابهر",
+      "ownership": 99.0,
+      "cost_bt": 10.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": "تولیدی"
+    },
+    {
+      "name": "تجهیزات سیستم زمین و صاعقه گیر کالوت ابهر",
+      "ownership": 5.0,
+      "cost_bt": 0.0,
+      "income_bt": 0.0,
+      "curr_income_bt": 0.0,
+      "prev_income_bt": 0.0,
+      "sub_fy_end": "1405/12/29",
+      "agm_season": "بهار یا تابستان",
+      "ticker": "",
+      "listed": false,
+      "activity": ""
+    }
+  ],
+  "live_valuation": {
+    "ts": 1798854293,
+    "sym": "بکابل",
+    "p_last": 11190,
+    "p_close": 11420,
+    "mcap_bt": 6873.5,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": [
+      {
+        "name": "کابل ابزار دقیق ابهر",
+        "ownership": 99.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      },
+      {
+        "name": "تجهیزات سیستم زمین و صاعقه گیر کالوت ابهر",
+        "ownership": 5.0,
+        "income_bt": 0.0,
+        "listed": false,
+        "ticker": "",
+        "sub_mcap_bt": null,
+        "stake_bt": null,
+        "pct_parent": null
+      }
+    ]
+  }
+}
