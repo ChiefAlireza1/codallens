@@ -1,0 +1,966 @@
+{
+  "symbol": "تکمبا",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": null,
+  "eps_old": 725,
+  "eps_new": 916,
+  "pe_old": null,
+  "pe_new": null,
+  "product_names": [
+    "کمباین سبک",
+    "کمباین برنج",
+    "قطعات ومجموعه ها",
+    "بیلر 355",
+    "بیلرچنگکی",
+    "بیلر 349"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1438585,
+      "pnl": {
+        "revenue": 423.9,
+        "cogs": 290.0,
+        "gross_profit": 133.8,
+        "op_profit": 68.9,
+        "net_income": 63.2,
+        "sga": 46.2,
+        "overhead": 51.8,
+        "fin_cost": 13.2,
+        "pbt": 81.7,
+        "tax": 18.4,
+        "other_op": -18.7,
+        "non_op": 25.9,
+        "other_net": 7.2,
+        "gpm": 31.6,
+        "npm": 14.9,
+        "ovh_sga_pct": 23.1,
+        "sga_rev_pct": 10.9,
+        "sga_cogs_pct": 15.9,
+        "fin_rev_pct": 3.1,
+        "fin_op_pct": 19.2,
+        "tax_eff_pct": 22.5,
+        "tax_op_pct": 33.0,
+        "other_op_in": -8.0,
+        "other_op_ex": -10.7,
+        "inv_in": 0.0,
+        "other_non": 25.9,
+        "tax_rev_pct": 4.3,
+        "net_income_mrial": 632314.0
+      },
+      "bs": {
+        "ca": 1422.7,
+        "cl": 1079.7,
+        "current_ratio": 1.32,
+        "cash": 78.5,
+        "receivables": 359.9,
+        "inventory": 848.5,
+        "prepayments": 135.8,
+        "payables": 524.7,
+        "loans": 89.0,
+        "st_loans": 89.0,
+        "lt_loans": 0.0,
+        "div_payable": 98.2,
+        "tax_payable": 86.1,
+        "short_inv": 0.0,
+        "retained_earnings": 184.3,
+        "capital": 172.3,
+        "capital_mrial": 1723028.0,
+        "equity": 374.0
+      },
+      "cf": {
+        "cfo": -29.3,
+        "cfi": -17.6,
+        "cff": 68.8,
+        "loan_in": 102.5,
+        "loan_out": 30.8,
+        "loan_net": 71.7,
+        "loan_int": 2.9,
+        "div_paid": 0.0
+      },
+      "products": {
+        "کمباین 1075": {
+          "sales_bt": 10.9,
+          "cogs_bt": 8.7,
+          "gp_bt": 2.1,
+          "margin": 19.6
+        },
+        "بیلر 351": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.0,
+          "gp_bt": -0.0,
+          "margin": 0.0
+        },
+        "بیلر 355": {
+          "sales_bt": 3.4,
+          "cogs_bt": 3.2,
+          "gp_bt": 0.1,
+          "margin": 4.4
+        },
+        "کمباین سبک": {
+          "sales_bt": 337.5,
+          "cogs_bt": 229.9,
+          "gp_bt": 107.6,
+          "margin": 31.9
+        },
+        "بیلر 349": {
+          "sales_bt": 1.3,
+          "cogs_bt": 0.8,
+          "gp_bt": 0.5,
+          "margin": 36.6
+        },
+        "کمباین برنج": {
+          "sales_bt": 18.4,
+          "cogs_bt": 12.1,
+          "gp_bt": 6.3,
+          "margin": 34.4
+        },
+        "کابین": {
+          "sales_bt": 25.3,
+          "cogs_bt": 22.7,
+          "gp_bt": 2.7,
+          "margin": 10.6
+        },
+        "کلش کش": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.0,
+          "gp_bt": 0.0,
+          "margin": 0.0
+        },
+        "قطعات ومجموعه ها": {
+          "sales_bt": 27.1,
+          "cogs_bt": 13.3,
+          "gp_bt": 13.9,
+          "margin": 51.1
+        },
+        "کمباین 1060i": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.7,
+          "gp_bt": 0.7,
+          "margin": 0.0
+        },
+        "بیلرچنگکی": {
+          "sales_bt": 0.3,
+          "cogs_bt": 0.2,
+          "gp_bt": 0.2,
+          "margin": 47.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 296.6,
+        "dom_use_bt": 183.4,
+        "dom_end_bt": 383.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 101.9,
+        "dom_buy_cov": 59.5,
+        "dom_buy_n": 3,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": -0.0,
+          "rate_kt": -100.0
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.08,
+          "rial_bt": -23.4,
+          "rate_kt": -278.4
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1477043,
+      "pnl": {
+        "revenue": 414.6,
+        "cogs": 367.9,
+        "gross_profit": 46.7,
+        "op_profit": 13.0,
+        "net_income": 8.8,
+        "sga": 29.2,
+        "overhead": 45.3,
+        "fin_cost": 8.6,
+        "pbt": 11.8,
+        "tax": 3.0,
+        "other_op": -4.5,
+        "non_op": 7.4,
+        "other_net": 2.9,
+        "gpm": 11.3,
+        "npm": 2.1,
+        "ovh_sga_pct": 18.0,
+        "sga_rev_pct": 7.0,
+        "sga_cogs_pct": 7.9,
+        "fin_rev_pct": 2.1,
+        "fin_op_pct": 66.2,
+        "tax_eff_pct": 25.4,
+        "tax_op_pct": 68.2,
+        "other_op_in": 0.5,
+        "other_op_ex": -4.9,
+        "inv_in": 0.0,
+        "other_non": 7.4,
+        "tax_rev_pct": 0.7,
+        "net_income_mrial": 88040.0
+      },
+      "bs": {
+        "ca": 1669.1,
+        "cl": 1240.3,
+        "current_ratio": 1.35,
+        "cash": 40.2,
+        "receivables": 361.7,
+        "inventory": 1090.2,
+        "prepayments": 176.9,
+        "payables": 564.5,
+        "loans": 95.9,
+        "st_loans": 95.9,
+        "lt_loans": 0.0,
+        "div_payable": 105.1,
+        "tax_payable": 121.2,
+        "short_inv": 0.0,
+        "retained_earnings": 193.1,
+        "capital": 172.3,
+        "capital_mrial": 1723028.0,
+        "equity": 382.8
+      },
+      "cf": {
+        "cfo": -41.2,
+        "cfi": 17.7,
+        "cff": -14.9,
+        "loan_in": 45.3,
+        "loan_out": 50.5,
+        "loan_net": -5.2,
+        "loan_int": 2.6,
+        "div_paid": 7.1
+      },
+      "products": {
+        "کابین": {
+          "sales_bt": 26.1,
+          "cogs_bt": 25.9,
+          "gp_bt": 0.2,
+          "margin": 0.7
+        },
+        "بیلر 355": {
+          "sales_bt": 9.5,
+          "cogs_bt": 9.1,
+          "gp_bt": 0.5,
+          "margin": 4.8
+        },
+        "تراکتور سبک": {
+          "sales_bt": 3.0,
+          "cogs_bt": 2.7,
+          "gp_bt": 0.3,
+          "margin": 10.8
+        },
+        "بیلر 349": {
+          "sales_bt": 0.5,
+          "cogs_bt": 0.5,
+          "gp_bt": 0.0,
+          "margin": 4.9
+        },
+        "بیلر 351": {
+          "sales_bt": -0.0,
+          "cogs_bt": 0.0,
+          "gp_bt": -0.0,
+          "margin": 0.0
+        },
+        "کمباین سبک": {
+          "sales_bt": 343.0,
+          "cogs_bt": 317.4,
+          "gp_bt": 25.6,
+          "margin": 7.5
+        },
+        "کمباین برنج": {
+          "sales_bt": 1.1,
+          "cogs_bt": 0.8,
+          "gp_bt": 0.3,
+          "margin": 30.4
+        },
+        "قطعات ومجموعه ها": {
+          "sales_bt": 31.8,
+          "cogs_bt": 11.6,
+          "gp_bt": 20.2,
+          "margin": 63.4
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 400.9,
+        "dom_use_bt": 349.5,
+        "dom_end_bt": 434.9,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 111.5,
+        "dom_buy_cov": 34.2,
+        "dom_buy_n": 3,
+        "dom_use_idx": 120.4,
+        "dom_use_cov": 29.6,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_یوان": {
+          "curr": "یوان",
+          "type": "out",
+          "fx_m": 7.62,
+          "rial_bt": 0.0,
+          "rate_kt": 0.0
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.08,
+          "rial_bt": 0.0,
+          "rate_kt": 0.0
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": -0.28,
+          "rial_bt": 14.6,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1567803,
+      "pnl": {
+        "revenue": 637.2,
+        "cogs": 413.0,
+        "gross_profit": 224.2,
+        "op_profit": 94.9,
+        "net_income": 25.1,
+        "sga": 53.0,
+        "overhead": 70.9,
+        "fin_cost": 12.3,
+        "pbt": 41.1,
+        "tax": 16.0,
+        "other_op": -76.2,
+        "non_op": -41.5,
+        "other_net": -117.7,
+        "gpm": 35.2,
+        "npm": 3.9,
+        "ovh_sga_pct": 19.4,
+        "sga_rev_pct": 8.3,
+        "sga_cogs_pct": 12.8,
+        "fin_rev_pct": 1.9,
+        "fin_op_pct": 13.0,
+        "tax_eff_pct": 38.9,
+        "tax_op_pct": 19.4,
+        "other_op_in": 20.6,
+        "other_op_ex": -96.8,
+        "inv_in": 0.0,
+        "other_non": -41.5,
+        "tax_rev_pct": 2.5,
+        "net_income_mrial": 250880.0
+      },
+      "bs": {
+        "ca": 1747.5,
+        "cl": 1407.8,
+        "current_ratio": 1.24,
+        "cash": 148.8,
+        "receivables": 368.7,
+        "inventory": 985.6,
+        "prepayments": 244.4,
+        "payables": 718.5,
+        "loans": 110.6,
+        "st_loans": 110.6,
+        "lt_loans": 0.0,
+        "div_payable": 67.9,
+        "tax_payable": 73.2,
+        "short_inv": 0.0,
+        "retained_earnings": 218.2,
+        "capital": 172.3,
+        "capital_mrial": 1723028.0,
+        "equity": 407.8
+      },
+      "cf": {
+        "cfo": 165.0,
+        "cfi": -42.3,
+        "cff": -17.5,
+        "loan_in": 90.0,
+        "loan_out": 72.5,
+        "loan_net": 17.5,
+        "loan_int": 11.8,
+        "div_paid": 23.2
+      },
+      "products": {
+        "بیلر 355": {
+          "sales_bt": 51.2,
+          "cogs_bt": 38.3,
+          "gp_bt": 12.9,
+          "margin": 25.1
+        },
+        "بیلرچنگکی": {
+          "sales_bt": 7.6,
+          "cogs_bt": 5.5,
+          "gp_bt": 2.0,
+          "margin": 26.7
+        },
+        "تراکتور سبک": {
+          "sales_bt": 15.0,
+          "cogs_bt": 13.7,
+          "gp_bt": 1.3,
+          "margin": 9.0
+        },
+        "بیلر 349": {
+          "sales_bt": 0.9,
+          "cogs_bt": 0.3,
+          "gp_bt": 0.6,
+          "margin": 64.3
+        },
+        "بیلر 351": {
+          "sales_bt": 0.3,
+          "cogs_bt": 0.1,
+          "gp_bt": 0.1,
+          "margin": 55.6
+        },
+        "کمباین سبک": {
+          "sales_bt": 574.7,
+          "cogs_bt": 374.7,
+          "gp_bt": 200.0,
+          "margin": 34.8
+        },
+        "کمباین 1075": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.1,
+          "gp_bt": 0.1,
+          "margin": 0.0
+        },
+        "کمباین برنج": {
+          "sales_bt": 1.1,
+          "cogs_bt": -0.6,
+          "gp_bt": 1.7,
+          "margin": 155.2
+        },
+        "کمباین 1060i": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.0,
+          "gp_bt": 0.0,
+          "margin": 0.0
+        },
+        "قطعات ومجموعه ها": {
+          "sales_bt": 38.2,
+          "cogs_bt": 24.8,
+          "gp_bt": 13.5,
+          "margin": 35.2
+        },
+        "کمباین لوول": {
+          "sales_bt": 26.3,
+          "cogs_bt": 22.6,
+          "gp_bt": 3.8,
+          "margin": 14.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 332.2,
+        "dom_use_bt": 292.1,
+        "dom_end_bt": 421.7,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 103.2,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 1.6
+        },
+        "out_روپیه هند": {
+          "curr": "روپیه هند",
+          "type": "out",
+          "fx_m": 0.01,
+          "rial_bt": 0.1,
+          "rate_kt": 10.9
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.42,
+          "rial_bt": 15.4,
+          "rate_kt": 36.4
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1562159,
+      "pnl": {
+        "revenue": 587.0,
+        "cogs": 509.8,
+        "gross_profit": 77.1,
+        "op_profit": 37.0,
+        "net_income": 27.9,
+        "sga": 45.8,
+        "overhead": 67.6,
+        "fin_cost": 6.9,
+        "pbt": 37.8,
+        "tax": 9.9,
+        "other_op": 5.7,
+        "non_op": 7.6,
+        "other_net": 13.3,
+        "gpm": 13.1,
+        "npm": 4.7,
+        "ovh_sga_pct": 19.3,
+        "sga_rev_pct": 7.8,
+        "sga_cogs_pct": 9.0,
+        "fin_rev_pct": 1.2,
+        "fin_op_pct": 18.6,
+        "tax_eff_pct": 26.2,
+        "tax_op_pct": 32.8,
+        "other_op_in": 11.7,
+        "other_op_ex": -6.1,
+        "inv_in": 0.0,
+        "other_non": 7.6,
+        "tax_rev_pct": 1.7,
+        "net_income_mrial": 278607.0
+      },
+      "bs": {
+        "ca": 2239.8,
+        "cl": 1835.5,
+        "current_ratio": 1.22,
+        "cash": 84.6,
+        "receivables": 487.7,
+        "inventory": 1186.0,
+        "prepayments": 481.4,
+        "payables": 1405.2,
+        "loans": 110.6,
+        "st_loans": 110.6,
+        "lt_loans": 0.0,
+        "div_payable": 67.9,
+        "tax_payable": 67.2,
+        "short_inv": 0.0,
+        "retained_earnings": 246.0,
+        "capital": 172.3,
+        "capital_mrial": 1723028.0,
+        "equity": 435.7
+      },
+      "cf": {
+        "cfo": -53.8,
+        "cfi": 0.4,
+        "cff": -10.8,
+        "loan_in": 0.0,
+        "loan_out": 5.8,
+        "loan_net": -5.8,
+        "loan_int": 0.0,
+        "div_paid": 5.0
+      },
+      "products": {
+        "بیلر 349": {
+          "sales_bt": 0.9,
+          "cogs_bt": 0.8,
+          "gp_bt": 0.1,
+          "margin": 8.2
+        },
+        "بیلرچنگکی": {
+          "sales_bt": 1.9,
+          "cogs_bt": 2.1,
+          "gp_bt": -0.2,
+          "margin": -11.1
+        },
+        "بیلر 355": {
+          "sales_bt": 22.5,
+          "cogs_bt": 26.9,
+          "gp_bt": -4.4,
+          "margin": -19.5
+        },
+        "کمباین سبک": {
+          "sales_bt": 516.2,
+          "cogs_bt": 452.5,
+          "gp_bt": 63.7,
+          "margin": 12.3
+        },
+        "کمباین برنج": {
+          "sales_bt": 17.7,
+          "cogs_bt": 7.6,
+          "gp_bt": 10.1,
+          "margin": 56.9
+        },
+        "قطعات ومجموعه ها": {
+          "sales_bt": 22.3,
+          "cogs_bt": 15.4,
+          "gp_bt": 6.9,
+          "margin": 31.0
+        },
+        "کمباین لوول": {
+          "sales_bt": 5.5,
+          "cogs_bt": 4.5,
+          "gp_bt": 0.9,
+          "margin": 17.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 194.9,
+        "dom_use_bt": 447.1,
+        "dom_end_bt": 169.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 16.3,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 37.4,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 1.6
+        },
+        "out_روپیه هند": {
+          "curr": "روپیه هند",
+          "type": "out",
+          "fx_m": 0.01,
+          "rial_bt": 0.1,
+          "rate_kt": 10.9
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.42,
+          "rial_bt": 15.4,
+          "rate_kt": 36.3
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1641588,
+      "pnl": {
+        "revenue": 457.0,
+        "cogs": 251.7,
+        "gross_profit": 205.3,
+        "op_profit": 92.2,
+        "net_income": 96.1,
+        "sga": 60.9,
+        "overhead": 54.6,
+        "fin_cost": 8.5,
+        "pbt": 117.0,
+        "tax": 20.9,
+        "other_op": -52.1,
+        "non_op": 33.2,
+        "other_net": -18.9,
+        "gpm": 44.9,
+        "npm": 21.0,
+        "ovh_sga_pct": 25.3,
+        "sga_rev_pct": 13.3,
+        "sga_cogs_pct": 24.2,
+        "fin_rev_pct": 1.9,
+        "fin_op_pct": 9.2,
+        "tax_eff_pct": 17.9,
+        "tax_op_pct": 24.9,
+        "other_op_in": 16.7,
+        "other_op_ex": -68.9,
+        "inv_in": 0.0,
+        "other_non": 33.2,
+        "tax_rev_pct": 4.6,
+        "net_income_mrial": 960949.0
+      },
+      "bs": {
+        "ca": 2028.5,
+        "cl": 1542.9,
+        "current_ratio": 1.31,
+        "cash": 175.3,
+        "receivables": 433.9,
+        "inventory": 969.4,
+        "prepayments": 449.9,
+        "payables": 943.5,
+        "loans": 117.1,
+        "st_loans": 117.1,
+        "lt_loans": 0.0,
+        "div_payable": 97.5,
+        "tax_payable": 82.1,
+        "short_inv": 0.0,
+        "retained_earnings": 302.1,
+        "capital": 172.3,
+        "capital_mrial": 1723028.0,
+        "equity": 491.8
+      },
+      "cf": {
+        "cfo": 104.0,
+        "cfi": -9.6,
+        "cff": -5.3,
+        "loan_in": 38.0,
+        "loan_out": 32.2,
+        "loan_net": 5.8,
+        "loan_int": 5.7,
+        "div_paid": 5.4
+      },
+      "products": {
+        "بیلر 355": {
+          "sales_bt": 13.9,
+          "cogs_bt": 4.6,
+          "gp_bt": 9.3,
+          "margin": 66.6
+        },
+        "بیلرچنگکی": {
+          "sales_bt": 4.6,
+          "cogs_bt": 3.6,
+          "gp_bt": 0.9,
+          "margin": 20.3
+        },
+        "بیلر 349": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.4,
+          "gp_bt": 0.4,
+          "margin": 0.0
+        },
+        "کمباین سبک": {
+          "sales_bt": 366.0,
+          "cogs_bt": 215.6,
+          "gp_bt": 150.4,
+          "margin": 41.1
+        },
+        "کمباین برنج": {
+          "sales_bt": 42.6,
+          "cogs_bt": 26.0,
+          "gp_bt": 16.6,
+          "margin": 39.1
+        },
+        "قطعات ومجموعه ها": {
+          "sales_bt": 30.5,
+          "cogs_bt": 2.3,
+          "gp_bt": 28.3,
+          "margin": 92.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 372.6,
+        "dom_use_bt": 70.0,
+        "dom_end_bt": 472.1,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_لیر ترکیه": {
+          "curr": "لیر ترکیه",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.02,
+          "rial_bt": 59.9,
+          "rate_kt": 2565.6
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.01,
+          "rial_bt": 0.3,
+          "rate_kt": 45.9
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 0.49,
+      "rial_bt": 13.2,
+      "rate_kt": 27.1
+    },
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 0.01,
+      "rial_bt": 0.1,
+      "rate_kt": 11.0
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "بیلر 355": {
+        "sales_bt": 29.9,
+        "cogs_bt": null,
+        "gp_bt": 19.9,
+        "margin": 66.6,
+        "gp_is_projected": true
+      },
+      "بیلرچنگکی": {
+        "sales_bt": 52.6,
+        "cogs_bt": null,
+        "gp_bt": 10.7,
+        "margin": 20.3,
+        "gp_is_projected": true
+      },
+      "کمباین 1075": {
+        "sales_bt": 138.8,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "کمباین سبک": {
+        "sales_bt": 579.6,
+        "cogs_bt": null,
+        "gp_bt": 238.2,
+        "margin": 41.1,
+        "gp_is_projected": true
+      },
+      "کمباین برنج": {
+        "sales_bt": 33.0,
+        "cogs_bt": null,
+        "gp_bt": 12.9,
+        "margin": 39.1,
+        "gp_is_projected": true
+      },
+      "قطعات ومجموعه ها": {
+        "sales_bt": 107.4,
+        "cogs_bt": null,
+        "gp_bt": 99.5,
+        "margin": 92.6,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/12/29",
+      "eps": 230.0,
+      "dps": 184.0,
+      "pct": 80.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "",
+      "eps": 616.0,
+      "dps": 280.0,
+      "pct": 45.5,
+      "src": "tg"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 653.0,
+      "dps": 570.0,
+      "pct": 87.3,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/12/29",
+      "eps": 809.0,
+      "dps": 232.0,
+      "pct": 28.7,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": []
+}
