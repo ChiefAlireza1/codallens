@@ -1,0 +1,778 @@
+{
+  "symbol": "بپویا",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 6,
+  "latest_audited": true,
+  "price": 9310.0,
+  "eps_old": 752,
+  "eps_new": 515,
+  "pe_old": 12.4,
+  "pe_new": 18.1,
+  "product_names": [
+    "انواع سیم فشار قوی آلومینیومی",
+    "انواع مفتول فولادی",
+    "انواع opgw",
+    "انواع گارد فولادی"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1433463,
+      "pnl": {
+        "revenue": 1446.2,
+        "cogs": 1125.6,
+        "gross_profit": 320.6,
+        "op_profit": 291.3,
+        "net_income": 246.3,
+        "sga": 23.7,
+        "overhead": 37.8,
+        "fin_cost": 44.2,
+        "pbt": 280.2,
+        "tax": 33.9,
+        "other_op": -5.6,
+        "non_op": 33.1,
+        "other_net": 27.5,
+        "gpm": 22.2,
+        "npm": 17.0,
+        "ovh_sga_pct": 4.3,
+        "sga_rev_pct": 1.6,
+        "sga_cogs_pct": 2.1,
+        "fin_rev_pct": 3.1,
+        "fin_op_pct": 15.2,
+        "tax_eff_pct": 12.1,
+        "tax_op_pct": 13.7,
+        "other_op_in": -5.1,
+        "other_op_ex": -0.5,
+        "inv_in": 0.0,
+        "other_non": 33.1,
+        "tax_rev_pct": 2.3,
+        "net_income_mrial": 2462701.0
+      },
+      "bs": {
+        "ca": 2769.7,
+        "cl": 1467.3,
+        "current_ratio": 1.89,
+        "cash": 27.6,
+        "receivables": 2336.0,
+        "inventory": 249.9,
+        "prepayments": 155.8,
+        "payables": 592.9,
+        "loans": 694.7,
+        "st_loans": 294.7,
+        "lt_loans": 400.0,
+        "div_payable": 395.0,
+        "tax_payable": 114.3,
+        "short_inv": 0.5,
+        "retained_earnings": 1455.8,
+        "capital": 238.5,
+        "capital_mrial": 2385000.0,
+        "equity": 1718.2
+      },
+      "cf": {
+        "cfo": 89.8,
+        "cfi": -165.7,
+        "cff": 64.3,
+        "loan_in": 148.0,
+        "loan_out": 44.2,
+        "loan_net": 103.8,
+        "loan_int": 62.6,
+        "div_paid": 0.0
+      },
+      "products": {
+        "انواع مفتول فولادی": {
+          "sales_bt": 0.8,
+          "cogs_bt": 0.6,
+          "gp_bt": 0.2,
+          "margin": 26.4
+        },
+        "انواع گارد فولادی": {
+          "sales_bt": 12.6,
+          "cogs_bt": 10.2,
+          "gp_bt": 2.4,
+          "margin": 19.1
+        },
+        "انواع opgw": {
+          "sales_bt": 82.6,
+          "cogs_bt": 69.2,
+          "gp_bt": 13.5,
+          "margin": 16.3
+        },
+        "انواع سیم فشار قوی آلومینیومی": {
+          "sales_bt": 1350.1,
+          "cogs_bt": 1045.6,
+          "gp_bt": 304.5,
+          "margin": 22.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 464.1,
+        "dom_use_bt": 489.2,
+        "dom_end_bt": 55.8,
+        "imp_buy_bt": 27.0,
+        "imp_use_bt": 30.4,
+        "imp_end_bt": 13.6,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": 790.59,
+        "imp_use_rate": 673.62,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 100.0,
+        "dom_buy_idx": 100.5,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": 117.4,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": null
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 1.67,
+          "rial_bt": 140.2,
+          "rate_kt": 84.0
+        }
+      }
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 9,
+      "audited": false,
+      "tno": 1464482,
+      "pnl": {
+        "revenue": 833.8,
+        "cogs": 522.1,
+        "gross_profit": 311.7,
+        "op_profit": 347.1,
+        "net_income": 320.5,
+        "sga": 19.2,
+        "overhead": 34.6,
+        "fin_cost": 77.3,
+        "pbt": 384.6,
+        "tax": 64.1,
+        "other_op": 54.6,
+        "non_op": 114.7,
+        "other_net": 169.3,
+        "gpm": 37.4,
+        "npm": 38.4,
+        "ovh_sga_pct": 6.5,
+        "sga_rev_pct": 2.3,
+        "sga_cogs_pct": 3.7,
+        "fin_rev_pct": 9.3,
+        "fin_op_pct": 22.3,
+        "tax_eff_pct": 16.7,
+        "tax_op_pct": 23.7,
+        "other_op_in": 54.6,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 114.7,
+        "tax_rev_pct": 7.7,
+        "net_income_mrial": 3205116.0
+      },
+      "bs": {
+        "ca": 2419.2,
+        "cl": 1337.1,
+        "current_ratio": 1.81,
+        "cash": 56.3,
+        "receivables": 1966.8,
+        "inventory": 239.6,
+        "prepayments": 155.9,
+        "payables": 479.0,
+        "loans": 657.9,
+        "st_loans": 258.2,
+        "lt_loans": 399.7,
+        "div_payable": 457.8,
+        "tax_payable": 53.7,
+        "short_inv": 0.5,
+        "retained_earnings": 1020.6,
+        "capital": 238.5,
+        "capital_mrial": 2385000.0,
+        "equity": 2038.7
+      },
+      "cf": {
+        "cfo": 419.6,
+        "cfi": -125.7,
+        "cff": -82.3,
+        "loan_in": 0.0,
+        "loan_out": 63.8,
+        "loan_net": -63.8,
+        "loan_int": 7.9,
+        "div_paid": 10.7
+      },
+      "products": {
+        "انواع مفتول فولادی": {
+          "sales_bt": 2.3,
+          "cogs_bt": 1.6,
+          "gp_bt": 0.7,
+          "margin": 31.2
+        },
+        "انواع گارد فولادی": {
+          "sales_bt": 0.0,
+          "cogs_bt": -2.0,
+          "gp_bt": 2.0,
+          "margin": 0.0
+        },
+        "انواع opgw": {
+          "sales_bt": 8.3,
+          "cogs_bt": -1.4,
+          "gp_bt": 9.7,
+          "margin": 116.3
+        },
+        "انواع سیم فشار قوی آلومینیومی": {
+          "sales_bt": 823.1,
+          "cogs_bt": 523.8,
+          "gp_bt": 299.3,
+          "margin": 36.4
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 452.4,
+        "dom_use_bt": 500.0,
+        "dom_end_bt": 10.0,
+        "imp_buy_bt": -0.0,
+        "imp_use_bt": -2.2,
+        "imp_end_bt": 15.9,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 115.9,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 119.1,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 4,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": null
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.49,
+          "rial_bt": 50.9,
+          "rate_kt": 103.6
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 12,
+      "audited": true,
+      "tno": 1562938,
+      "pnl": {
+        "revenue": 308.6,
+        "cogs": 210.9,
+        "gross_profit": 97.8,
+        "op_profit": 81.6,
+        "net_income": 150.1,
+        "sga": 22.6,
+        "overhead": 69.3,
+        "fin_cost": 51.2,
+        "pbt": 102.2,
+        "tax": -47.9,
+        "other_op": 6.4,
+        "non_op": 71.9,
+        "other_net": 78.3,
+        "gpm": 31.7,
+        "npm": 48.6,
+        "ovh_sga_pct": 29.8,
+        "sga_rev_pct": 7.3,
+        "sga_cogs_pct": 10.7,
+        "fin_rev_pct": 16.6,
+        "fin_op_pct": 62.7,
+        "tax_eff_pct": -46.9,
+        "tax_op_pct": -158.1,
+        "other_op_in": 12.9,
+        "other_op_ex": -6.6,
+        "inv_in": 0.0,
+        "other_non": 71.9,
+        "tax_rev_pct": -15.5,
+        "net_income_mrial": 1501318.0
+      },
+      "bs": {
+        "ca": 2856.8,
+        "cl": 953.9,
+        "current_ratio": 2.99,
+        "cash": 34.8,
+        "receivables": 2454.2,
+        "inventory": 253.6,
+        "prepayments": 113.8,
+        "payables": 204.9,
+        "loans": 775.0,
+        "st_loans": 381.1,
+        "lt_loans": 393.9,
+        "div_payable": 212.4,
+        "tax_payable": 83.5,
+        "short_inv": 0.5,
+        "retained_earnings": 1170.7,
+        "capital": 238.5,
+        "capital_mrial": 2385000.0,
+        "equity": 2188.8
+      },
+      "cf": {
+        "cfo": -236.0,
+        "cfi": 59.7,
+        "cff": -28.4,
+        "loan_in": 98.1,
+        "loan_out": 39.5,
+        "loan_net": 58.7,
+        "loan_int": 40.8,
+        "div_paid": 93.1
+      },
+      "products": {
+        "انواع سیم فشار قوی آلومینیومی": {
+          "sales_bt": 302.8,
+          "cogs_bt": 183.7,
+          "gp_bt": 119.1,
+          "margin": 39.3
+        },
+        "انواع opgw": {
+          "sales_bt": 1.7,
+          "cogs_bt": 18.2,
+          "gp_bt": -16.6,
+          "margin": -985.0
+        },
+        "انواع گارد فولادی": {
+          "sales_bt": 0.2,
+          "cogs_bt": 5.5,
+          "gp_bt": -5.3,
+          "margin": -2738.4
+        },
+        "انواع مفتول فولادی": {
+          "sales_bt": 4.0,
+          "cogs_bt": 3.5,
+          "gp_bt": 0.5,
+          "margin": 13.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 35.7,
+        "dom_use_bt": 35.6,
+        "dom_end_bt": 8.3,
+        "imp_buy_bt": 57.4,
+        "imp_use_bt": 12.2,
+        "imp_end_bt": 61.1,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": 747.31,
+        "imp_use_rate": 6771.72,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 100.0,
+        "dom_buy_idx": 75.4,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 67.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 4,
+        "imp_buy_idx": 110.9,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": 168.8
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": 193.3
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 0.31,
+          "rial_bt": 41.3,
+          "rate_kt": 132.8
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 3,
+      "audited": false,
+      "tno": 1563808,
+      "pnl": {
+        "revenue": 93.2,
+        "cogs": 102.0,
+        "gross_profit": -8.8,
+        "op_profit": -25.1,
+        "net_income": 31.0,
+        "sga": 12.5,
+        "overhead": 25.2,
+        "fin_cost": 36.1,
+        "pbt": 31.0,
+        "tax": -0.0,
+        "other_op": -3.8,
+        "non_op": 92.2,
+        "other_net": 88.4,
+        "gpm": -9.4,
+        "npm": 33.3,
+        "ovh_sga_pct": 40.5,
+        "sga_rev_pct": 13.4,
+        "sga_cogs_pct": 12.3,
+        "fin_rev_pct": 38.7,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": -0.0,
+        "tax_op_pct": 0.0,
+        "other_op_in": 2.9,
+        "other_op_ex": -6.7,
+        "inv_in": 0.0,
+        "other_non": 92.2,
+        "tax_rev_pct": -0.0,
+        "net_income_mrial": 310110.0
+      },
+      "bs": {
+        "ca": 2341.9,
+        "cl": 1064.7,
+        "current_ratio": 2.2,
+        "cash": 48.4,
+        "receivables": 1782.8,
+        "inventory": 390.1,
+        "prepayments": 119.9,
+        "payables": 429.7,
+        "loans": 637.9,
+        "st_loans": 221.3,
+        "lt_loans": 416.6,
+        "div_payable": 247.4,
+        "tax_payable": 84.6,
+        "short_inv": 0.9,
+        "retained_earnings": 1201.8,
+        "capital": 994.2,
+        "capital_mrial": 9942147.0,
+        "equity": 2219.8
+      },
+      "cf": {
+        "cfo": 129.5,
+        "cfi": -13.0,
+        "cff": -102.8,
+        "loan_in": 182.8,
+        "loan_out": 205.6,
+        "loan_net": -22.9,
+        "loan_int": 16.3,
+        "div_paid": 13.0
+      },
+      "products": {
+        "انواع مفتول فولادی": {
+          "sales_bt": 2.2,
+          "cogs_bt": 2.6,
+          "gp_bt": -0.4,
+          "margin": -16.6
+        },
+        "انواع opgw": {
+          "sales_bt": 1.9,
+          "cogs_bt": 2.3,
+          "gp_bt": -0.3,
+          "margin": -16.6
+        },
+        "انواع سیم فشار قوی آلومینیومی": {
+          "sales_bt": 89.1,
+          "cogs_bt": 97.2,
+          "gp_bt": -8.1,
+          "margin": -9.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 83.1,
+        "dom_use_bt": 97.5,
+        "dom_end_bt": 14.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 61.1,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 212.9,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 2,
+        "dom_use_idx": 201.3,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 3,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.0,
+          "rate_kt": 170.0
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": 200.0
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1629964,
+      "pnl": {
+        "revenue": 322.5,
+        "cogs": 250.3,
+        "gross_profit": 72.2,
+        "op_profit": 33.7,
+        "net_income": 10.3,
+        "sga": 48.7,
+        "overhead": 43.8,
+        "fin_cost": 56.0,
+        "pbt": 69.5,
+        "tax": 59.3,
+        "other_op": 10.2,
+        "non_op": 91.8,
+        "other_net": 102.0,
+        "gpm": 22.4,
+        "npm": 3.2,
+        "ovh_sga_pct": 28.7,
+        "sga_rev_pct": 15.1,
+        "sga_cogs_pct": 19.5,
+        "fin_rev_pct": 17.4,
+        "fin_op_pct": 166.2,
+        "tax_eff_pct": 85.3,
+        "tax_op_pct": 0.0,
+        "other_op_in": 5.6,
+        "other_op_ex": 4.6,
+        "inv_in": 0.0,
+        "other_non": 91.8,
+        "tax_rev_pct": 18.4,
+        "net_income_mrial": 102789.0
+      },
+      "bs": {
+        "ca": 2631.8,
+        "cl": 1536.7,
+        "current_ratio": 1.71,
+        "cash": 290.8,
+        "receivables": 1664.3,
+        "inventory": 571.0,
+        "prepayments": 105.3,
+        "payables": 263.3,
+        "loans": 568.8,
+        "st_loans": 170.1,
+        "lt_loans": 398.7,
+        "div_payable": 884.7,
+        "tax_payable": 124.9,
+        "short_inv": 0.5,
+        "retained_earnings": 516.1,
+        "capital": 994.2,
+        "capital_mrial": 9942147.0,
+        "equity": 1534.1
+      },
+      "cf": {
+        "cfo": 448.9,
+        "cfi": -11.1,
+        "cff": -195.5,
+        "loan_in": 69.0,
+        "loan_out": 217.2,
+        "loan_net": -148.2,
+        "loan_int": 111.0,
+        "div_paid": 13.0
+      },
+      "products": {
+        "انواع مفتول فولادی": {
+          "sales_bt": 2.5,
+          "cogs_bt": 1.4,
+          "gp_bt": 1.1,
+          "margin": 43.2
+        },
+        "انواع گارد فولادی": {
+          "sales_bt": 0.1,
+          "cogs_bt": 0.1,
+          "gp_bt": 0.0,
+          "margin": 15.3
+        },
+        "انواع opgw": {
+          "sales_bt": 2.5,
+          "cogs_bt": 1.5,
+          "gp_bt": 1.0,
+          "margin": 40.5
+        },
+        "انواع سیم فشار قوی آلومینیومی": {
+          "sales_bt": 317.4,
+          "cogs_bt": 247.3,
+          "gp_bt": 70.1,
+          "margin": 22.1
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 461.4,
+        "dom_use_bt": 376.9,
+        "dom_end_bt": 138.4,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 216.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 4,
+        "dom_use_idx": 216.3,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 5,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": 237.6
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.1,
+          "rate_kt": null
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "انواع مفتول فولادی": {
+        "sales_bt": 7.1,
+        "cogs_bt": null,
+        "gp_bt": 3.1,
+        "margin": 43.2,
+        "gp_is_projected": true
+      },
+      "انواع گارد فولادی": {
+        "sales_bt": 14.5,
+        "cogs_bt": null,
+        "gp_bt": 2.2,
+        "margin": 15.3,
+        "gp_is_projected": true
+      },
+      "انواع opgw": {
+        "sales_bt": 206.4,
+        "cogs_bt": null,
+        "gp_bt": 83.6,
+        "margin": 40.5,
+        "gp_is_projected": true
+      },
+      "انواع سیم فشار قوی آلومینیومی": {
+        "sales_bt": 1822.1,
+        "cogs_bt": null,
+        "gp_bt": 402.7,
+        "margin": 22.1,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "",
+      "eps": 2214.0,
+      "dps": 1540.0,
+      "pct": 69.6,
+      "src": "tg"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1404,
+      "fy_end": "1403/12/30",
+      "eps": 3073.0,
+      "dps": 308.0,
+      "pct": 10.0,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "",
+      "eps": 1003.0,
+      "dps": 702.0,
+      "pct": 70.0,
+      "src": "tg"
+    }
+  ],
+  "subsidiaries": [],
+  "live_valuation": {
+    "ts": 1798853154,
+    "sym": "بپویا",
+    "p_last": 9290,
+    "p_close": 9310,
+    "mcap_bt": 9236.3,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": []
+  }
+}
