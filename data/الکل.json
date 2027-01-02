@@ -1,0 +1,748 @@
+{
+  "symbol": "الکل",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 12,
+  "latest_audited": true,
+  "price": 1000.0,
+  "eps_old": null,
+  "eps_new": 19364,
+  "pe_old": null,
+  "pe_new": 0.1,
+  "product_names": [
+    "الکل طبی",
+    "خمیرمایه",
+    "الکل صنعتی",
+    "BioCO2",
+    "ویناس"
+  ],
+  "quarters": [
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 3,
+      "audited": false,
+      "tno": 1574308,
+      "pnl": {
+        "revenue": 870.9,
+        "cogs": 561.1,
+        "gross_profit": 309.7,
+        "op_profit": 299.5,
+        "net_income": 255.7,
+        "sga": 42.9,
+        "overhead": 97.8,
+        "fin_cost": 0.0,
+        "pbt": 297.9,
+        "tax": 42.2,
+        "other_op": 32.7,
+        "non_op": -1.6,
+        "other_net": 31.1,
+        "gpm": 35.6,
+        "npm": 29.4,
+        "ovh_sga_pct": 16.2,
+        "sga_rev_pct": 4.9,
+        "sga_cogs_pct": 7.6,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 14.2,
+        "tax_op_pct": 14.1,
+        "other_op_in": 33.5,
+        "other_op_ex": -0.8,
+        "inv_in": 0.0,
+        "other_non": -1.6,
+        "tax_rev_pct": 4.8,
+        "net_income_mrial": 2556896.0
+      },
+      "bs": {
+        "ca": 2248.2,
+        "cl": 1677.6,
+        "current_ratio": 1.34,
+        "cash": 340.2,
+        "receivables": 663.2,
+        "inventory": 1175.5,
+        "prepayments": 69.3,
+        "payables": 1159.5,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 228.0,
+        "tax_payable": 184.4,
+        "short_inv": 0.0,
+        "retained_earnings": 677.5,
+        "capital": 100.0,
+        "capital_mrial": 1000000.0,
+        "equity": 787.5
+      },
+      "cf": {
+        "cfo": 450.3,
+        "cfi": -38.4,
+        "cff": -300.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 300.0
+      },
+      "products": {
+        "الکل طبی": {
+          "sales_bt": 498.6,
+          "cogs_bt": 324.6,
+          "gp_bt": 174.0,
+          "margin": 34.9
+        },
+        "الکل صنعتی": {
+          "sales_bt": 22.0,
+          "cogs_bt": 20.5,
+          "gp_bt": 1.5,
+          "margin": 6.7
+        },
+        "خمیرمایه": {
+          "sales_bt": 340.5,
+          "cogs_bt": 210.1,
+          "gp_bt": 130.5,
+          "margin": 38.3
+        },
+        "BioCO2": {
+          "sales_bt": 8.7,
+          "cogs_bt": 5.5,
+          "gp_bt": 3.2,
+          "margin": 36.7
+        },
+        "ویناس": {
+          "sales_bt": 1.1,
+          "cogs_bt": 0.5,
+          "gp_bt": 0.6,
+          "margin": 55.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 393.9,
+        "dom_use_bt": 426.4,
+        "dom_end_bt": 324.3,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": 0.09,
+        "dom_use_rate": 0.09,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 100.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 101.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 1.45,
+          "rial_bt": 107.1,
+          "rate_kt": 74.0
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 4.57,
+          "rial_bt": 103.7,
+          "rate_kt": 22.7
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.42,
+          "rial_bt": 37.9,
+          "rate_kt": 90.7
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.91,
+          "rial_bt": 91.1,
+          "rate_kt": 100.1
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 10.76,
+          "rial_bt": 226.9,
+          "rate_kt": 21.1
+        }
+      }
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 6,
+      "audited": true,
+      "tno": 1562486,
+      "pnl": {
+        "revenue": 1064.2,
+        "cogs": 661.4,
+        "gross_profit": 402.8,
+        "op_profit": 586.7,
+        "net_income": 539.3,
+        "sga": 58.2,
+        "overhead": 163.5,
+        "fin_cost": 0.0,
+        "pbt": 585.5,
+        "tax": 46.2,
+        "other_op": 242.0,
+        "non_op": -1.2,
+        "other_net": 240.8,
+        "gpm": 37.9,
+        "npm": 50.7,
+        "ovh_sga_pct": 20.8,
+        "sga_rev_pct": 5.5,
+        "sga_cogs_pct": 8.8,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 7.9,
+        "tax_op_pct": 7.9,
+        "other_op_in": 243.0,
+        "other_op_ex": -1.0,
+        "inv_in": 0.0,
+        "other_non": -1.2,
+        "tax_rev_pct": 4.3,
+        "net_income_mrial": 5392529.0
+      },
+      "bs": {
+        "ca": 2381.9,
+        "cl": 1314.3,
+        "current_ratio": 1.81,
+        "cash": 410.9,
+        "receivables": 661.1,
+        "inventory": 1203.9,
+        "prepayments": 106.0,
+        "payables": 982.7,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 88.0,
+        "tax_payable": 169.1,
+        "short_inv": 0.0,
+        "retained_earnings": 1216.8,
+        "capital": 100.0,
+        "capital_mrial": 1000000.0,
+        "equity": 1326.8
+      },
+      "cf": {
+        "cfo": 261.0,
+        "cfi": -50.3,
+        "cff": -140.0,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 140.0
+      },
+      "products": {
+        "الکل طبی": {
+          "sales_bt": 586.8,
+          "cogs_bt": 336.8,
+          "gp_bt": 250.0,
+          "margin": 42.6
+        },
+        "الکل صنعتی": {
+          "sales_bt": 22.6,
+          "cogs_bt": 20.9,
+          "gp_bt": 1.8,
+          "margin": 7.8
+        },
+        "خمیرمایه": {
+          "sales_bt": 409.1,
+          "cogs_bt": 285.1,
+          "gp_bt": 124.0,
+          "margin": 30.3
+        },
+        "BioCO2": {
+          "sales_bt": 7.4,
+          "cogs_bt": 6.3,
+          "gp_bt": 1.0,
+          "margin": 14.2
+        },
+        "ویناس": {
+          "sales_bt": 38.3,
+          "cogs_bt": 12.2,
+          "gp_bt": 26.1,
+          "margin": 68.0
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 464.8,
+        "dom_use_bt": 423.6,
+        "dom_end_bt": 365.5,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": 0.1,
+        "dom_use_rate": 0.1,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 100.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 110.9,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 115.5,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 1.46,
+          "rial_bt": 190.8,
+          "rate_kt": 130.6
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 3.08,
+          "rial_bt": 226.2,
+          "rate_kt": 73.4
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": -0.09,
+          "rial_bt": 13.2,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 0.99,
+          "rial_bt": 129.2,
+          "rate_kt": 130.5
+        }
+      }
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 9,
+      "audited": false,
+      "tno": 1572177,
+      "pnl": {
+        "revenue": 1241.3,
+        "cogs": 697.2,
+        "gross_profit": 544.1,
+        "op_profit": 507.7,
+        "net_income": 450.6,
+        "sga": 70.5,
+        "overhead": 165.4,
+        "fin_cost": 0.0,
+        "pbt": 492.7,
+        "tax": 42.0,
+        "other_op": 34.1,
+        "non_op": -15.1,
+        "other_net": 19.1,
+        "gpm": 43.8,
+        "npm": 36.3,
+        "ovh_sga_pct": 19.0,
+        "sga_rev_pct": 5.7,
+        "sga_cogs_pct": 10.1,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 8.5,
+        "tax_op_pct": 8.3,
+        "other_op_in": 34.0,
+        "other_op_ex": 0.1,
+        "inv_in": 0.0,
+        "other_non": -15.1,
+        "tax_rev_pct": 3.4,
+        "net_income_mrial": 4506427.0
+      },
+      "bs": {
+        "ca": 2952.7,
+        "cl": 1407.9,
+        "current_ratio": 2.1,
+        "cash": 802.5,
+        "receivables": 872.7,
+        "inventory": 1198.7,
+        "prepayments": 78.7,
+        "payables": 1088.6,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.1,
+        "tax_payable": 176.1,
+        "short_inv": 0.0,
+        "retained_earnings": 1667.4,
+        "capital": 100.0,
+        "capital_mrial": 1000000.0,
+        "equity": 1777.4
+      },
+      "cf": {
+        "cfo": 526.3,
+        "cfi": -46.8,
+        "cff": -87.9,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 87.9
+      },
+      "products": {
+        "ویناس": {
+          "sales_bt": 3.7,
+          "cogs_bt": 7.3,
+          "gp_bt": -3.7,
+          "margin": -100.7
+        },
+        "الکل طبی": {
+          "sales_bt": 687.0,
+          "cogs_bt": 340.7,
+          "gp_bt": 346.3,
+          "margin": 50.4
+        },
+        "الکل صنعتی": {
+          "sales_bt": 14.3,
+          "cogs_bt": 13.6,
+          "gp_bt": 0.7,
+          "margin": 4.9
+        },
+        "خمیرمایه": {
+          "sales_bt": 526.4,
+          "cogs_bt": 324.8,
+          "gp_bt": 201.6,
+          "margin": 38.3
+        },
+        "BioCO2": {
+          "sales_bt": 10.0,
+          "cogs_bt": 10.7,
+          "gp_bt": -0.8,
+          "margin": -7.7
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 267.4,
+        "dom_use_bt": 319.1,
+        "dom_end_bt": 313.8,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": 0.07,
+        "dom_use_rate": 0.07,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 100.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 75.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 81.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 3.67,
+          "rial_bt": 521.0,
+          "rate_kt": 141.9
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 3.02,
+          "rial_bt": 490.8,
+          "rate_kt": 162.4
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 2.9,
+          "rate_kt": null
+        }
+      }
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 12,
+      "audited": true,
+      "tno": 1650460,
+      "pnl": {
+        "revenue": 1720.5,
+        "cogs": 1077.9,
+        "gross_profit": 642.6,
+        "op_profit": 749.7,
+        "net_income": 690.9,
+        "sga": 102.9,
+        "overhead": 380.3,
+        "fin_cost": 0.0,
+        "pbt": 755.4,
+        "tax": 64.6,
+        "other_op": 210.0,
+        "non_op": 5.7,
+        "other_net": 215.7,
+        "gpm": 37.4,
+        "npm": 40.2,
+        "ovh_sga_pct": 28.1,
+        "sga_rev_pct": 6.0,
+        "sga_cogs_pct": 9.5,
+        "fin_rev_pct": 0.0,
+        "fin_op_pct": 0.0,
+        "tax_eff_pct": 8.6,
+        "tax_op_pct": 8.6,
+        "other_op_in": 223.4,
+        "other_op_ex": -13.4,
+        "inv_in": 0.0,
+        "other_non": 5.7,
+        "tax_rev_pct": 3.8,
+        "net_income_mrial": 6908624.0
+      },
+      "bs": {
+        "ca": 2733.4,
+        "cl": 764.2,
+        "current_ratio": 3.58,
+        "cash": 748.8,
+        "receivables": 859.1,
+        "inventory": 1013.6,
+        "prepayments": 111.9,
+        "payables": 386.0,
+        "loans": 0.0,
+        "st_loans": 0.0,
+        "lt_loans": 0.0,
+        "div_payable": 0.0,
+        "tax_payable": 205.7,
+        "short_inv": 0.0,
+        "retained_earnings": 2358.3,
+        "capital": 100.0,
+        "capital_mrial": 1000000.0,
+        "equity": 2468.3
+      },
+      "cf": {
+        "cfo": 219.6,
+        "cfi": -273.1,
+        "cff": -0.1,
+        "loan_in": 0.0,
+        "loan_out": 0.0,
+        "loan_net": 0.0,
+        "loan_int": 0.0,
+        "div_paid": 0.1
+      },
+      "products": {
+        "الکل طبی": {
+          "sales_bt": 1223.5,
+          "cogs_bt": 660.1,
+          "gp_bt": 563.4,
+          "margin": 46.1
+        },
+        "الکل صنعتی": {
+          "sales_bt": 50.0,
+          "cogs_bt": 47.0,
+          "gp_bt": 3.0,
+          "margin": 6.0
+        },
+        "خمیرمایه": {
+          "sales_bt": 435.5,
+          "cogs_bt": 333.4,
+          "gp_bt": 102.0,
+          "margin": 23.4
+        },
+        "BioCO2": {
+          "sales_bt": 9.9,
+          "cogs_bt": 13.1,
+          "gp_bt": -3.2,
+          "margin": -32.7
+        },
+        "ویناس": {
+          "sales_bt": 1.6,
+          "cogs_bt": 24.2,
+          "gp_bt": -22.6,
+          "margin": -1414.6
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 317.9,
+        "dom_use_bt": 362.8,
+        "dom_end_bt": 268.9,
+        "imp_buy_bt": 0.0,
+        "imp_use_bt": 0.0,
+        "imp_end_bt": 0.0,
+        "dom_buy_rate": 0.09,
+        "dom_use_rate": 0.08,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 100.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 101.2,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 92.8,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": null,
+        "imp_buy_cov": 0.0,
+        "imp_buy_n": 0,
+        "imp_use_idx": null,
+        "imp_use_cov": 0.0,
+        "imp_use_n": 0
+      },
+      "fx": {
+        "in_یورو": {
+          "curr": "یورو",
+          "type": "in",
+          "fx_m": 0.09,
+          "rial_bt": 16.9,
+          "rate_kt": 193.1
+        },
+        "in_دلار": {
+          "curr": "دلار",
+          "type": "in",
+          "fx_m": 4.48,
+          "rial_bt": 1042.5,
+          "rate_kt": 232.9
+        },
+        "in_درهم": {
+          "curr": "درهم",
+          "type": "in",
+          "fx_m": 2.17,
+          "rial_bt": 240.8,
+          "rate_kt": 110.9
+        },
+        "out_درهم": {
+          "curr": "درهم",
+          "type": "out",
+          "fx_m": 0.0,
+          "rial_bt": 0.2,
+          "rate_kt": null
+        },
+        "out_یورو": {
+          "curr": "یورو",
+          "type": "out",
+          "fx_m": -0.0,
+          "rial_bt": 8.8,
+          "rate_kt": null
+        },
+        "out_دلار": {
+          "curr": "دلار",
+          "type": "out",
+          "fx_m": 2.86,
+          "rial_bt": 599.4,
+          "rate_kt": 209.5
+        }
+      }
+    }
+  ],
+  "est_next_q_fx": {
+    "in_دلار": {
+      "curr": "دلار",
+      "type": "in",
+      "fx_m": 13.28,
+      "rial_bt": 2157.4,
+      "rate_kt": 162.5
+    },
+    "out_یورو": {
+      "curr": "یورو",
+      "type": "out",
+      "fx_m": 0.33,
+      "rial_bt": 66.6,
+      "rate_kt": 205.0
+    },
+    "out_درهم": {
+      "curr": "درهم",
+      "type": "out",
+      "fx_m": 0.03,
+      "rial_bt": 1.7,
+      "rate_kt": 49.8
+    },
+    "out_دلار": {
+      "curr": "دلار",
+      "type": "out",
+      "fx_m": 16.36,
+      "rial_bt": 2658.6,
+      "rate_kt": 162.5
+    }
+  },
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "الکل طبی": {
+        "sales_bt": 686.4,
+        "cogs_bt": null,
+        "gp_bt": 316.4,
+        "margin": 46.1,
+        "gp_is_projected": true
+      },
+      "الکل صنعتی": {
+        "sales_bt": 36.1,
+        "cogs_bt": null,
+        "gp_bt": 2.2,
+        "margin": 6.0,
+        "gp_is_projected": true
+      },
+      "خمیرمایه": {
+        "sales_bt": 554.9,
+        "cogs_bt": null,
+        "gp_bt": 129.8,
+        "margin": 23.4,
+        "gp_is_projected": true
+      },
+      "BioCO2": {
+        "sales_bt": 9.8,
+        "cogs_bt": null,
+        "gp_bt": -3.2,
+        "margin": -32.7,
+        "gp_is_projected": true
+      },
+      "ویناس": {
+        "sales_bt": 30.4,
+        "cogs_bt": null,
+        "gp_bt": -430.7,
+        "margin": -1414.6,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1405,
+      "pub_y": 1405,
+      "fy_end": "1405/06/31",
+      "eps": 19364.0,
+      "dps": 15492.0,
+      "pct": 80.0,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [],
+  "live_valuation": {
+    "ts": 1798848021,
+    "sym": "الکل",
+    "p_last": 1000,
+    "p_close": 1000,
+    "mcap_bt": 100.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": []
+  }
+}
