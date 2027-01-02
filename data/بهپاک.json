@@ -1,0 +1,1000 @@
+{
+  "symbol": "بهپاک",
+  "latest_end_date": "1405/06/31",
+  "latest_months": 9,
+  "latest_audited": false,
+  "price": 23440.0,
+  "eps_old": 3539,
+  "eps_new": 3809,
+  "pe_old": 6.6,
+  "pe_new": 6.2,
+  "product_names": [
+    "پروتئین سویا خانوار",
+    "روغن خام سویا",
+    "پروتئین سویا پاکتی",
+    "خدمات کارمزدی روغنکشی دانه های روغنی (سویا ، کلزا و...)",
+    "محصولات خوراک دام و طیور",
+    "کنجاله سویا",
+    "وکس روغن کلزا",
+    "لسیتین",
+    "خدمات کارمزدی خوراک دام",
+    "پروتئین سویا 40 کیلویی درجه 2 ( غیر انسانی )",
+    "کنجاله کلزا",
+    "آردو بلغور سویا",
+    "روغن خام کلزا"
+  ],
+  "quarters": [
+    {
+      "label": "تابستان 1404",
+      "end_date": "1404/06/31",
+      "months": 9,
+      "audited": false,
+      "tno": 1408071,
+      "pnl": {
+        "revenue": 1298.1,
+        "cogs": 1026.3,
+        "gross_profit": 271.8,
+        "op_profit": 242.5,
+        "net_income": 181.3,
+        "sga": 21.4,
+        "overhead": 140.8,
+        "fin_cost": 34.6,
+        "pbt": 226.9,
+        "tax": 45.6,
+        "other_op": -7.9,
+        "non_op": 19.0,
+        "other_net": 11.1,
+        "gpm": 20.9,
+        "npm": 14.0,
+        "ovh_sga_pct": 12.5,
+        "sga_rev_pct": 1.6,
+        "sga_cogs_pct": 2.1,
+        "fin_rev_pct": 2.7,
+        "fin_op_pct": 14.3,
+        "tax_eff_pct": 20.1,
+        "tax_op_pct": 21.9,
+        "other_op_in": -7.9,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 19.0,
+        "tax_rev_pct": 3.5,
+        "net_income_mrial": 1812770.0
+      },
+      "bs": {
+        "ca": 2673.0,
+        "cl": 1731.0,
+        "current_ratio": 1.54,
+        "cash": 659.4,
+        "receivables": 1314.4,
+        "inventory": 486.7,
+        "prepayments": 212.4,
+        "payables": 178.0,
+        "loans": 1167.3,
+        "st_loans": 1167.3,
+        "lt_loans": 0.0,
+        "div_payable": 224.6,
+        "tax_payable": 131.4,
+        "short_inv": 0.0,
+        "retained_earnings": 1114.2,
+        "capital": 533.2,
+        "capital_mrial": 5332000.0,
+        "equity": 1700.7
+      },
+      "cf": {
+        "cfo": -423.8,
+        "cfi": 4.1,
+        "cff": 372.3,
+        "loan_in": 677.4,
+        "loan_out": 220.2,
+        "loan_net": 457.2,
+        "loan_int": 29.8,
+        "div_paid": 55.1
+      },
+      "products": {
+        "روغن خام سویا": {
+          "sales_bt": 221.3,
+          "cogs_bt": 180.2,
+          "gp_bt": 41.1,
+          "margin": 18.6
+        },
+        "لسیتین": {
+          "sales_bt": 3.7,
+          "cogs_bt": 5.6,
+          "gp_bt": -1.9,
+          "margin": -50.8
+        },
+        "پروتئین سویا پاکتی": {
+          "sales_bt": 334.5,
+          "cogs_bt": 308.0,
+          "gp_bt": 26.5,
+          "margin": 7.9
+        },
+        "پروتئین سویا خانوار": {
+          "sales_bt": 215.0,
+          "cogs_bt": 110.5,
+          "gp_bt": 104.5,
+          "margin": 48.6
+        },
+        "آردو بلغور سویا": {
+          "sales_bt": 0.2,
+          "cogs_bt": 0.2,
+          "gp_bt": 0.1,
+          "margin": 31.9
+        },
+        "کنجاله سویا": {
+          "sales_bt": 196.2,
+          "cogs_bt": 163.8,
+          "gp_bt": 32.4,
+          "margin": 16.5
+        },
+        "روغن تصفیه شده سویا": {
+          "sales_bt": 79.6,
+          "cogs_bt": 56.9,
+          "gp_bt": 22.7,
+          "margin": 28.5
+        },
+        "پروتئین سویا 40 کیلویی درجه 2 ( غیر انسانی )": {
+          "sales_bt": 15.6,
+          "cogs_bt": 0.4,
+          "gp_bt": 15.2,
+          "margin": 97.2
+        },
+        "کالای بازرگانی روغن پالم اولئین": {
+          "sales_bt": 122.4,
+          "cogs_bt": 119.6,
+          "gp_bt": 2.8,
+          "margin": 2.3
+        },
+        "خدمات کارمزدی خوراک دام": {
+          "sales_bt": 4.9,
+          "cogs_bt": 4.7,
+          "gp_bt": 0.2,
+          "margin": 3.5
+        },
+        "خدمات کارمزدی روغنکشی دانه های روغنی (سویا ، کلزا و...)": {
+          "sales_bt": 90.7,
+          "cogs_bt": 69.4,
+          "gp_bt": 21.3,
+          "margin": 23.5
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 0.0,
+        "dom_use_bt": 0.0,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 656.6,
+        "imp_use_bt": 477.8,
+        "imp_end_bt": 266.9,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": 104.5,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 100.0,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {}
+    },
+    {
+      "label": "پاییز 1404",
+      "end_date": "1404/09/30",
+      "months": 12,
+      "audited": true,
+      "tno": 1501743,
+      "pnl": {
+        "revenue": 1124.6,
+        "cogs": 873.2,
+        "gross_profit": 251.4,
+        "op_profit": 200.4,
+        "net_income": 986.2,
+        "sga": 22.3,
+        "overhead": 191.1,
+        "fin_cost": 61.9,
+        "pbt": 1000.5,
+        "tax": 14.2,
+        "other_op": -28.7,
+        "non_op": 861.9,
+        "other_net": 833.2,
+        "gpm": 22.4,
+        "npm": 87.7,
+        "ovh_sga_pct": 19.0,
+        "sga_rev_pct": 2.0,
+        "sga_cogs_pct": 2.6,
+        "fin_rev_pct": 5.5,
+        "fin_op_pct": 30.9,
+        "tax_eff_pct": 1.4,
+        "tax_op_pct": 10.2,
+        "other_op_in": 0.4,
+        "other_op_ex": -29.1,
+        "inv_in": 0.0,
+        "other_non": 861.9,
+        "tax_rev_pct": 1.3,
+        "net_income_mrial": 9862434.0
+      },
+      "bs": {
+        "ca": 3166.3,
+        "cl": 2107.7,
+        "current_ratio": 1.5,
+        "cash": 596.6,
+        "receivables": 1526.6,
+        "inventory": 380.3,
+        "prepayments": 662.7,
+        "payables": 709.4,
+        "loans": 848.0,
+        "st_loans": 848.0,
+        "lt_loans": 0.0,
+        "div_payable": 17.4,
+        "tax_payable": 151.5,
+        "short_inv": 0.0,
+        "retained_earnings": 2105.1,
+        "capital": 533.2,
+        "capital_mrial": 5332000.0,
+        "equity": 4913.3
+      },
+      "cf": {
+        "cfo": 526.6,
+        "cfi": -248.8,
+        "cff": -340.7,
+        "loan_in": 198.5,
+        "loan_out": 336.9,
+        "loan_net": -138.4,
+        "loan_int": 50.1,
+        "div_paid": 152.2
+      },
+      "products": {
+        "روغن خام سویا": {
+          "sales_bt": 152.7,
+          "cogs_bt": 96.9,
+          "gp_bt": 55.9,
+          "margin": 36.6
+        },
+        "لسیتین": {
+          "sales_bt": 4.0,
+          "cogs_bt": -4.4,
+          "gp_bt": 8.4,
+          "margin": 211.2
+        },
+        "پروتئین سویا پاکتی": {
+          "sales_bt": 198.3,
+          "cogs_bt": 30.0,
+          "gp_bt": 168.3,
+          "margin": 84.9
+        },
+        "پروتئین سویا خانوار": {
+          "sales_bt": 194.2,
+          "cogs_bt": 272.3,
+          "gp_bt": -78.1,
+          "margin": -40.2
+        },
+        "روغن خام کلزا": {
+          "sales_bt": 159.7,
+          "cogs_bt": 115.9,
+          "gp_bt": 43.9,
+          "margin": 27.5
+        },
+        "آردو بلغور سویا": {
+          "sales_bt": 15.8,
+          "cogs_bt": 12.3,
+          "gp_bt": 3.5,
+          "margin": 22.1
+        },
+        "کنجاله سویا": {
+          "sales_bt": 271.0,
+          "cogs_bt": 261.4,
+          "gp_bt": 9.6,
+          "margin": 3.5
+        },
+        "روغن تصفیه شده سویا": {
+          "sales_bt": 63.5,
+          "cogs_bt": 29.9,
+          "gp_bt": 33.7,
+          "margin": 53.0
+        },
+        "پروتئین سویا 40 کیلویی درجه 2 ( غیر انسانی )": {
+          "sales_bt": 47.0,
+          "cogs_bt": 42.3,
+          "gp_bt": 4.7,
+          "margin": 10.1
+        },
+        "کنجاله کلزا": {
+          "sales_bt": 52.8,
+          "cogs_bt": 22.3,
+          "gp_bt": 30.5,
+          "margin": 57.7
+        },
+        "وکس روغن کلزا": {
+          "sales_bt": 25.5,
+          "cogs_bt": 0.0,
+          "gp_bt": 25.5,
+          "margin": 100.0
+        },
+        "خدمات کارمزدی خوراک دام": {
+          "sales_bt": 5.9,
+          "cogs_bt": 6.2,
+          "gp_bt": -0.3,
+          "margin": -5.6
+        },
+        "خدمات کارمزدی روغنکشی دانه های روغنی (سویا ، کلزا و...)": {
+          "sales_bt": 40.3,
+          "cogs_bt": 91.9,
+          "gp_bt": -51.6,
+          "margin": -127.8
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 0.0,
+        "dom_use_bt": 0.0,
+        "dom_end_bt": 0.0,
+        "imp_buy_bt": 241.8,
+        "imp_use_bt": 498.8,
+        "imp_end_bt": 9.9,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": null,
+        "dom_buy_cov": 0.0,
+        "dom_buy_n": 0,
+        "dom_use_idx": null,
+        "dom_use_cov": 0.0,
+        "dom_use_n": 0,
+        "imp_buy_idx": 89.9,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 97.7,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {}
+    },
+    {
+      "label": "زمستان 1404",
+      "end_date": "1404/12/29",
+      "months": 3,
+      "audited": false,
+      "tno": 1507304,
+      "pnl": {
+        "revenue": 3443.4,
+        "cogs": 2809.6,
+        "gross_profit": 633.9,
+        "op_profit": 604.4,
+        "net_income": 429.4,
+        "sga": 35.9,
+        "overhead": 191.2,
+        "fin_cost": 61.1,
+        "pbt": 554.1,
+        "tax": 124.7,
+        "other_op": 6.4,
+        "non_op": 10.8,
+        "other_net": 17.2,
+        "gpm": 18.4,
+        "npm": 12.5,
+        "ovh_sga_pct": 6.6,
+        "sga_rev_pct": 1.0,
+        "sga_cogs_pct": 1.3,
+        "fin_rev_pct": 1.8,
+        "fin_op_pct": 10.1,
+        "tax_eff_pct": 22.5,
+        "tax_op_pct": 23.0,
+        "other_op_in": 6.4,
+        "other_op_ex": 0.0,
+        "inv_in": 0.0,
+        "other_non": 10.8,
+        "tax_rev_pct": 3.6,
+        "net_income_mrial": 4293974.0
+      },
+      "bs": {
+        "ca": 4399.3,
+        "cl": 2741.3,
+        "current_ratio": 1.6,
+        "cash": 374.5,
+        "receivables": 1715.9,
+        "inventory": 516.1,
+        "prepayments": 1792.7,
+        "payables": 1548.3,
+        "loans": 869.3,
+        "st_loans": 869.3,
+        "lt_loans": 0.0,
+        "div_payable": 17.3,
+        "tax_payable": 154.1,
+        "short_inv": 0.0,
+        "retained_earnings": 2534.5,
+        "capital": 533.2,
+        "capital_mrial": 5332000.0,
+        "equity": 5342.7
+      },
+      "cf": {
+        "cfo": -346.3,
+        "cfi": 134.4,
+        "cff": -10.1,
+        "loan_in": 612.2,
+        "loan_out": 555.3,
+        "loan_net": 56.9,
+        "loan_int": 67.0,
+        "div_paid": 0.0
+      },
+      "products": {
+        "روغن خام سویا": {
+          "sales_bt": 790.9,
+          "cogs_bt": 585.0,
+          "gp_bt": 205.9,
+          "margin": 26.0
+        },
+        "لسیتین": {
+          "sales_bt": 0.4,
+          "cogs_bt": 0.3,
+          "gp_bt": 0.0,
+          "margin": 5.6
+        },
+        "پروتئین سویا پاکتی": {
+          "sales_bt": 724.4,
+          "cogs_bt": 684.5,
+          "gp_bt": 40.0,
+          "margin": 5.5
+        },
+        "روغن خام کلزا": {
+          "sales_bt": 7.7,
+          "cogs_bt": 0.4,
+          "gp_bt": 7.3,
+          "margin": 95.1
+        },
+        "آردو بلغور سویا": {
+          "sales_bt": 0.3,
+          "cogs_bt": 0.3,
+          "gp_bt": 0.1,
+          "margin": 23.5
+        },
+        "کنجاله سویا": {
+          "sales_bt": 1200.7,
+          "cogs_bt": 1108.3,
+          "gp_bt": 92.4,
+          "margin": 7.7
+        },
+        "پروتئین سویا 40 کیلویی درجه 2 ( غیر انسانی )": {
+          "sales_bt": 164.7,
+          "cogs_bt": 102.6,
+          "gp_bt": 62.1,
+          "margin": 37.7
+        },
+        "کنجاله کلزا": {
+          "sales_bt": 24.2,
+          "cogs_bt": 4.6,
+          "gp_bt": 19.5,
+          "margin": 80.8
+        },
+        "پروتئین سویا خانوار": {
+          "sales_bt": 399.8,
+          "cogs_bt": 175.5,
+          "gp_bt": 224.2,
+          "margin": 56.1
+        },
+        "وکس روغن کلزا": {
+          "sales_bt": 0.1,
+          "cogs_bt": 0.0,
+          "gp_bt": 0.1,
+          "margin": 100.0
+        },
+        "محصولات خوراک دام و طیور": {
+          "sales_bt": 59.3,
+          "cogs_bt": 67.3,
+          "gp_bt": -8.0,
+          "margin": -13.5
+        },
+        "خدمات کارمزدی خوراک دام": {
+          "sales_bt": 3.9,
+          "cogs_bt": 3.7,
+          "gp_bt": 0.2,
+          "margin": 5.0
+        },
+        "خدمات کارمزدی روغنکشی دانه های روغنی (سویا ، کلزا و...)": {
+          "sales_bt": 33.0,
+          "cogs_bt": 57.1,
+          "gp_bt": -24.1,
+          "margin": -73.2
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 125.1,
+        "dom_use_bt": 77.5,
+        "dom_end_bt": 56.1,
+        "imp_buy_bt": 1715.3,
+        "imp_use_bt": 1584.8,
+        "imp_end_bt": 140.3,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 90.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 1,
+        "dom_use_idx": 100.0,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 1,
+        "imp_buy_idx": 364.6,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 358.4,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {}
+    },
+    {
+      "label": "بهار 1405",
+      "end_date": "1405/03/31",
+      "months": 6,
+      "audited": true,
+      "tno": 1574055,
+      "pnl": {
+        "revenue": 3984.8,
+        "cogs": 3234.6,
+        "gross_profit": 750.2,
+        "op_profit": 558.4,
+        "net_income": 290.0,
+        "sga": 73.7,
+        "overhead": 326.0,
+        "fin_cost": 258.9,
+        "pbt": 315.8,
+        "tax": 25.7,
+        "other_op": -118.1,
+        "non_op": 16.3,
+        "other_net": -101.8,
+        "gpm": 18.8,
+        "npm": 7.3,
+        "ovh_sga_pct": 10.0,
+        "sga_rev_pct": 1.8,
+        "sga_cogs_pct": 2.3,
+        "fin_rev_pct": 6.5,
+        "fin_op_pct": 46.4,
+        "tax_eff_pct": 8.1,
+        "tax_op_pct": 8.6,
+        "other_op_in": 4.2,
+        "other_op_ex": -122.2,
+        "inv_in": 0.0,
+        "other_non": 16.3,
+        "tax_rev_pct": 0.6,
+        "net_income_mrial": 2900463.0
+      },
+      "bs": {
+        "ca": 6924.1,
+        "cl": 5687.5,
+        "current_ratio": 1.22,
+        "cash": 451.4,
+        "receivables": 1894.6,
+        "inventory": 2792.4,
+        "prepayments": 1785.8,
+        "payables": 4136.0,
+        "loans": 1046.9,
+        "st_loans": 1046.9,
+        "lt_loans": 0.0,
+        "div_payable": 117.4,
+        "tax_payable": 273.5,
+        "short_inv": 0.0,
+        "retained_earnings": 2680.5,
+        "capital": 533.2,
+        "capital_mrial": 5332000.0,
+        "equity": 5488.8
+      },
+      "cf": {
+        "cfo": 660.6,
+        "cfi": -610.0,
+        "cff": 26.3,
+        "loan_in": 557.3,
+        "loan_out": 436.1,
+        "loan_net": 121.2,
+        "loan_int": 51.0,
+        "div_paid": 43.9
+      },
+      "products": {
+        "روغن خام سویا": {
+          "sales_bt": 918.4,
+          "cogs_bt": 985.8,
+          "gp_bt": -67.4,
+          "margin": -7.3
+        },
+        "پروتئین سویا پاکتی": {
+          "sales_bt": 935.1,
+          "cogs_bt": 787.4,
+          "gp_bt": 147.7,
+          "margin": 15.8
+        },
+        "پروتئین سویا 40 کیلویی درجه 2 ( غیر انسانی )": {
+          "sales_bt": 30.1,
+          "cogs_bt": 29.0,
+          "gp_bt": 1.1,
+          "margin": 3.5
+        },
+        "کنجاله سویا": {
+          "sales_bt": 418.0,
+          "cogs_bt": 470.8,
+          "gp_bt": -52.8,
+          "margin": -12.6
+        },
+        "آردو بلغور سویا": {
+          "sales_bt": 0.1,
+          "cogs_bt": 0.0,
+          "gp_bt": 0.0,
+          "margin": 75.9
+        },
+        "روغن خام کلزا": {
+          "sales_bt": 257.1,
+          "cogs_bt": 207.0,
+          "gp_bt": 50.0,
+          "margin": 19.5
+        },
+        "لسیتین": {
+          "sales_bt": 23.4,
+          "cogs_bt": 14.2,
+          "gp_bt": 9.2,
+          "margin": 39.4
+        },
+        "پروتئین سویا خانوار": {
+          "sales_bt": 1076.8,
+          "cogs_bt": 478.0,
+          "gp_bt": 598.9,
+          "margin": 55.6
+        },
+        "کنجاله کلزا": {
+          "sales_bt": -2.1,
+          "cogs_bt": 12.6,
+          "gp_bt": -14.7,
+          "margin": 0.0
+        },
+        "محصولات خوراک دام و طیور": {
+          "sales_bt": 143.3,
+          "cogs_bt": 134.5,
+          "gp_bt": 8.8,
+          "margin": 6.1
+        },
+        "خدمات کارمزدی روغنکشی دانه های روغنی (سویا ، کلزا و...)": {
+          "sales_bt": 143.5,
+          "cogs_bt": 84.3,
+          "gp_bt": 59.2,
+          "margin": 41.2
+        },
+        "خدمات کارمزدی خوراک دام": {
+          "sales_bt": 4.1,
+          "cogs_bt": 3.2,
+          "gp_bt": 0.9,
+          "margin": 22.3
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 726.1,
+        "dom_use_bt": 318.5,
+        "dom_end_bt": 463.7,
+        "imp_buy_bt": 3609.0,
+        "imp_use_bt": 3429.3,
+        "imp_end_bt": 320.1,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 103.0,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 2,
+        "dom_use_idx": 99.4,
+        "dom_use_cov": 100.0,
+        "dom_use_n": 2,
+        "imp_buy_idx": 516.3,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 515.8,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {}
+    },
+    {
+      "label": "تابستان 1405",
+      "end_date": "1405/06/31",
+      "months": 9,
+      "audited": false,
+      "tno": 1603963,
+      "pnl": {
+        "revenue": 3993.5,
+        "cogs": 3097.2,
+        "gross_profit": 896.4,
+        "op_profit": 852.8,
+        "net_income": 325.1,
+        "sga": 69.6,
+        "overhead": 375.2,
+        "fin_cost": 393.4,
+        "pbt": 469.4,
+        "tax": 144.2,
+        "other_op": 148.2,
+        "non_op": 9.9,
+        "other_net": 158.2,
+        "gpm": 22.4,
+        "npm": 8.1,
+        "ovh_sga_pct": 11.1,
+        "sga_rev_pct": 1.7,
+        "sga_cogs_pct": 2.2,
+        "fin_rev_pct": 9.9,
+        "fin_op_pct": 46.1,
+        "tax_eff_pct": 30.7,
+        "tax_op_pct": 31.4,
+        "other_op_in": 26.0,
+        "other_op_ex": 122.2,
+        "inv_in": 0.0,
+        "other_non": 9.9,
+        "tax_rev_pct": 3.6,
+        "net_income_mrial": 3251407.0
+      },
+      "bs": {
+        "ca": 7932.3,
+        "cl": 6390.6,
+        "current_ratio": 1.24,
+        "cash": 437.7,
+        "receivables": 2885.4,
+        "inventory": 4394.7,
+        "prepayments": 151.9,
+        "payables": 4457.1,
+        "loans": 1180.6,
+        "st_loans": 1180.6,
+        "lt_loans": 0.0,
+        "div_payable": 19.2,
+        "tax_payable": 630.1,
+        "short_inv": 62.6,
+        "retained_earnings": 3005.7,
+        "capital": 533.2,
+        "capital_mrial": 5332000.0,
+        "equity": 5813.9
+      },
+      "cf": {
+        "cfo": -2.1,
+        "cfi": -72.3,
+        "cff": 60.7,
+        "loan_in": 991.7,
+        "loan_out": 744.0,
+        "loan_net": 247.7,
+        "loan_int": 88.9,
+        "div_paid": 98.2
+      },
+      "products": {
+        "روغن خام سویا": {
+          "sales_bt": 1239.4,
+          "cogs_bt": 1354.1,
+          "gp_bt": -114.7,
+          "margin": -9.3
+        },
+        "پروتئین سویا پاکتی": {
+          "sales_bt": 833.7,
+          "cogs_bt": 654.9,
+          "gp_bt": 178.8,
+          "margin": 21.4
+        },
+        "پروتئین سویا 40 کیلویی درجه 2 ( غیر انسانی )": {
+          "sales_bt": 12.4,
+          "cogs_bt": -3.0,
+          "gp_bt": 15.5,
+          "margin": 124.4
+        },
+        "کنجاله کلزا": {
+          "sales_bt": 0.0,
+          "cogs_bt": 0.6,
+          "gp_bt": -0.6,
+          "margin": 0.0
+        },
+        "کنجاله سویا": {
+          "sales_bt": 72.2,
+          "cogs_bt": 161.0,
+          "gp_bt": -88.7,
+          "margin": -122.8
+        },
+        "آردو بلغور سویا": {
+          "sales_bt": 0.0,
+          "cogs_bt": -0.0,
+          "gp_bt": 0.0,
+          "margin": 0.0
+        },
+        "روغن خام کلزا": {
+          "sales_bt": 0.0,
+          "cogs_bt": 6.0,
+          "gp_bt": -6.0,
+          "margin": 0.0
+        },
+        "لسیتین": {
+          "sales_bt": 34.4,
+          "cogs_bt": 30.5,
+          "gp_bt": 3.9,
+          "margin": 11.3
+        },
+        "پروتئین سویا خانوار": {
+          "sales_bt": 1374.9,
+          "cogs_bt": 622.9,
+          "gp_bt": 752.0,
+          "margin": 54.7
+        },
+        "وکس روغن کلزا": {
+          "sales_bt": 58.5,
+          "cogs_bt": 18.3,
+          "gp_bt": 40.1,
+          "margin": 68.6
+        },
+        "محصولات خوراک دام و طیور": {
+          "sales_bt": 123.5,
+          "cogs_bt": 97.5,
+          "gp_bt": 26.0,
+          "margin": 21.1
+        },
+        "خدمات کارمزدی روغنکشی دانه های روغنی (سویا ، کلزا و...)": {
+          "sales_bt": 188.6,
+          "cogs_bt": 126.9,
+          "gp_bt": 61.7,
+          "margin": 32.7
+        },
+        "خدمات کارمزدی خوراک دام": {
+          "sales_bt": 19.9,
+          "cogs_bt": -6.9,
+          "gp_bt": 26.9,
+          "margin": 134.9
+        }
+      },
+      "materials": {
+        "dom_buy_bt": 70.6,
+        "dom_use_bt": 46.7,
+        "dom_end_bt": 487.6,
+        "imp_buy_bt": 4790.9,
+        "imp_use_bt": 2674.3,
+        "imp_end_bt": 2436.6,
+        "dom_buy_rate": null,
+        "dom_use_rate": null,
+        "imp_buy_rate": null,
+        "imp_use_rate": null,
+        "dom_kg_share": 0.0,
+        "imp_kg_share": 0.0,
+        "dom_buy_idx": 93.9,
+        "dom_buy_cov": 100.0,
+        "dom_buy_n": 2,
+        "dom_use_idx": 82.2,
+        "dom_use_cov": 75.4,
+        "dom_use_n": 1,
+        "imp_buy_idx": 540.8,
+        "imp_buy_cov": 100.0,
+        "imp_buy_n": 1,
+        "imp_use_idx": 531.5,
+        "imp_use_cov": 100.0,
+        "imp_use_n": 1
+      },
+      "fx": {}
+    }
+  ],
+  "est_next_q_fx": {},
+  "est_next_q_products": {
+    "label": "برآورد پاییز 1405",
+    "end_date": "1405/09/30",
+    "has_gp": false,
+    "items": {
+      "روغن خام سویا": {
+        "sales_bt": 1237.3,
+        "cogs_bt": null,
+        "gp_bt": -115.1,
+        "margin": -9.3,
+        "gp_is_projected": true
+      },
+      "پروتئین سویا پاکتی": {
+        "sales_bt": 1388.5,
+        "cogs_bt": null,
+        "gp_bt": 297.1,
+        "margin": 21.4,
+        "gp_is_projected": true
+      },
+      "کنجاله کلزا": {
+        "sales_bt": 154.3,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "کنجاله سویا": {
+        "sales_bt": 1542.8,
+        "cogs_bt": null,
+        "gp_bt": -1894.5,
+        "margin": -122.8,
+        "gp_is_projected": true
+      },
+      "روغن خام کلزا": {
+        "sales_bt": 414.4,
+        "cogs_bt": null,
+        "gp_bt": null,
+        "margin": null,
+        "gp_is_projected": true
+      },
+      "لسیتین": {
+        "sales_bt": 11.2,
+        "cogs_bt": null,
+        "gp_bt": 1.3,
+        "margin": 11.3,
+        "gp_is_projected": true
+      },
+      "پروتئین سویا خانوار": {
+        "sales_bt": 963.7,
+        "cogs_bt": null,
+        "gp_bt": 527.1,
+        "margin": 54.7,
+        "gp_is_projected": true
+      },
+      "محصولات خوراک دام و طیور": {
+        "sales_bt": 101.5,
+        "cogs_bt": null,
+        "gp_bt": 21.4,
+        "margin": 21.1,
+        "gp_is_projected": true
+      },
+      "خدمات کارمزدی روغنکشی دانه های روغنی (سویا ، کلزا و...)": {
+        "sales_bt": 201.1,
+        "cogs_bt": null,
+        "gp_bt": 65.8,
+        "margin": 32.7,
+        "gp_is_projected": true
+      }
+    }
+  },
+  "dps_5y": [
+    {
+      "jy": 1401,
+      "pub_y": 1402,
+      "fy_end": "1401/09/30",
+      "eps": 599.0,
+      "dps": 250.0,
+      "pct": 41.7,
+      "src": "codal"
+    },
+    {
+      "jy": 1402,
+      "pub_y": 1403,
+      "fy_end": "",
+      "eps": 1042.0,
+      "dps": 400.0,
+      "pct": 38.4,
+      "src": "tg"
+    },
+    {
+      "jy": 1403,
+      "pub_y": 1403,
+      "fy_end": "1403/09/30",
+      "eps": 1042.0,
+      "dps": 400.0,
+      "pct": 38.4,
+      "src": "codal"
+    },
+    {
+      "jy": 1404,
+      "pub_y": 1405,
+      "fy_end": "1404/09/30",
+      "eps": 2657.0,
+      "dps": 270.0,
+      "pct": 10.2,
+      "src": "codal"
+    }
+  ],
+  "subsidiaries": [],
+  "live_valuation": {
+    "ts": 1798852783,
+    "sym": "بهپاک",
+    "p_last": 22800,
+    "p_close": 23440,
+    "mcap_bt": 12157.0,
+    "listed_total_bt": 0.0,
+    "listed_total_pct": 0.0,
+    "subs": []
+  }
+}
